@@ -1,0 +1,41 @@
+# Program the Zolertia Platforms
+
+To start working with the Zolertia platforms you only need three things:
+
+* ~~Get the source code~~
+* ~~[A toolchain to compile the source code](https://github.com/Zolertia/Resources/wiki/Toolchain-and-tools)~~
+* **A tool to program the compiled code to the Zolertia platforms**
+* ~~And other tools to make your life and work easier~~
+
+In this section we are going to show you how to program (or flash) the compiled binary images to your Zolertia Platforms.  Normally this process is done just right after compiling and it is handled by the Operative System itself, so you don't have to worry about external tools and extra steps, as this is done via USB.
+
+If you are interested in how does this work read below, else just skip to the next section.
+
+## How does programming over USB works?
+
+All Zolertia platforms have a [Serial To USB converter](https://en.wikipedia.org/wiki/USB_adapter) on-board, meaning you can directly connect the devices to one of your USB ports without any additional hardware but a cable.  The defacto connector used by Zolertia is a microUSB (pretty much the same used to charge most Android phones nowadays).
+
+<img src="http://ecx.images-amazon.com/images/I/811PyLh3cfL._SX522_.jpg" width="320">
+
+Flashing is done via USB by transferring the compiled binary to the device, where the ROM bootloader executes the image after reset.  The details on how the serial bootloader works depends on the platform, to be discussed below.
+
+### Serial Bootloader on the Zoul-based platforms (RE-Mote, Firefly, etc.)
+
+The RE-Mote has 2 on-board Micro USB ports, one for programming/debugging, and the other to use native USB 2.0 applications.  Check out the [RE-Mote pin-out](https://github.com/Zolertia/Resources/wiki/RE-Mote#re-mote-pin-out) section for more details on the ports locations.
+
+> The CC2538 device family has an on-chip ROM which contains utility function library and serial bootloader (UART and SPI/SSI based). The bootloader will be normally executed directly after reset, if there is no valid image exists in the flash. The flash is assumed to be empty or without valid image, if no flash vector table is configured in the Customer Configuration Area (CCA). However even if there is a valid image in the flash memory, it is possible to execute the ROM bootloader after reset by configuring the "Bootloader backdoor" byte in the CCA memory.
+> -- <cite>[Texas Instruments Wiki](http://processors.wiki.ti.com/index.php/CC2538_Bootloader_Backdoor)</cite>
+
+As mentioned before the RE-Mote (and the Firefly as well) has an on-board USB converter, namely the [CP2104](https://www.silabs.com/Support%20Documents/TechnicalDocs/cp2104.pdf).  Besides printing over USB the debug information from the platform, it also allows to flash the RE-Mote over USB.  It communicates with an on-board [MCU (Microchip PIC12F519)](http://www.microchip.com/wwwproducts/Devices.aspx?product=PIC12F519) to automatically unlock the bootloader upon flashing the RE-Mote.
+
+In cases in which it is required to manually unlock the bootloader, this can be done by pressing and holding the user button (mapped to pin PA3) then pressing the RESET button and releasing... like a secret handshake!
+
+### Serial Bootloader on the Zolertia Z1 mote
+
+Todo
+
+## Flashing my Zolertia devices
+
+### Zolertia RE-Mote platform
+
+The RE-Mote uses the [**cc2538-bsl**](https://github.com/JelmerT/cc2538-bsl)
