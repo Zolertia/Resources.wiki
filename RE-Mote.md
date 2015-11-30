@@ -26,6 +26,10 @@ The RE-Mote platform (current Revision A) has been successfully ported to the fo
 * [Contiki OS](https://github.com/contiki-os/contiki/tree/master/platform/zoul)
 * [RIOT OS](https://github.com/RIOT-OS/RIOT/tree/master/boards/remote)
 
+A current [OpenWSN port](https://github.com/alignan/openwsn-fw/tree/pull/remote-update) is currently under work.
+
+
+
 ## Online documentation
 
 Please find below more relevant information about your RE-Mote platform, such as the datasheet and pin-out, but also useful resources like specific how-to's and guides.
