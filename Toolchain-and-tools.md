@@ -3,7 +3,7 @@
 To start working with the Zolertia platforms you only need three things:
 
 * ~~Get the source code~~
-* A toolchain to compile the source code
+* **A toolchain to compile the source code**
 * ~~A tool to program the compiled code to the Zolertia platforms~~
 * ~~And other tools to make your life and work easier~~
 
