@@ -14,21 +14,16 @@ If you made it to this point, let's get started!
 
 ## Zolertia platforms
 
+### The Zoul module
+
+The Zoul module is the new heart and soul of the new line of Zolertia platforms.  It comprises the powerful [CC2538](http://www.ti.com/product/cc2538) with 32-bit ARM Cortex-M3 (32MHz, 32KB RAM and 512KB flash) System on Chip (SoC), with hardware security acceleration, USB 2.0 and dual band support: a built-in 2.4 GHz and 863-950 MHz radio interfaces compatible with the IEEE 802.15.4 standard.  The following platforms have a zoul inside:
+
+* [Zolertia RE-Mote Platform](https://github.com/Zolertia/Resources/wiki/RE-Mote)
+* Firefly breakout board
+
 ### The Z1 mote
 
 The Z1 mote was Zolertia's first commercially available platform, it has been around for more than 5 years and it has been widely used in more than 23 countries, featured in more than 40 scientific publications, and it has been part of the academic and research community since its launch.  The Z1 has a MSP430 16-bit MCU (16 MHz, 8 Kb RAM and 92 Kb flash), a 2.4 GHz radio interface compatible with the IEEE 802.15.4 standard, 2 on-board digital sensors (temperature and 3-axis accelerometer) and an external flash memory.
-
-### The Zoul module
-
-The Zoul module is the new heart and soul of the new line of Zolertia platforms, it comprises a powerful 32-bit ARM Cortex-M3 (32 MHz, 32 Kb RAM and 512 Kb flash) System on Chip (SoC), with hardware security acceleration, USB 2.0 and dual band support: a built-in 2.4 GHz and 863-950 MHz radio interfaces compatible with the IEEE 802.15.4 standard (the radios are also PHY/MAC compatible with Thread and SIGFOX).  The following platforms have a zoul inside:
-
-#### [Zolertia RE-Mote Platform](https://github.com/Zolertia/Resources/wiki/RE-Mote)
-
-The RE-Mote is a hardware development platform designed jointly with universities and industrial partners, in the frame of the European research project RERUM (REliable, Resilient and secUre IoT for sMart city applications).  The RE-Mote aims to fill the gap of existing IoT platforms lacking an industrial-grade design and ultra-low power consumption, yet allowing makers and researchers alike to develop IoT applications and connected products.
-
-#### Firefly breakout board
-
-The Firefly is a breakout board designed to inspire.  It exposes the most basic Zoul features, sporting only the most down-to-core features to work with the Zoul
 
 ## Supported Operative Systems
 
