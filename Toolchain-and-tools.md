@@ -2,9 +2,9 @@
 
 To start working with the Zolertia platforms you only need three things:
 
-* ~~Get the source code~~
+* [~~Get the source code~~](https://github.com/Zolertia/Resources/wiki/Get-the-Code)
 * **A toolchain to compile the source code**
-* ~~A tool to program the compiled code to the Zolertia platforms~~
+* [~~A tool to program the compiled code to the Zolertia platforms~~](https://github.com/Zolertia/Resources/wiki/Program-the-Zolertia-platforms)
 * ~~And other tools to make your life and work easier~~
 
 In this section we are going to show you how to install the [toolchain](https://en.wikipedia.org/wiki/Toolchain), a set of tools and libraries to turn your code into an executable, allowing you to program in your Operative System (Linux, Windows, OSX), applications to run inside the Zolertia platforms.
