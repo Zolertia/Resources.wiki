@@ -1,0 +1,1 @@
+<center>Wiki maintained by <a href="https://zolertia.io" target="_blank">Zolertia S.L</a>, 2014-2016. <a href="mailto:support@zolertia.io?subject=Zolertia Wiki GH request - ">Contact us</a></center></center>
