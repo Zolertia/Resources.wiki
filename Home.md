@@ -22,7 +22,7 @@ The Z1 mote was Zolertia's first commercially available platform, it has been ar
 
 The Zoul module is the new heart and soul of the new line of Zolertia platforms, it comprises a powerful 32-bit ARM Cortex-M3 (32 MHz, 32 Kb RAM and 512 Kb flash) System on Chip (SoC), with hardware security acceleration, USB 2.0 and dual band support: a built-in 2.4 GHz and 863-950 MHz radio interfaces compatible with the IEEE 802.15.4 standard (the radios are also PHY/MAC compatible with Thread and SIGFOX).  The following platforms have a zoul inside:
 
-#### Zolertia RE-Mote platform
+#### [Zolertia RE-Mote Platform](https://github.com/Zolertia/Resources/wiki/RE-Mote)
 
 The RE-Mote is a hardware development platform designed jointly with universities and industrial partners, in the frame of the European research project RERUM (REliable, Resilient and secUre IoT for sMart city applications).  The RE-Mote aims to fill the gap of existing IoT platforms lacking an industrial-grade design and ultra-low power consumption, yet allowing makers and researchers alike to develop IoT applications and connected products.
 
@@ -52,6 +52,11 @@ This section contains the latest available information of Zolertia platforms, in
 
 * Zolertia Z1 mote
 * RE-Mote platform
+
+### Pin-Out
+
+* Zolertia Z1 mote
+* [RE-Mote platform](https://github.com/Zolertia/Resources/wiki/RE-Mote#re-mote-pin-out)
 
 ### Design files
 
