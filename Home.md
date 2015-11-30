@@ -14,6 +14,12 @@ If you made it to this point, let's get started!
 
 ## Zolertia platforms
 
+### The Z1 mote
+
+### Zolertia RE-Mote platform
+
+### Firefly breakout board
+
 ## Tools and Resources
 
 ## Online documentation
