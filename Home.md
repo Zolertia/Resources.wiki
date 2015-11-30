@@ -30,6 +30,18 @@ The RE-Mote is a hardware development platform designed jointly with universitie
 
 The Firefly is a breakout board designed to inspire.  It exposes the most basic Zoul features, sporting only the most down-to-core features to work with the Zoul
 
+## Supported Operative Systems
+
+As embedded devices are meant to run on constrained resources, normally it can run applications as [bare metal](https://en.wikipedia.org/wiki/Bare_machine), or running an Operative System specifically designed for embedded systems.
+
+Zolertia platforms have been ported to the following Open Source Operative Systems:
+
+* **Contiki OS** is an open source operating system for networked, memory-constrained systems with a particular focus on low-power wireless Internet of Things devices.  It supports a full IP network stack IPv4 and IPv6), with standard IP protocols such as UDP, TCP, and HTTP, in addition to the new low-power standards like 6lowpan, RPL, and CoAP.
+
+* **RIOT** is an operating system designed for a low memory footprint, high energy efficiency, real-time capabilities, a modular and configurable communication stack, and support for a wide range of low-power devices. RIOT provides a microkernel, utilities like cryptographic libraries, data structures (bloom filters, hash tables, priority queues), or a shell, different network stacks.
+
+Alternatively you can use the stacks and source code available from Texas Instruments to build your own application, it has an extensive support for wireless communication and driver libraries.
+
 ## Tools and Resources
 
 ## Online documentation
