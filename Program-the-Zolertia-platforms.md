@@ -38,15 +38,36 @@ Todo
 
 ### Zolertia RE-Mote platform
 
-The RE-Mote uses the [**cc2538-bsl**](https://github.com/JelmerT/cc2538-bsl) python script developed by [Jelmer Tiete](https://github.com/JelmerT).  The script is commonly used in both Contiki and RIOT to flash the CC2538 and the Zoul based platforms like the RE-Mote, so it will be already available in your working copy.
+The RE-Mote uses the [**cc2538-bsl**](https://github.com/JelmerT/cc2538-bsl) python script developed by [Jelmer Tiete](https://github.com/JelmerT).  The script is commonly used in both Contiki and RIOT to flash the CC2538 and the Zoul based platforms like the RE-Mote, so it will be already available in your working copy, **no need to download twice!**
 
 If you want to get the script for external use, below are instructions to clone:
 
     git clone https://github.com/JelmerT/cc2538-bsl
     cd cc2538-bsl
 
+You might need to install the following dependencies:
+
+    pip install intelhex
+    pip install python-magic
+
 And then to flash the devices:
 
     python tools/cc2538-bsl.py -e -w -v -p /dev/ttyUSB0 image.bin
 
 Replace `/dev/ttyUSB0` accordingly depending on your operative system (`COM10`, `/dev/tty.SLAB_USBtoUART`) and the assigned port, and `image.bin` with the name of the binary (`.elf` or `.bin`) or image to flash to the devices.
+
+A similar output should appear if the device has been properly flashed:
+
+    Opening port /dev/ttyUSB0, baud 500000
+    Reading data from zoul-demo.bin
+    Firmware file: Raw Binary
+    Connecting to target...
+    CC2538 PG2.0: 512KB Flash, 32KB SRAM, CCFG at 0x0027FFD4
+    Primary IEEE Address: 06:16:0E:74:00:12:4B:00
+    Erasing 524288 bytes starting at address 0x00200000
+        Erase done
+    Writing 524288 bytes starting at address 0x00200000
+    Write 16 bytes at 0x0027FFF0F8
+        Write done                                
+    Verifying by comparing CRC32 calculations.
+        Verified (match: 0x8e273276)
