@@ -38,4 +38,15 @@ Todo
 
 ### Zolertia RE-Mote platform
 
-The RE-Mote uses the [**cc2538-bsl**](https://github.com/JelmerT/cc2538-bsl)
+The RE-Mote uses the [**cc2538-bsl**](https://github.com/JelmerT/cc2538-bsl) python script developed by [Jelmer Tiete](https://github.com/JelmerT).  The script is commonly used in both Contiki and RIOT to flash the CC2538 and the Zoul based platforms like the RE-Mote, so it will be already available in your working copy.
+
+If you want to get the script for external use, below are instructions to clone:
+
+    git clone https://github.com/JelmerT/cc2538-bsl
+    cd cc2538-bsl
+
+And then to flash the devices:
+
+    python tools/cc2538-bsl.py -e -w -v -p /dev/ttyUSB0 image.bin
+
+Replace `/dev/ttyUSB0` accordingly depending on your operative system (`COM10`, `/dev/tty.SLAB_USBtoUART`) and the assigned port, and `image.bin` with the name of the binary (`.elf` or `.bin`) or image to flash to the devices.
