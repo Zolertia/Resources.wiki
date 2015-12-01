@@ -40,3 +40,7 @@ The RE-Mote in its current Revision A has the following pin-out:
 
 ![RE-Mote pin-out (front)](https://github.com/contiki-os/contiki/blob/master/platform/zoul/images/remote-pinout-front.png)
 ![RE-Mote pin-out (back)](https://github.com/contiki-os/contiki/blob/master/platform/zoul/images/remote-pinout-back.png)
+
+### Datasheets
+
+ToDo
