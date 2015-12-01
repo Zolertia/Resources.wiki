@@ -23,6 +23,8 @@ The Zoul module is the new heart and soul of the new line of Zolertia platforms.
 
 ### The Z1 mote
 
+![Zolertia Z1 mote](http://zolertia.sourceforge.net/wiki/images/4/4f/Z1-B-medium.png)
+
 The Z1 mote was Zolertia's first commercially available platform, it has been around for more than 5 years and it has been widely used in more than 23 countries, featured in more than 40 scientific publications, and it has been part of the academic and research community since its launch.  The Z1 has a MSP430 16-bit MCU (16 MHz, 8 Kb RAM and 92 Kb flash), a 2.4 GHz radio interface compatible with the IEEE 802.15.4 standard, 2 on-board digital sensors (temperature and 3-axis accelerometer) and an external flash memory.
 
 ## Supported Operative Systems
