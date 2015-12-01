@@ -10,7 +10,11 @@ Here it is what you need to get started:
 
 ## The right tools
 
+    git clone --recursive https://github.com/Zolertia/Resources.git Zolertia
+    cd Zolertia
+    git submodule init && git submodule update
 
+## And the right applications    
 
 ## Looking for more projects and examples?
 
