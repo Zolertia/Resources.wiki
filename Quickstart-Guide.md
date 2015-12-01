@@ -10,3 +10,12 @@ Here it is what you need to get started:
 
 ## The right tools
 
+
+
+## Looking for more projects and examples?
+
+Todo: add hackster page
+
+## I'm done with the basics, now onto something more
+
+Todo: point to the in-depth tutorials
