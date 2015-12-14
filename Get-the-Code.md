@@ -13,6 +13,8 @@ Depending on your choice there are different ways to get the code, read below fo
 
 ## Contiki OS
 
+![](http://d1fohg17mj6x9u.cloudfront.net/Awards/categories/OpenSource/contiki.jpg)
+
 All Zolertia platforms are officially ported and maintained in Contiki, first with the Z1 mote almost 5 years now and now the newly added Zoul based platforms, such as the RE-Mote, continuing a long term tradition to contribute to the Open Source community.  Zolertia has extensively worked in Contiki for some time now and is now an [official contributor](https://github.com/orgs/contiki-os/people).
 
 ### Links
@@ -31,7 +33,9 @@ This will fetch and download the Contiki repository and all submodules.
 
 ## RIOT OS
 
-Both Zolertia Z1 mote and the RE-Mote platforms are officially ported to RIOT as its [5th release](https://github.com/RIOT-OS/RIOT/tree/2015.09-branch).  RIOT is a young and vibrant OS with a very promising path, quickly growing in both members and features, we are thrilled to be part of this!
+![](http://www.riot-os.org/images/logo-large.png)
+
+Both the Zolertia Z1 mote and the RE-Mote platforms are officially ported to RIOT as its [5th release](https://github.com/RIOT-OS/RIOT/tree/2015.09-branch).  RIOT is a young and vibrant OS with a very promising path, quickly growing in both members and features, we are thrilled to be part of this!
 
 ### Links
 
