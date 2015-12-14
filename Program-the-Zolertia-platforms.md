@@ -71,3 +71,19 @@ A similar output should appear if the device has been properly flashed:
         Write done                                
     Verifying by comparing CRC32 calculations.
         Verified (match: 0x8e273276)
+
+Note: if this doesn't seems to work with you, you should in any case ensure you are using the latest `cc2538-bsl` script.  The current version correspond to the following commit:
+
+    commit 6185d8b16f10047053fd57000a552340273d7d85
+    Merge: f1f070d 6954b14
+    Author: Jelmer Tiete <jelmer@tiete.be>
+    Date:   Mon Nov 9 23:32:22 2015 +0100
+        Merge pull request #46 from g-oikonomou/bugfix/cc2538-ram-size
+        Fix CC2538 RAM size calculation
+
+To find out if your version matches or supersedes the above then you are good to go.  In Contiki this script lives in `tools/cc2538-bsl`, in RIOT at `dist/tools/cc2538-bsl`.
+
+If you are running Contiki and have a version behind the aforementioned, run the following commands at the top of contiki root location:
+
+    git submodule init
+    git submodule update
