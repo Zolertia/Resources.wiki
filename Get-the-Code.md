@@ -31,8 +31,8 @@ To get a [working copy](http://rogerdudler.github.io/git-guide/) of any of the a
 
 This will fetch and download the Contiki repository and all submodules.
 
-<div class="github-card" data-github="https://github.com/alignan/IPv6-WSN-book" data-width="400" data-height="" data-theme="medium"></div>
-<script src="//cdn.jsdelivr.net/github-cards/latest/widget.js"></script>
+For further reading you can also check out the [IoT in 5 days](https://github.com/alignan/IPv6-WSN-book) workbook, heavily based in Contiki with examples and how-to guides based on Zolertia's platforms.
+
 ## RIOT OS
 
 ![](http://www.riot-os.org/images/logo-large.png)
