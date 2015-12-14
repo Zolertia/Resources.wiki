@@ -1,5 +1,7 @@
 # Zolertia Online Resources and documentation
 
+![](http://i.imgur.com/IbjCpd7l.jpg)
+
 Hello! welcome to Zolertia!
 
 This resource page will show you how to setup and use the Zolertia platforms to connect your sensors, actuators and devices to Internet.
