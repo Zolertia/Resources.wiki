@@ -53,4 +53,4 @@ Pending to add
 
 ### Specific guides
 
-* [Enable dual radio support](https://github.com/Zolertia/Resources/wiki/RE-Mote-2.4GHz-dual-antenna)
+* [Enable dual radio support](https://github.com/Zolertia/Resources/wiki/RE-Mote-2.4GHz-dual-antenna): learn how to mount a ceramic chip antenna or an U.Fl connector, to use both 2.4GHz and 868/915MHz radios at the same time.
