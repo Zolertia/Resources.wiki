@@ -2,6 +2,8 @@
 
 The RE-Mote is a hardware development platform designed jointly with universities and industrial partners, in the frame of the European research project [RERUM (REliable, Resilient and secUre IoT for sMart city applications)](https://ict-rerum.eu/).  The RE-Mote aims to fill the gap of existing IoT platforms lacking an industrial-grade design and ultra-low power consumption, yet allowing makers and researchers alike to develop IoT applications and connected products.
 
+
+
 The platform is based in the Texas Instruments CC2538 ARM Cortex-M3 system on chip (SoC), with an on-board 2.4 GHz IEEE 802.15.4 RF interface, running at up to 32 MHz with 512 KB of programmable flash and 32 KB of RAM, bundled with a Texas Instruments CC1200 868/915 MHz RF transceiver to allow dual band operation. The RE-Mote in a nutshell packs:
 
 * ISM 2.4-GHz IEEE 802.15.4 & Zigbee compliant radio.
