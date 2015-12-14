@@ -49,4 +49,8 @@ The RE-Mote in its current Revision A has the following pin-out:
 
 ### Datasheets
 
-ToDo
+Pending to add
+
+### Specific guides
+
+* [Enable dual radio support](https://github.com/Zolertia/Resources/wiki/RE-Mote-2.4GHz-dual-antenna)
