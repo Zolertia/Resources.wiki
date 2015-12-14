@@ -4,7 +4,7 @@ Here it is what you need to get started:
 
 ## Hardware
 
-![](http://i.imgur.com/Mfh4Ldh.jpg)
+![](http://i.imgur.com/qTt0DN6l.jpg)
 
 * At least 2 [RE-Mote]() platforms or similar ([Firefly](), etc.)  Check out the [Platform](https://github.com/Zolertia/Resources/wiki#zolertia-platforms) page for more information on available platforms, and of course, check out [Zolertia Store](http://zolertia.io/store) for products and offers.
 
@@ -16,7 +16,9 @@ Here it is what you need to get started:
     cd Zolertia
     git submodule init && git submodule update
 
-## And the right applications    
+## And the right applications
+
+TODO
 
 ## Looking for more projects and examples?
 
