@@ -16,7 +16,7 @@ The platform is based in the Texas Instruments CC2538 ARM Cortex-M3 system on ch
 * Wide range DC Power input: 3.3-16 V.
 * Small form-factor (73 x 40 mms).
 * MicroSD (over SPI).
-* On board RTC (programmable real time clock) and external watchdog timer (WDT).
+* On board RTCC (programmable real time clock calendar) and external watchdog timer (WDT).
 * Programmable RF switch to connect an external antenna either to the 2.4 GHz or to the Sub 1 GHz RF interface through the RP-SMA connector.
 
 ## Supported Operative systems
@@ -28,7 +28,13 @@ The RE-Mote platform (current Revision A) has been successfully ported to the fo
 
 A current [OpenWSN port](https://github.com/alignan/openwsn-fw/tree/pull/remote-update) is currently under work.
 
+## What do I need to start working with the RE-Mote?
 
+Only a few steps are required to start working:
+
+* [X] [Get the source code from your favourite Operative System](https://github.com/Zolertia/Resources/wiki/Get-the-Code)
+* [X] [Install the magic to compile your code](https://github.com/Zolertia/Resources/wiki/Toolchain-and-tools)
+* [X] [Just and USB cable and start programming!](https://github.com/Zolertia/Resources/wiki/Program-the-Zolertia-platforms)
 
 ## Online documentation
 
