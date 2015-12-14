@@ -52,6 +52,8 @@ To get a working copy of any of the above repositories:
 
 ## Texas Instruments Support
 
+![](http://www.ti.com/lsds/media/images/wireless_connectivity/system-on-chip.png)
+
 Texas Instruments has made available a set of resources to get you started.  Note that you must register in Texas Instruments site to get access to the software resources.  The following information is taken from Texas Instruments site (all rights belong to them!).
 
 ### CC2538 foundation firmware
