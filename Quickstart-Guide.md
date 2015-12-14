@@ -4,7 +4,7 @@ Here it is what you need to get started:
 
 ## Hardware
 
-<a href="http://imgur.com/hG7z1H5"><img src="http://i.imgur.com/hG7z1H5.jpg" title="source: imgur.com" /></a>
+![](http://i.imgur.com/Mfh4Ldh.jpg)
 
 * At least 2 [RE-Mote]() platforms or similar ([Firefly](), etc.)  Check out the [Platform](https://github.com/Zolertia/Resources/wiki#zolertia-platforms) page for more information on available platforms, and of course, check out [Zolertia Store](http://zolertia.io/store) for products and offers.
 
