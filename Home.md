@@ -18,12 +18,14 @@ If you made it to this point, let's get started!
 
 ### The Zoul module
 
-![](http://drive.google.com/uc?export=view&id=0B1xz6K9Dqu_CdGF5T1ZKc25ZWm8)
+![](http://i.imgur.com/4bV6lyYl.png)
 
-The Zoul module is the new heart and soul of the new line of Zolertia platforms.  It comprises the powerful [CC2538](http://www.ti.com/product/cc2538) with 32-bit ARM Cortex-M3 (32MHz, 32KB RAM and 512KB flash) System on Chip (SoC), with hardware security acceleration, USB 2.0 and dual band support: a built-in 2.4 GHz and 863-950 MHz radio interfaces ([CC1200](http://www.ti.com/product/cc1200)) compatible with the IEEE 802.15.4 standard.  The following platforms have a zoul inside:
+The Zoul module is the new **heart and soul** of the new line of Zolertia platforms.  It comprises the powerful [CC2538](http://www.ti.com/product/cc2538) with 32-bit ARM Cortex-M3 (32MHz, 32KB RAM and 512KB flash) System on Chip (SoC), with hardware security acceleration, USB 2.0 and dual band support: a built-in 2.4 GHz and 863-950 MHz radio interfaces ([CC1200](http://www.ti.com/product/cc1200)) compatible with the IEEE 802.15.4 standard.  The following platforms have a zoul inside:
 
 * [Zolertia RE-Mote Platform](https://github.com/Zolertia/Resources/wiki/RE-Mote)
 * Firefly breakout board
+
+The Zoul-based platforms are the next platforms generation from Zolertia, allowing to scale from prototyping to production in a short time, by providing a price-entry level to boost to the market.
 
 ### The Z1 mote
 
