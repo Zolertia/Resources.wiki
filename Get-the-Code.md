@@ -13,7 +13,7 @@ Depending on your choice there are different ways to get the code, read below fo
 
 ## Contiki OS
 
-![](http://d1fohg17mj6x9u.cloudfront.net/Awards/categories/OpenSource/contiki.jpg)
+![](http://i1.wp.com/internetofthings.electronicsforu.com/wp-content/uploads/2013/04/Screen-Shot-2013-04-24-at-11.43.13-AM.png)
 
 All Zolertia platforms are officially ported and maintained in Contiki, first with the Z1 mote almost 5 years now and now the newly added Zoul based platforms, such as the RE-Mote, continuing a long term tradition to contribute to the Open Source community.  Zolertia has extensively worked in Contiki for some time now and is now an [official contributor](https://github.com/orgs/contiki-os/people).
 
