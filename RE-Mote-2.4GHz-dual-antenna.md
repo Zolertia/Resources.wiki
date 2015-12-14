@@ -41,6 +41,7 @@ The RE-Mote has an on-board radio switch in charge of enabling one or another ra
 
 The easiest way is to enable the `REMOTE_DUAL_RF_ENABLED` flag (include in your application `Makefile` or `project-conf.h` file, this will enable the following block, selecting as default the `ANTENNA_SW_SELECT_SUBGHZ` at boot.
 
+````
   #if REMOTE_DUAL_RF_ENABLED
   #define ANTENNA_SW_SELECT_DEFAULT ANTENNA_SW_SELECT_SUBGHZ
   #else /* REMOTE_DUAL_RF_ENABLED */
@@ -50,6 +51,7 @@ The easiest way is to enable the `REMOTE_DUAL_RF_ENABLED` flag (include in your 
   #define ANTENNA_SW_SELECT_DEFAULT ANTENNA_SW_SELECT_DEF_CONF
   #endif /* ANTENNA_SW_SELECT_DEF_CONF */
   #endif /* REMOTE_DUAL_RF_ENABLED */
+````
 
 Or from your application just add the following:
 
