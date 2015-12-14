@@ -32,7 +32,7 @@ A current [OpenWSN port](https://github.com/alignan/openwsn-fw/tree/pull/remote-
 
 Only a few steps are required to start working:
 
-* [X] [Get the source code from your favourite Operative System](https://github.com/Zolertia/Resources/wiki/Get-the-Code)
+* [X] [Get your favourite Operative System source code](https://github.com/Zolertia/Resources/wiki/Get-the-Code)
 * [X] [Install the magic to compile your code](https://github.com/Zolertia/Resources/wiki/Toolchain-and-tools)
 * [X] [Just and USB cable and start programming!](https://github.com/Zolertia/Resources/wiki/Program-the-Zolertia-platforms)
 
