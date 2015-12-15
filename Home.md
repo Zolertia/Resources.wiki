@@ -38,9 +38,11 @@ The Z1 mote was Zolertia's first commercially available platform, it has been ar
 
 ## How does networking works?
 
+![](http://www.ti.com/lsds/media/images/wireless_connectivity/20979_6LowPan_mesh.jpg)
+
 Zolertia platforms support IPv6 over 6LoWPAN, that is, IP-based devices able to communicate to other devices such as WiFi/Ethernet connected objects, cloud-based systems and applications, from anywhere in the world as it can use global and unique addresses.  The wireless network is self-formed and self-healing, it uses routing protocols that allow to create a mesh of devices, capable of finding and maintaining the best routes to other neighbours, and extending the radio coverage effectively by forwarding messages from one neighbour to another, hopping beyond the limitation of the radio range... even if the RE-Mote long range radio allows single hops distances of over kilometres! Imagine the geographical distance covered in 3 or more hops!
 
-Check out the section ["how networking in done with Zolertia platforms"](https://github.com/Zolertia/Resources/wiki/RE-Mote-networking), to get a glimpse about the mesh, Internet of Things protocols supported and how we save energy using sleepy devices.
+Check out the section ["how networking is done with Zolertia platforms"](https://github.com/Zolertia/Resources/wiki/RE-Mote-networking), to get a glimpse about the mesh, Internet of Things protocols supported and how we save energy using sleepy devices.
 
 ## Supported Operative Systems
 
