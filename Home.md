@@ -36,6 +36,12 @@ The Zoul-based platforms are the next platforms generation from Zolertia, allowi
 
 The Z1 mote was Zolertia's first commercially available platform, it has been around for more than 5 years and it has been widely used in more than 23 countries, featured in more than 40 scientific publications, and it has been part of the academic and research community since its launch.  The Z1 has a MSP430 16-bit MCU (16 MHz, 8 Kb RAM and 92 Kb flash), a 2.4 GHz radio interface compatible with the IEEE 802.15.4 standard, 2 on-board digital sensors (temperature and 3-axis accelerometer) and an external flash memory.
 
+## How does networking works?
+
+Zolertia platforms support IPv6 over 6LoWPAN, that is, IP-based devices able to communicate to other devices such as WiFi/Ethernet connected objects, cloud-based systems and applications, from anywhere in the world as it can use global and unique addresses.  The wireless network is self-formed and self-healing, it uses routing protocols that allow to create a mesh of devices, capable of finding and maintaining the best routes to other neighbours, and extending the radio coverage effectively by forwarding messages from one neighbour to another, hopping beyond the limitation of the radio range... even if the RE-Mote long range radio allows single hops distances of over kilometres! Imagine the geographical distance covered in 3 or more hops!
+
+Check out the section ["how networking in done with Zolertia platforms"](https://github.com/Zolertia/Resources/wiki/RE-Mote-networking), to get a glimpse about the mesh, Internet of Things protocols supported and how we save energy using sleepy devices.
+
 ## Supported Operative Systems
 
 As embedded devices are meant to run on constrained resources, normally it can run applications as [bare metal](https://en.wikipedia.org/wiki/Bare_machine), or running an Operative System specifically designed for embedded systems.
