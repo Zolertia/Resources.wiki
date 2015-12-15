@@ -2,7 +2,13 @@
 
 The RE-Mote is a hardware development platform designed jointly with universities and industrial partners, in the frame of the European research project [RERUM (REliable, Resilient and secUre IoT for sMart city applications)](https://ict-rerum.eu/).  The RE-Mote aims to fill the gap of existing IoT platforms lacking an industrial-grade design and ultra-low power consumption, yet allowing makers and researchers alike to develop IoT applications and connected products.
 
-The platform is based in the Texas Instruments CC2538 ARM Cortex-M3 system on chip (SoC), with an on-board 2.4 GHz IEEE 802.15.4 RF interface, running at up to 32 MHz with 512 KB of programmable flash and 32 KB of RAM, bundled with a Texas Instruments CC1200 868/915 MHz RF transceiver to allow dual band operation. The RE-Mote in a nutshell packs:
+![](http://i.imgur.com/IbjCpd7.jpg)
+
+The platform is based in the Texas Instruments CC2538 ARM Cortex-M3 system on chip (SoC), with an on-board 2.4 GHz IEEE 802.15.4 RF interface, running at up to 32 MHz with 512 KB of programmable flash and 32 KB of RAM, bundled with a Texas Instruments CC1200 868/915 MHz RF transceiver to allow dual band operation.
+
+## RE-Mote features
+
+The RE-Mote in a nutshell packs:
 
 * ISM 2.4-GHz IEEE 802.15.4 & Zigbee compliant radio.
 * ISM 863-950-MHz ISM/SRD band IEEE 802.15.4 compliant radio.
@@ -14,10 +20,35 @@ The platform is based in the Texas Instruments CC2538 ARM Cortex-M3 system on ch
 * Programming over BSL without requiring to press any button to enter bootloader mode.
 * Built-in battery charger (500 mA), facilitating Energy Harvesting and direct connection to Solar Panels and to standards LiPo batteries.
 * Wide range DC Power input: 3.3-16 V.
-* Small form-factor (73 x 40 mms).
+* Small form-factor (73 x 40 mm).
 * MicroSD (over SPI).
 * On board RTCC (programmable real time clock calendar) and external watchdog timer (WDT).
 * Programmable RF switch to connect an external antenna either to the 2.4 GHz or to the Sub 1 GHz RF interface through the RP-SMA connector.
+* Supported in Open Source Operative Systems as [Contiki](http://contiki-os.org/), [RIOT](http://www.riot-os.org/) and [OpenWSN](https://openwsn.atlassian.net/wiki/pages/viewpage.action?pageId=688187) (in progress).
+
+## What does the above means? what can I do with the RE-Mote?
+
+All sort of cool stuff! from building a fast prototype to watering your garden automatically to scale your very own connected product into the mass market in no time! how? by having the required components to fasten your development bundled in a single board:
+
+* [X] Two radios to use both residential/indoor and long-range applications. The maximum range is between 100 meters and 20 km, with highly configurable radio parameters such as modulation, data rate, transmission power, etc.
+
+* [X] Two radios (short and long range), compatible with existing and trending protocols such as [Thread](http://threadgroup.org) and [SIGFOX](http://www.sigfox.com/en), but you can also develop your own applications on top of very well supported protocols like [6LoWPAN](https://en.wikipedia.org/wiki/6LoWPAN) and [IEEE 802.15.4](https://en.wikipedia.org/wiki/IEEE_802.15.4), without vendor restrictions or licenses
+
+* [X] Ultra-low power operation, ranging from 1uA to 150nA, what does this mean? you can power your application theoretically for more than 10 years, do the math: a pair of 2xAA batteries has a 2300mAh capacity
+
+* [X] External storage over a micro SD card, to easily store and retrieve your data
+
+* [X] Battery charging, use rechargeable [LiPo batteries](https://en.wikipedia.org/wiki/Lithium_polymer_battery) without ANY external component.  Directly power with solar panels and other energy harvesting methods.  You can also recharge the batteries while the RE-Mote is connected over the USB
+
+* [X] Increased security with on-board hardware security (SHA2, AES-128/256, ECC-128/256 and RSA for secure key exchange)
+
+* [X] Industrial-grade robustness with an external watchdog timer to ensure the application runs without interruption, recovering from faults
+
+* [X] Real Time clock capabilities to develop applications based on real time information, like putting your devices to sleep and wake up every 5 minutes to send data only
+
+* [X] Available interfaces and connectors to plug-in directly any different sensors (analogue and digital)
+
+* [X] Supported in Open Source operative systems! benefit from a wide-world community of developers (working in Universities, research centres and developing the latest advancements in IoT), develop your application on top of well-proven and supported libraries and features.
 
 ## Supported Operative systems
 
