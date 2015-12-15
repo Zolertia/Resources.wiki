@@ -57,7 +57,7 @@ This section contains the latest available information of Zolertia platforms, in
 ### Datasheets
 
 * Zolertia Z1 mote
-* RE-Mote platform
+* [RE-Mote platform](https://github.com/Zolertia/Resources/wiki/Zolertia-Technical-documentation#the-re-mote-platform-documentation)
 
 ### Pin-Out
 
@@ -67,7 +67,7 @@ This section contains the latest available information of Zolertia platforms, in
 ### Design files
 
 * Zolertia Z1 mote
-* RE-Mote platform
+* [RE-Mote platform](https://github.com/Zolertia/Resources/wiki/Zolertia-Technical-documentation#the-re-mote-platform-documentation)
 
 ### Others
 
