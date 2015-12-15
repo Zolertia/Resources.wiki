@@ -55,8 +55,10 @@ The easiest way is to enable the `REMOTE_DUAL_RF_ENABLED` flag (include in your 
 
 Or from your application just add the following:
 
+````
   #include "antenna-sw.h"
   antenna_sw_select(ANTENNA_SW_SELECT_SUBGHZ);
+````
 
 ### Enabling both radios in RIOT
 
