@@ -50,6 +50,10 @@ You might need to install the following dependencies:
     pip install intelhex
     pip install python-magic
 
+Be sure to install the required CP2104 drivers (Linux users not not required as it is already installed):
+
+[Get the CP2104 driver](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx)
+
 And then to flash the devices:
 
     python tools/cc2538-bsl.py -e -w -v -p /dev/ttyUSB0 image.bin
