@@ -69,13 +69,13 @@ The same LEDs calls (`LEDS_RED`, `LEDS_BLUE`, `LEDS_GREEN`) can be used for both
 
 The Z1 mote has only one radio (2.4GHz), while the RE-Mote has two (2.4GHz and 868/915Mhz).  To select which radio interface to use with the RP-SMA connector for external antennas, add this in your `project-conf.h` file:
 
-** 868/915MHz **
+**868/915MHz**
 ````
 #define NETSTACK_CONF_RADIO       cc1200_driver
 #define ANTENNA_SW_SELECT_DEFAULT ANTENNA_SW_SELECT_SUBGHZ
 ````
 
-** 2.4GHz **
+**2.4GHz**
 ````
 #define NETSTACK_CONF_RADIO       cc2538_rf_driver
 #define ANTENNA_SW_SELECT_DEFAULT ANTENNA_SW_SELECT_2_4GHZ
