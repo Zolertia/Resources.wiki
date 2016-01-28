@@ -28,6 +28,8 @@ The RE-Mote in a nutshell packs:
 
 ## What does the above means? what can I do with the RE-Mote?
 
+![](http://i.imgur.com/uIm0m3j.png)
+
 All sort of cool stuff! from building a fast prototype to watering your garden automatically to scale your very own connected product into the mass market in no time! how? by having the required components to fasten your development bundled in a single board:
 
 * [X] Two radios to use both residential/indoor and long-range applications. The maximum range is between 100 meters and 20 km, with highly configurable radio parameters such as modulation, data rate, transmission power, etc.
