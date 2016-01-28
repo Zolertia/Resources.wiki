@@ -10,31 +10,34 @@ Below is a list of sensors and actuators known to be working with Zolertia platf
 * [[BMP085 Atmospheric pressure and temperature sensor | BMP085_BMP180]]
 * [[BMP180 Atmospheric pressure and temperature sensor | BMP085_BMP180]]
 * [[TSL2563 Ambient light sensor | TSL2563]]
-* IRTEC Motion sensor ()
-* MP3 shield
-* Sharp PM10 sensor
-* TMP102 temperature sensor
 
 ## Grove sensors and devices
 
-* Grove Light sensor
-* Grove LCD display with RGB backlight ()
-* Grove 3-axis gyroscope ()
-* Grove Motion sensor ()
-* Grove Loudness sensor ()
+* [[Grove Light sensor | Grove_light_sensor ]]
+* [[Grove LCD display with RGB backlight | Grove_RGB ]]
+* [[Grove 3-axis gyroscope | Grove_gyro ]]
+* [[Grove Motion sensor | Motion_sensor]]
+* [[Grove Loudness sensor | Loudness_sensor ]]
 
 ## Sparkfun sensors and devices
 
-* [TSL2561 breakout ambient light sensor](https://www.sparkfun.com/products/12055)
-* [[Sparkfun Weather Meter (Anemometer, Rain Gauge and Wind Vane) | Weather_Meter]]
+* [[TSL2561 breakout ambient light sensor (product ID 12055) | TSL2563]]
+* [[Weather Meter (Anemometer, Rain Gauge and Wind Vane) | Weather_Meter]]
 
 ## Adafruit sensors and devices
 
-* [SHT31-D temperature and humidity sensor](https://www.adafruit.com/products/2857), it should be pretty similar to the SHT21/SHT25.
-* [TSL2561 sensor (1980)](https://www.adafruit.com/products/1980)
-* [TSL2561 lux sensor (439)](https://www.adafruit.com/products/439)
-* [Flora Lux sensor](https://www.adafruit.com/products/1246)
+* [[SHT31-D temperature and humidity sensor (product ID 2857) | SHT21-SHT25]]
+* [[TSL2561 sensor (product ID 1980) | TSL2563 ]]
+* [[TSL2561 lux sensor (product ID 439) | TSL2563 ]]
+* [[Flora Lux sensor | TSL2563 ]]
 
 ## Phidget sensors
 
-* Rotation sensor 1109
+* [[Rotation sensor 1109]]
+
+## Others
+
+* [[IRTEC Motion sensor | Motion_sensor ]]
+* [[MP3 shield]]
+* [[Sharp PM10 sensor]]
+* [[TMP102 temperature sensor]]
