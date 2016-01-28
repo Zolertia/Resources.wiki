@@ -95,7 +95,7 @@ The RE-Mote uses the [Molex 5-pin WM4903-ND male header connector](http://datash
 
 The RE-Mote also has available 2 x ADC ports that can be used with the [Molex 3-pin WM4901-ND male header connector](http://www.digikey.es/product-detail/en/0705530002/WM4901-ND/114955), providing the normally used `GND` and `VCC` pins to connect analogue sensors.  Depending on the sensor power operation requirement you can use the ADC1 (3.3V) or the ADC3 (5V) (note that ADC2 is not exposed to a connector, but you can always solder a wire to it).  The pins are 2.54 mm spaced and the connector has the following pin-out:
 
-![](http://i.imgur.com/vh7aYVk.jpg)
+![](http://i.imgur.com/vh7aYVk.jpg?1)
 ![](http://i.imgur.com/hybXKYb.png)
 
 ### [Technical documentation](https://github.com/Zolertia/Resources/wiki/Zolertia-Technical-documentation#the-re-mote-platform-documentation)
