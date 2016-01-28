@@ -77,8 +77,6 @@ Temperature 24.57 ºC, Humidity 47.15 RH
 Temperature 24.56 ºC, Humidity 47.12 RH
 ````
 
-4. Troubleshooting
-
 If the above doesn't work, or if you see the following message:
 
 ````
