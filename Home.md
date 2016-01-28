@@ -24,9 +24,9 @@ The Zoul module is the new **heart and soul** of the new line of Zolertia platfo
 
 The following platforms have a zoul inside:
 
-* [Zolertia RE-Mote Platform](https://github.com/Zolertia/Resources/wiki/RE-Mote)
+* [[Zolertia RE-Mote Platform |RE-Mote]]
 
-* Firefly breakout board
+* [[Firefly breakout board | Firefly]]
 
 The Zoul-based platforms are the next platforms generation from Zolertia, allowing to scale from prototyping to production in a short time, by providing a price-entry level to boost to the market.
 
