@@ -98,6 +98,9 @@ The RE-Mote also has available 2 x ADC ports that can be used with the [Molex 3-
 ![](http://i.imgur.com/vh7aYVk.jpg?1)
 ![](http://i.imgur.com/hybXKYb.png)
 
+Note that some sensors and devices (like the ones from Grove) have a different pin spacing.  You can either solder your own wiring, or purchase ready to use [cables compatible with Grove digital and analogue cables](http://zolertia.io/store?field_product_catelog_tid=4).
+
+
 ### [Technical documentation](https://github.com/Zolertia/Resources/wiki/Zolertia-Technical-documentation#the-re-mote-platform-documentation)
 
 This section includes technical documentation such as the datasheet, schematics and others.  Click on the title or [here](https://github.com/Zolertia/Resources/wiki/Zolertia-Technical-documentation#the-re-mote-platform-documentation) to browse the available documents.  If you miss any other document, please drop us an email at <support@zolertia.io>
