@@ -78,6 +78,12 @@ The RE-Mote in its current Revision A has the following pin-out:
 ![RE-Mote pin-out (front)](https://github.com/contiki-os/contiki/blob/master/platform/zoul/images/remote-pinout-front.png)
 ![RE-Mote pin-out (back)](https://github.com/contiki-os/contiki/blob/master/platform/zoul/images/remote-pinout-back.png)
 
+### RE-Mote ports and connectors
+
+![](http://i.imgur.com/TF21Hin.png)
+
+![](http://i.imgur.com/J7aisKJ.png)
+
 ### [Technical documentation](https://github.com/Zolertia/Resources/wiki/Zolertia-Technical-documentation#the-re-mote-platform-documentation)
 
 This section includes technical documentation such as the datasheet, schematics and others.  Click on the title or [here](https://github.com/Zolertia/Resources/wiki/Zolertia-Technical-documentation#the-re-mote-platform-documentation) to browse the available documents.  If you miss any other document, please drop us an email at <support@zolertia.io>
