@@ -10,6 +10,7 @@ Below is a list of sensors and actuators known to be working with Zolertia platf
 * [[BMP085 Atmospheric pressure and temperature sensor | BMP085_BMP180]]
 * [[BMP180 Atmospheric pressure and temperature sensor | BMP085_BMP180]]
 * [[TSL2563 Ambient light sensor | TSL2563]]
+* [[LCD display with RGB backlight | Grove_RGB ]]
 
 ## Grove sensors and devices
 
