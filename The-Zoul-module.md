@@ -1,6 +1,6 @@
 # The Zoul
 
-The Zoul is a core module developed by Zolertia to target most IoT applications, providing a flexible and affordable module solution to integrate to most existing products and solutions, or ease the prototyping and production of new products in a short time.
+The Zoul is a core module developed by Zolertia to target most Internet of Things (IoT) applications and products, providing a flexible and affordable module solution to integrate to most existing products and solutions, or ease the prototyping and production of new products in a short time.
 
 ![The Zoul module](http://i.imgur.com/AREp6KX.png)
 
