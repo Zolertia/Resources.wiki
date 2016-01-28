@@ -23,9 +23,9 @@ The Zoul is based on TI's CC2538 system on chip (SoC), featuring an ARM Cortex-M
 
 The Zoul module is actively used in Industrial and consumer projects, ranging from lighting control systems to monitoring applications in Agriculture, Smart Cities and Health Care.  To ease the research, developing and prototyping of your own applications, we have developed the following hardware platforms depending on your scope:
 
-### The RE-Mote platform
+### [[The RE-Mote platform | RE-Mote]]
 
-The RE-Mote is an ultra-low power complete hardware development platform, packing years of experience and insight from [https://ict-rerum.eu/](academic and industry partners), developed to be easy to use, flexible to fit most Internet of Things applications, and complete as it packs essential features, such as a battery charger (to be used with solar panels and alike energy harvesting options), RTCC (Real Time Clock Calendar), Micro SD and more.
+The **[[RE-Mote| RE-Mote]]** is an ultra-low power complete hardware development platform, packing years of experience and insight from [academic and industry partners](https://ict-rerum.eu), developed to be easy to use, flexible to fit most Internet of Things applications, and complete as it packs essential features, such as a battery charger (to be used with solar panels and alike energy harvesting options), RTCC (Real Time Clock Calendar), Micro SD and more.
 
 ![The RE-Mote platform](http://i.imgur.com/uIm0m3j.png)
 
@@ -33,9 +33,9 @@ The RE-Mote doesn't require any external programming tools, just connect an USB 
 
 For more information about the RE-Mote [[Click Here | RE-Mote]]
 
-### The Firefly breakout board
+### [[The Firefly breakout board | Firefly]]
 
-The Firefly is an out-of-the-box Zoul implementation, packing only the essentials (RGB LEDs, buttons, programming over USB) to allow a down-to-core development, providing more available pins and peripherals for your application.
+The **[[Firefly]]** is an out-of-the-box Zoul implementation, packing only the essentials (RGB LEDs, buttons, programming over USB) to allow a down-to-core development, providing more available pins and peripherals for your application.
 
 ![Firefly breakout](http://i.imgur.com/VbcZXRX.png)
 
