@@ -21,7 +21,7 @@ The Zoul is based on TI's CC2538 system on chip (SoC), featuring an ARM Cortex-M
 
 ![Zoul based platforms](http://i.imgur.com/1Z1iHS4.png)
 
-The Zoul module is actively used in Industrial and consumer projects, ranging from lighting control systems to monitoring applications in Agriculture, Smart Cities and Health Care.  To ease the developing, prototyping and go to market of your own solution, 
+The Zoul module is actively used in Industrial and consumer projects, ranging from lighting control systems to monitoring applications in Agriculture, Smart Cities and Health Care.  To ease the research, developing and prototyping of your own applications, we have developed the following hardware platforms depending on your scope:
 
 ### The RE-Mote platform
 
@@ -52,9 +52,11 @@ The RE-Mote platform (current Revision A) has been successfully ported to the fo
 
 A current OpenWSN port is currently under work.
 
-## Online Documentation
+### [Online documentation](https://github.com/Zolertia/Resources/wiki/Zolertia-Technical-documentation#the-re-mote-platform-documentation)
 
 Zoul documentation (pin-out, datasheet, brochure, etc) will be updated in this section.  Also check our Resource repository at https://github.com/Zolertia/Resources for updated information.
+
+If you miss any other document, please drop us an email at <support@zolertia.io>
 
 ![Zoul dimensions](http://i.imgur.com/Gqj6Qjp.png)
 
