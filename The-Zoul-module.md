@@ -38,5 +38,7 @@ A current OpenWSN port is currently under work.
 
 ### Zoul pin-out
 
-[Imgur](http://i.imgur.com/x0XnoI8.png)
+![Zoul pin-out (front)](http://i.imgur.com/x0XnoI8.png)
+
+![Zoul pin-out (back)](http://i.imgur.com/07zfnNb.png)
 
