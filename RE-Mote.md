@@ -86,6 +86,12 @@ The RE-Mote in its current Revision A has the following pin-out:
 
 ![](http://i.imgur.com/J7aisKJ.png)
 
+## RE-Mote on-board connectors pin-out
+
+The RE-Mote uses the [Molex 5-pin WM4903-ND male header connector](http://datasheets.globalspec.com/ds/5843/DigiKey/6D12815C-098E-40A3-86A0-22A3C50B75BA) to connect digital sensors based on I2C and SPI protocols, as well as other sensors or actuators you may need to connect.  The pins are 2.54 mm spaced and the connector has the following pin-out:
+
+![](http://i.imgur.com/2DZ17PV.png)
+
 ### [Technical documentation](https://github.com/Zolertia/Resources/wiki/Zolertia-Technical-documentation#the-re-mote-platform-documentation)
 
 This section includes technical documentation such as the datasheet, schematics and others.  Click on the title or [here](https://github.com/Zolertia/Resources/wiki/Zolertia-Technical-documentation#the-re-mote-platform-documentation) to browse the available documents.  If you miss any other document, please drop us an email at <support@zolertia.io>
