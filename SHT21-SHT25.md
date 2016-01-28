@@ -2,6 +2,8 @@
 
 Available at [Zolertia store](http://zolertia.io/product/sensors/temp-humidity-sensor-sht21)
 
+![SHT21 digital temperature and humidity sensor](http://i.imgur.com/MahjXsT.jpg?1)
+
 ## Technical details
 
 * Digital temperature and relative humidity sensor, controlled over I2C.
@@ -13,6 +15,14 @@ Available at [Zolertia store](http://zolertia.io/product/sensors/temp-humidity-s
 
 ## Available documentation (manufacturer)
 
+* [Datasheet (Sensirion)](https://www.sensirion.com/products/digital-humidity-sensors-for-reliable-measurements/humidity-temperature-sensor-sht2x-digital-i2c-accurate/)
+
 ## Libraries and examples
 
-* Libraries
+Both Sensirion's SHT21 and SHT25 sensors are driver compatible and share the same library.
+
+The Contiki sensor library can be found at `platform/zoul/dev/sht25.c`, check out the most updated version in [Contiki repository](https://github.com/contiki-os/contiki/blob/master/platform/zoul/dev/sht25.c).
+
+In Contiki the SHT25sensor has been ported in the 
+
+![](http://i.imgur.com/dSCwjPx.jpg?1)
