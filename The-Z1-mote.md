@@ -22,3 +22,11 @@ The **Z1 mote** has been extensively ported to several operating systems:
 * [OpenWSN](https://github.com/openwsn-berkeley/openwsn-fw/tree/develop/bsp/boards/z1)
 * [TinyOS](https://github.com/tinyos/tinyos-main/tree/master/tos/platforms/z1)
 * [MansOS](http://mansos.edi.lv/)
+
+## Online documentation
+
+Please find below more relevant information about your Z1 platform, such as the datasheet and pin-out, but also useful resources like specific how-to's and guides.
+
+### [Technical documentation](https://github.com/Zolertia/Resources/wiki/Zolertia-Technical-documentation#zolertia-z1-platform-documentation)
+
+This section includes technical documentation such as the datasheet, schematics and others.  Click on the title or [here](https://github.com/Zolertia/Resources/wiki/Zolertia-Technical-documentation#zolertia-z1-platform-documentation) to browse the available documents.  If you miss any other document, please drop us an email at <support@zolertia.io>
