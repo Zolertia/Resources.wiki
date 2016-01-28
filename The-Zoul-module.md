@@ -2,6 +2,7 @@
 
 The Zoul is a core module developed by Zolertia to target most IoT applications, providing a flexible and affordable module solution to integrate to most existing products and solutions, or ease the prototyping and production of new products in a short time.
 
+![The Zoul module](http://i.imgur.com/AREp6KX.png)
 
 ## Zoul Features
 
@@ -18,11 +19,29 @@ The Zoul is based on TI's CC2538 system on chip (SoC), featuring an ARM Cortex-M
 
 ## Platforms based on the Zoul
 
+![Zoul based platforms](http://i.imgur.com/1Z1iHS4.png)
+
 The Zoul module is actively used in Industrial and consumer projects, ranging from lighting control systems to monitoring applications in Agriculture, Smart Cities and Health Care.  To ease the developing, prototyping and go to market of your own solution, 
 
 ### The RE-Mote platform
 
-### The Firefly
+The RE-Mote is an ultra-low power complete hardware development platform, packing years of experience and insight from [https://ict-rerum.eu/](academic and industry partners), developed to be easy to use, flexible to fit most Internet of Things applications, and complete as it packs essential features, such as a battery charger (to be used with solar panels and alike energy harvesting options), RTCC (Real Time Clock Calendar), Micro SD and more.
+
+![The RE-Mote platform](http://i.imgur.com/uIm0m3j.png)
+
+The RE-Mote doesn't require any external programming tools, just connect an USB cable and start developing!
+
+For more information about the RE-Mote [[Click Here | RE-Mote]]
+
+### The Firefly breakout board
+
+The Firefly is an out-of-the-box Zoul implementation, packing only the essentials (RGB LEDs, buttons, programming over USB) to allow a down-to-core development, providing more available pins and peripherals for your application.
+
+![Firefly breakout](http://i.imgur.com/VbcZXRX.png)
+
+The Firefly form factor allows to be used with breadboards, and fit most PCB designs.  The 831-928MHz printed PCB antenna allows operation without an external antenna, but the Firefly also provides 2 U.Fl connectors for cases external 2.4GHz and Sub-1GHz antennas are required.
+
+For more information about the Firefly [[Click Here | Firefly]]
 
 ## Supported Operative systems
 
@@ -43,4 +62,3 @@ Zoul documentation (pin-out, datasheet, brochure, etc) will be updated in this s
 
 ![Zoul pin-out (front)](http://i.imgur.com/x0XnoI8.png)
 ![Zoul pin-out (back)](http://i.imgur.com/07zfnNb.png)
-
