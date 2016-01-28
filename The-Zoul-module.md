@@ -50,7 +50,7 @@ The RE-Mote platform (current Revision A) has been successfully ported to the fo
 * [Contiki OS](https://github.com/contiki-os/contiki/tree/master/platform/zoul)
 * [RIOT OS](https://github.com/RIOT-OS/RIOT/tree/master/boards/remote)
 
-A current OpenWSN port is currently under work.
+A current [OpenWSN](https://openwsn.atlassian.net/wiki/pages/viewpage.action?pageId=688187) port is currently under work.
 
 ### [Online documentation](https://github.com/Zolertia/Resources/wiki/Zolertia-Technical-documentation#the-re-mote-platform-documentation)
 
