@@ -4,7 +4,7 @@ Below is a list of sensors and actuators known to be working with Zolertia platf
 
 ![](http://i.imgur.com/nqpmBat.jpg?1)
 
-## [Sensors from Zolertia](http://zolertia.io/store)
+## [Sensors and actuators from Zolertia](http://zolertia.io/store)
 
 * [[SHT21/SHT25 Temperature and Humidity sensor | SHT21-SHT25]]
 * [[BMP085 Atmospheric pressure and temperature sensor | BMP085_BMP180]]
@@ -14,14 +14,27 @@ Below is a list of sensors and actuators known to be working with Zolertia platf
 * MP3 shield
 * Sharp PM10 sensor
 * TMP102 temperature sensor
-* Sparkfun Weather Meter (Anemometer, Rain Gauge and Wind Vane)
 
-## Grove sensors and others
+## Grove sensors and devices
+
 * Grove Light sensor
 * Grove LCD display with RGB backlight ()
 * Grove 3-axis gyroscope ()
 * Grove Motion sensor ()
 * Grove Loudness sensor ()
 
+## Sparkfun sensors and devices
+
+* [TSL2561 breakout ambient light sensor](https://www.sparkfun.com/products/12055)
+* [[Sparkfun Weather Meter (Anemometer, Rain Gauge and Wind Vane) | Weather_Meter]]
+
+## Adafruit sensors and devices
+
+* [SHT31-D temperature and humidity sensor](https://www.adafruit.com/products/2857), it should be pretty similar to the SHT21/SHT25.
+* [TSL2561 sensor (1980)](https://www.adafruit.com/products/1980)
+* [TSL2561 lux sensor (439)](https://www.adafruit.com/products/439)
+* [Flora Lux sensor](https://www.adafruit.com/products/1246)
+
 ## Phidget sensors
+
 * Rotation sensor 1109
