@@ -2,6 +2,13 @@
 
 This section contains the links to the Datasheets, Schematics and other online resources to your Zolertia platforms.
 
+## Zoul module documentation
+
+* Zoul revision A
+  * Zoul datasheet (pending)
+  * Zoul schematics (pending)
+  * Zoul brochure (pending)
+
 ## The RE-Mote platform documentation
 
 * RE-Mote revision A
