@@ -18,7 +18,7 @@ Below is a list of sensors and actuators known to be working with Zolertia platf
 * [[Grove LCD display with RGB backlight | Grove_RGB ]]
 * [[Grove 3-axis gyroscope | Grove_gyro ]]
 * [[Grove Loudness sensor | Loudness_sensor ]]
-* [Grove Seeedstudio PIR motion sensor module | Motion_sensor]]
+* [[Grove Seeedstudio PIR motion sensor module | Motion_sensor]]
 * [[Grove Seeedstudio PIR sensor (blue) | Motion_sensor]]
 
 
