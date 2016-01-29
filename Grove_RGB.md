@@ -46,4 +46,6 @@ You should see:
 
 ![](http://i.imgur.com/1jNybET.gif)
 
-<iframe frameborder='0' height='270' scrolling='no' src='https://www.hackster.io/alinan/range-tests-made-easy-with-the-re-mote-and-lcd-6e78b3/embed?use_route=project' width='360'></iframe>
+For an extended example visit our hackster project showing [How to use the LCD display for open field distance tests](https://www.hackster.io/alinan/range-tests-made-easy-with-the-re-mote-and-lcd-6e78b3?ref=user&ref_id=5222&offset=0)
+
+[![](http://i.imgur.com/gzTyQWh.png?1)](https://www.hackster.io/alinan/range-tests-made-easy-with-the-re-mote-and-lcd-6e78b3?ref=user&ref_id=5222&offset=0)
