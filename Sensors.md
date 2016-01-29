@@ -38,7 +38,9 @@ Below is a list of sensors and actuators known to be working with Zolertia platf
 
 ## Phidget sensors
 
-* [[Rotation sensor 1109]]
+* [[Rotation sensor (1109) | Phidget_rotation]]
+* [[AC Voltage Sensor 0-250V (3507) | Phidget_vac ]]
+* [[i-Snail-VC-50 AC Current Sensor 50Amp (3502) | Phidget_cac ]]
 
 ## Others
 
