@@ -40,5 +40,5 @@ Below is a list of sensors and actuators known to be working with Zolertia platf
 
 * [[IRTEC Motion sensor | Motion_sensor ]]
 * [[MP3 shield]]
-* [[Sharp GP2Y1010AU0F dust sensor]]
+* [[Sharp GP2Y1010AU0F dust sensor | GP2Y1010AU0F]]
 * [[TMP102 temperature sensor]]
