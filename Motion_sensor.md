@@ -10,7 +10,7 @@ The Motion sensor driver is compatible with most existing Motion and Presence se
 * [Grove Seeedstudio PIR sensor (blue)](http://www.seeedstudio.com/depot/Grove-PIR-Motion-Sensor-p-802.html)
 * [Sparkfun PIR motion sensor (JST)](https://www.sparkfun.com/products/13285)
 
-![](http://i.imgur.com/nvHCrY4.jpg?1)
+![](http://i.imgur.com/guuWLqB.jpg?1)
 
 ## Technical details and documentation
 
