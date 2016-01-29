@@ -24,6 +24,7 @@ Below is a list of sensors and actuators known to be working with Zolertia platf
 
 * [[TSL2561 breakout ambient light sensor (product ID 12055) | TSL2563]]
 * [[Weather Meter (Anemometer, Rain Gauge and Wind Vane) | Weather_Meter]]
+* [[Compact dust sensor | GP2Y1010AU0F]]
 
 ## Adafruit sensors and devices
 
