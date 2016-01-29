@@ -16,11 +16,13 @@ If you made it to this point, let's get started!
 
 ## Zolertia platforms
 
-### The Zoul module
+### [[The Zoul module | The-Zoul-module]]
 
 ![](http://i.imgur.com/4bV6lyYl.png)
 
 The Zoul module is the new **heart and soul** of the new line of Zolertia platforms.  It comprises the powerful [CC2538](http://www.ti.com/product/cc2538) with 32-bit ARM Cortex-M3 (32MHz, 32KB RAM and 512KB flash) System on Chip (SoC), with hardware security acceleration, USB 2.0 and dual band support: a built-in 2.4 GHz and 863-950 MHz radio interfaces ([CC1200](http://www.ti.com/product/cc1200)) compatible with the IEEE 802.15.4 standard.
+
+Check out more Zoul related information in its [[ wiki page | The-Zoul-module]]
 
 The following platforms have a zoul inside:
 
@@ -30,11 +32,13 @@ The following platforms have a zoul inside:
 
 The Zoul-based platforms are the next platforms generation from Zolertia, allowing to scale from prototyping to production in a short time, by providing a price-entry level to boost to the market.
 
-### The Z1 mote
+### [[The Z1 mote | The-Z1-mote]]
 
 ![Zolertia Z1 mote](http://zolertia.sourceforge.net/wiki/images/4/4f/Z1-B-medium.png)
 
 The Z1 mote was Zolertia's first commercially available platform, it has been around for more than 5 years and it has been widely used in more than 23 countries, featured in more than 40 scientific publications, and it has been part of the academic and research community since its launch.  The Z1 has a MSP430 16-bit MCU (16 MHz, 8 Kb RAM and 92 Kb flash), a 2.4 GHz radio interface compatible with the IEEE 802.15.4 standard, 2 on-board digital sensors (temperature and 3-axis accelerometer) and an external flash memory.
+
+For more information visit [[ the Z1 wiki page | The-Z1-mote ]]
 
 ## How does networking works?
 
