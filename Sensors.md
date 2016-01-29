@@ -17,14 +17,17 @@ Below is a list of sensors and actuators known to be working with Zolertia platf
 * [[Grove Light sensor | Grove_light_sensor ]]
 * [[Grove LCD display with RGB backlight | Grove_RGB ]]
 * [[Grove 3-axis gyroscope | Grove_gyro ]]
-* [[Grove Motion sensor | Motion_sensor]]
 * [[Grove Loudness sensor | Loudness_sensor ]]
+* [Grove Seeedstudio PIR motion sensor module | Motion_sensor]]
+* [[Grove Seeedstudio PIR sensor (blue) | Motion_sensor]]
+
 
 ## Sparkfun sensors and devices
 
 * [[TSL2561 breakout ambient light sensor (product ID 12055) | TSL2563]]
 * [[Weather Meter (Anemometer, Rain Gauge and Wind Vane) | Weather_Meter]]
 * [[Compact dust sensor | GP2Y1010AU0F]]
+* [[Sparkfun PIR motion sensor (JST) | Motion_sensor]]
 
 ## Adafruit sensors and devices
 
