@@ -48,11 +48,11 @@ Zolertia platforms support IPv6 over 6LoWPAN, that is, IP-based devices able to 
 
 Check out the section ["how networking is done with Zolertia platforms"](https://github.com/Zolertia/Resources/wiki/RE-Mote-networking), to get a glimpse about the mesh, Internet of Things protocols supported and how we save energy using sleepy devices.
 
-## Supported Operative Systems
+## Supported Operating Systems
 
-As embedded devices are meant to run on constrained resources, normally it can run applications as [bare metal](https://en.wikipedia.org/wiki/Bare_machine), or running an Operative System specifically designed for embedded systems.
+As embedded devices are meant to run on constrained resources, normally it can run applications as [bare metal](https://en.wikipedia.org/wiki/Bare_machine), or running an Operating System specifically designed for embedded systems.
 
-Zolertia platforms have been ported to the following Open Source Operative Systems:
+Zolertia platforms have been ported to the following Open Source Operating Systems:
 
 * **Contiki OS** is an open source operating system for networked, memory-constrained systems with a particular focus on low-power wireless Internet of Things devices.  It supports a full IP network stack IPv4 and IPv6), with standard IP protocols such as UDP, TCP, and HTTP, in addition to the new low-power standards like 6lowpan, RPL, and CoAP.
 
