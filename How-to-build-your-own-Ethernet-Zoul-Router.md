@@ -4,7 +4,7 @@
 
 ![](http://i.imgur.com/bdxiXbF.jpg)
 
-In Contiki and other OS traditionally the border routers are implmented via a `tunslip6` script.  Tunslip is a tool used to bridge IP traffic between a host and a border router over a serial line. Tunslip creates a virtual network interface (tun) on the host side and uses SLIP (serial line internet protocol) to encapsulate and pass IP traffic to and from the other side of the serial line. The network element sitting on the other side of the line does a similar job with it’s network interface.  The tunslip6 script can run on a laptop or PC, Raspberry Pi, BeagleBone, etc.
+In Contiki and other OS traditionally the border routers are implemented via a `tunslip6` script.  Tunslip is a tool used to bridge IP traffic between a host and a border router over a serial line. Tunslip creates a virtual network interface (tun) on the host side and uses SLIP (serial line internet protocol) to encapsulate and pass IP traffic to and from the other side of the serial line. The network element sitting on the other side of the line does a similar job with it’s network interface.  The tunslip6 script can run on a laptop or PC, Raspberry Pi, BeagleBone, etc.
 
 A drawback about this solution is its requirement of an extra utility running in a system, and for most cases in which only a border router is needed, ending up with a dedicated host solely for this task.
 
