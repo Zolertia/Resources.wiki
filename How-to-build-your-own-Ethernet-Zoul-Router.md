@@ -48,3 +48,17 @@ Below is the pin-out of the Firefly:
 The RE-Mote pin-out is available in its [[own wiki page | RE-Mote#re-mote-pin-out]].
 
 The ENC28J60 `CS` (chip select) pin #7 pin is connected to the `PA7` pin.
+
+## Flash your own IP64 router
+
+Our `eth-gw` IoT Ethernet gateway solution based on the Zoul is currently under evaluation and production (stay tuned!)
+
+In the meantime we have pushed the code support in a development branch, available for testing and review.  The code is pin compatible with the setup described above.
+
+````
+git clone https://github.com/alignan/contiki
+git checkout pull/eth-gw
+cd examples/zolertia/zoul/ip64-http-example
+````
+
+Read the [README](https://github.com/alignan/contiki/blob/pull/eth-gw/examples/zolertia/zoul/ip64-http-example/README.md) file for more instructions.
