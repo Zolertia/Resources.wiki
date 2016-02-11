@@ -1,80 +1,50 @@
-# How to solder the RE-Mote 2.4GHz ceramic chip antenna and U.Fl
+# How to build your own Ethernet Zoul Router
 
-The RE-Mote as default has an on-board RP-SMA connector, which allows to use either the sub-1GHz or the 2.4Ghz radio interface with an external antenna, without having to solder anything else.  However this only allows to switch between one or another (with just a single command from within the application), but could I use **BOTH radio interfaces** at the same time?
+**An edge or border router** is a device sitting between 2 networks, forwarding messages from either side.  In a 6LoWPAN network, the border router connects to IPv6 networks, allowing to translate between each other.  This is the default topology for any network intended to be connected to an infrastructure network.  Interfaces like Ethernet, WiFi or GPRS/2G/3G are used to connect a border router to i.e Internet.
 
-Sure!
+![](http://i.imgur.com/bdxiXbF.jpg)
 
-You can add a ceramic chip antenna for the 2.4GHz radio, or just add an extra U.Fl connector if you want to use yet another external antenna only for the 2.4Ghz radio, connected over a pigtail.
+In Contiki and other OS traditionally the border routers are implmented via a `tunslip6` script.  Tunslip is a tool used to bridge IP traffic between a host and a border router over a serial line. Tunslip creates a virtual network interface (tun) on the host side and uses SLIP (serial line internet protocol) to encapsulate and pass IP traffic to and from the other side of the serial line. The network element sitting on the other side of the line does a similar job with it’s network interface.  The tunslip6 script can run on a laptop or PC, Raspberry Pi, BeagleBone, etc.
+
+A drawback about this solution is its requirement of an extra utility running in a system, and for most cases in which only a border router is needed, ending up with a dedicated host solely for this task.
+
+## The DIY Ethernet Zoul router
+
+One feasible option is to use a ready to use the [ENC28J60](https://www.olimex.com/Products/Modules/Ethernet/ENC28J60-H/), an Ethernet module driven over SPI, bundled with the [[RE-Mote]] or the [[Firefly]] for instant gratification.  One advantage about this setup, is being able to "talk" directly to IPv4 devices as it runs below the hood an [IP64](https://en.wikipedia.org/wiki/6to4) implementation, translating from IPv6 to IPv4.
+
+We are currently developing [our own router module](sales@zolertia.io), but in the meantime you can build your own!
 
 ## List of materials
 
-* [X] [In case you want to mount an U.Fl connector](http://www.digikey.es/product-detail/en/U.FL-R-SMT(10)/H9161DKR-ND/2135275)
-* [X] [In case you prefer a ceramic chip antenna](http://ie.farnell.com/johanson-technology/2450at18a100e/antenna-ceramic-2-45ghz/dp/1885496)
-* [X] [And you will need one 0Ohm resistor for the U.Fl, two for the chip antenna](http://www.digikey.es/product-detail/en/CRCW06030000Z0EA/541-0.0GCT-ND/1179296)
-* [X] A soldering iron and solder lead.  Depending on your skill with the iron solder a tweezer will come handy.
+* [X] A [[RE-Mote]] or a [[Firefly]]
 
-http://i.imgur.com/VbcZXRX.png
+![](http://i.imgur.com/VbcZXRX.png)
 
-http://i.imgur.com/eoWoo6d.jpg
+* [X] A ENC28J60 breakout module, this one is available from [OLIMEX](https://www.olimex.com/Products/Modules/Ethernet/ENC28J60-H/).
 
+![](http://i.imgur.com/eoWoo6d.jpg?1)
 
-
-http://i.imgur.com/mU5IgD7.jpg
+* [X] A protoboard with wires, or jumper wires.
 
 
+## Hands-on!
 
-## Add a ceramic chip antenna
+First connect the ENC28J60 `SPI` pins to the `Firefly`, we will only need to connect the `MISO`, `MOSI`, `SCK`, `CS`, `GND`, `RST` and `3.3V`.  Both the `RE-Mote` and `Firefly` provides 3.3V so you only need to power up the nodes, and the ENC28J60 module will be powered by the `Firefly/RE-Mote`.
 
+Below is the pin-out of the ENC28J60 module from OLIMEX.
 
-http://i.imgur.com/7PMzh6t.png
+![](http://i.imgur.com/mU5IgD7.jpg)
 
-http://i.imgur.com/0nlNaLT.png
+The ENC28J60 `RST` pin #8 is `Active Low`, we pull the pin to 3.3V as well as pin #10 as shown in the photo below.
 
-The photo below shows the 2 x 0 Ohm resistors and the Ceramic chip antenna mounted in its proper location.
+![](http://i.imgur.com/7PMzh6t.png)
 
-![](http://i.imgur.com/Hd0RggP.png)
+The [[RE-Mote]] and [[Firefly]] uses the `SPI0` port to communicate with the built-in `CC1200` radio transceiver, to communicate with the ENC28J60 module we use the `SPI1` instead (in the case of the RE-Mote it is shared with the Micro-SD).
 
-## Add an U.Fl connector to use an external antenna with a pigtail
+Below is the pin-out of the Firefly:
 
-THe photo below shows the location of the U.Fl connector and the 0 Ohm resistor to enable the via.  Note that it is not possible to mount both the U.Fl connector and the ceramic chip antenna at the same time, as both share the same soldering pad.
+![](http://i.imgur.com/0nlNaLT.png)
 
-![](http://i.imgur.com/TPqGCUg.png)
+The RE-Mote pin-out is available in its [[own wiki page | RE-Mote#re-mote-pin-out]].
 
-## Enabling dual radio in the application
-
-Now that we have both interfaces enabled, there's one extra step: enabling support in the application.
-
-### Firefly
-
-For the Firefly... that's it! as default it has both interfaces enabled (PCB printed antenna for the Sub-1GHz radio and U.Fl for the 2.4Ghz).  This section doesn't belong here at all!
-
-### RE-Mote
-
-The RE-Mote has an on-board radio switch in charge of enabling one or another radio to the mounted RP-SMA antenna connector.  In detail what it does is to power down the Sub-1GHz interface (the CC1200 radio transceiver) when the 2.4GHz radio is used, thus saving a bit of power.  To enable both interfaces at the same time, just select the Sub-1GHz RF interface from within the application and... that's it! the CC1200 will be on, and the 2.4GHz radio will use the newly soldered antenna.
-
-### Enabling both radios in Contiki
-
-The easiest way is to enable the `REMOTE_DUAL_RF_ENABLED` flag (include in your application `Makefile` or `project-conf.h` file, this will enable the following block, selecting as default the `ANTENNA_SW_SELECT_SUBGHZ` at boot.
-
-````
-  #if REMOTE_DUAL_RF_ENABLED
-  #define ANTENNA_SW_SELECT_DEFAULT ANTENNA_SW_SELECT_SUBGHZ
-  #else /* REMOTE_DUAL_RF_ENABLED */
-  #ifndef ANTENNA_SW_SELECT_DEF_CONF
-  #define ANTENNA_SW_SELECT_DEFAULT ANTENNA_SW_SELECT_2_4GHZ
-  #else /* ANTENNA_SW_SELECT_DEF_CONF */
-  #define ANTENNA_SW_SELECT_DEFAULT ANTENNA_SW_SELECT_DEF_CONF
-  #endif /* ANTENNA_SW_SELECT_DEF_CONF */
-  #endif /* REMOTE_DUAL_RF_ENABLED */
-````
-
-Or from your application just add the following:
-
-````
-  #include "antenna-sw.h"
-  antenna_sw_select(ANTENNA_SW_SELECT_SUBGHZ);
-````
-
-### Enabling both radios in RIOT
-
-Pending to add
+The ENC28J60 `CS` (chip select) pin #7 pin is connected to the `PA7` pin.
