@@ -58,7 +58,8 @@ In the meantime we have pushed the code support in a development branch, availab
 ````
 git clone https://github.com/alignan/contiki
 git checkout pull/eth-gw
-cd examples/zolertia/zoul/ip64-http-example
+cd examples/zolertia/zoul/ip64-http-example/ip64-eth-gw
+make TARGET=zoul BOARD=eth-gw ip64-router.upload
 ````
 
 Read the [README](https://github.com/alignan/contiki/blob/pull/eth-gw/examples/zolertia/zoul/ip64-http-example/README.md) file for more instructions.
