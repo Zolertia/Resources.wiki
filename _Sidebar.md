@@ -13,6 +13,9 @@
  - [[Toolchain and tools]]
  - [[Program the Zolertia platforms]]
 
+## External applications
+
+ - [6lbr Border Router](https://github.com/Zolertia/Resources/wiki/6lbr)
 ## Online resources
 
  - [[Datasheets]]
