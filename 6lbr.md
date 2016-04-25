@@ -36,6 +36,7 @@ Compile 6lbr images.
 
 ````
 cd examples/6lbr
+make tools
 make TARGET=zoul all
 ````
 
@@ -50,10 +51,63 @@ cetic_6lbr_ndp_router.bin               cetic_6lbr_smart_bridge.bin
 
 ````
 
-### Assembly an Ethernet Gateway using a Firefly and ENC28J60
+To program a device using any of this image (in this example we are going to use the Smart Bridge):
+
+````
+6lbr/examples/6lbr$ python ../../tools/cc2538-bsl/cc2538-bsl.py -e -w -v bin_zoul/cetic_6lbr_smart_bridge.bin
+````
+
+This will show the following output:
+
+````
+6lbr/examples/6lbr$ python ../../tools/cc2538-bsl/cc2538-bsl.py -e -w -v bin_zoul/cetic_6lbr_smart_bridge.bin
+Opening port /dev/ttyUSB0, baud 500000
+Reading data from bin_zoul/cetic_6lbr_smart_bridge.bin
+Connecting to target...
+    Target id 0xb964, CC2538
+Erasing 524288 bytes starting at address 0x200000
+    Erase done
+Writing 524288 bytes starting at address 0x200000
+    Write done                                
+Verifying by comparing CRC32 calculations.
+    Verified (match: 0x2b0b7ac9)
+````
+
+### Using a RE-Mote or Firefly as Ethernet Gateway
+
+To this date the Ethernet IoT Gateway is under production and available in pre-sale.  In the meantime if you want to jump into 6lbr you have the following options:
+
+* Use an external [ENC28J60 module](https://www.olimex.com/Products/Modules/Ethernet/ENC28J60-H/)
+* Use a [RE-Mote](http://zolertia.io/product/hardware/re-mote) or a [Firefly](http://zolertia.io/product/hardware/firefly).
+
+#### Assembly an Ethernet Gateway using a Firefly and ENC28J60
+
+To-Do
 
 ![](http://i.imgur.com/mU5IgD7.jpg)
 
-### Assembly an Ethernet Gateway using a RE-Mote
+#### Assembly an Ethernet Gateway using a RE-Mote
+
+The recommended pin-out is different than the one in the `examples/6lbr/platforms/zoul/6lbr-conf-zoul.h`, change the following pin definitions as follow:
+
+````
+#define CC2538_ENC28J60_CONF_CLK_PORT   GPIO_C_BASE
+#define CC2538_ENC28J60_CONF_CLK_PIN    2
+
+#define CC2538_ENC28J60_CONF_MOSI_PORT  GPIO_C_BASE
+#define CC2538_ENC28J60_CONF_MOSI_PIN   3
+
+#define CC2538_ENC28J60_CONF_MISO_PORT  GPIO_A_BASE
+#define CC2538_ENC28J60_CONF_MISO_PIN   5
+
+#define CC2538_ENC28J60_CONF_CS_PORT    GPIO_D_BASE
+#define CC2538_ENC28J60_CONF_CS_PIN     1
+````
+
+And connect the ENC28J60 as follow:
+
+![](https://github.com/contiki-os/contiki/raw/master/platform/zoul/images/remote-pinout-front.png)
+
+![](http://i.imgur.com/7PMzh6t.png)
 
 ![](http://i.imgur.com/JU8ADzQ.jpg)
