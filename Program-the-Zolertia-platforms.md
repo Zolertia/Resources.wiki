@@ -78,12 +78,13 @@ A similar output should appear if the device has been properly flashed:
 
 Note: if this doesn't seems to work with you, you should in any case ensure you are using the latest `cc2538-bsl` script.  The current version correspond to the following commit:
 
-    commit 6185d8b16f10047053fd57000a552340273d7d85
-    Merge: f1f070d 6954b14
+    commit 4340542370d3e319d692f9f969c5683231fce438
+    Merge: a3b762b 2e42819
     Author: Jelmer Tiete <jelmer@tiete.be>
-    Date:   Mon Nov 9 23:32:22 2015 +0100
-        Merge pull request #46 from g-oikonomou/bugfix/cc2538-ram-size
-        Fix CC2538 RAM size calculation
+    Date:   Mon Feb 29 13:29:55 2016 +0100
+
+        Merge pull request #51 from g-oikonomou/contrib/invert-lines  
+        Add option to invert the bootloader lines (RTS and DTR).
 
 To find out if your version matches or supersedes the above then you are good to go.  In Contiki this script lives in `tools/cc2538-bsl`, in RIOT at `dist/tools/cc2538-bsl`.
 
@@ -91,3 +92,26 @@ If you are running Contiki and have a version behind the aforementioned, run the
 
     git submodule init
     git submodule update
+
+If the problem persist, try and increase the timing at the `tools/cc2538-bsl/cc2538-bsl.py` file, locate the following line `time.sleep(0.002)` and replace with a higher value like `time.sleep(0.1)`:
+
+````
+        set_bootloader_pin(1 if not dtr_active_high else 0)
+        set_reset_pin(0)
+        set_reset_pin(1)
+        set_reset_pin(0)
+        time.sleep(0.002)  # Make sure the pin is still asserted when the chip
+                           # comes out of reset. This fixes an issue where there
+                           # wasn't enough delay here on Mac.
+        set_bootloader_pin(0 if not dtr_active_high else 1)
+
+        # Some boards have a co-processor that detects this sequence here and
+        # then drives the main chip's BSL enable and !RESET pins. Depending on
+        # board design and co-processor behaviour, the !RESET pin may get
+        # asserted after we have finished the sequence here. In this case, we
+        # need a small delay so as to avoid trying to talk to main chip before
+        # it has actually entered its bootloader mode.
+        #
+        # See contiki-os/contiki#1533
+        time.sleep(0.002)
+````
