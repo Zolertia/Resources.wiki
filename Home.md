@@ -60,6 +60,18 @@ Zolertia platforms have been ported to the following Open Source Operating Syste
 
 Alternatively you can use the stacks and source code available from Texas Instruments to build your own application, it has an extensive support for wireless communication and driver libraries.
 
+## External application support
+
+### 6lbr Border Router
+
+![](https://github.com/cetic/6lbr/wiki/images/6lbr-top-medium-grey.png)
+
+[CETIC's 6LBR](http://cetic.github.io/6lbr/) is an 6LoWPAN/RPL Border Router solution. 6LBR can work as stand-alone router on embedded hardware or on a Linux host. 6LBR is designed for flexibility, it can be configured to support various network topologies while smartly interconnecting the WSNs with the IP world.
+
+6LBR is deployment-ready for industrial use-cases; It runs out-of-the-box on low-cost and open hardware platforms and Linx hosts.
+
+To start [using 6lbr and Zolertia visit this page](https://github.com/Zolertia/Resources/wiki/6lbr).
+
 ## Tools and Resources
 
 ## Online documentation
