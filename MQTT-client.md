@@ -35,8 +35,25 @@ The MQTT client features the required functions to connect, subscribe and publis
 * Implements structure to receive commands handlers, to implement custom commands at the application level
 * Basic set of status information included in publications: Device ID, RSSI (strenght signal indicator), parent address
 * Basic set of commands included as default: toggle LED, reboot, enable and disable sensors, change periodic publish interval
+* Integrates several sensors and actuators, independently from the chosen Cloud platform
+
+### Implemented use cases
+
+The following are just the first use cases implemented, providing real-world applications and business logic:
+
+#### RE-Mote demonstrator
+
+#### Cold chain monitoring
+
+#### Basic agriculture weather monitoring
+
+#### Irrigation control
 
 ### How does it works?
+
+The MQTT client just requires to know
+
+
 
 ### What do I need?
 
