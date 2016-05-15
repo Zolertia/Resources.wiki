@@ -27,7 +27,7 @@ MQTT reserves TCP/IP port 1883 and 8883, the later for using MQTT over SSL.
 The MQTT client features the required functions to connect, subscribe and publish data to a MQTT broker, easily allowing cloud-specific applications and sensors/actuators to be implemented on top, fastening the implementation of real-world applications.  The MQTT client features:
 
 * Supports IPv4 and IPv6 cloud platforms
-* Support out-of-the-box for the following cloud platforms: IBM Bluemix, The Things.io, Relayr.io
+* Support out-of-the-box for the following cloud platforms: [IBM Bluemix](https://quickstart.internetofthings.ibmcloud.com/#/), [The Things.io](https://thethings.io/), [Relayr.io](https://relayr.io/)
 * Provisioning over browser (configuring user and password over Chrome, Firefox, ...)
 * Save provisioning information to flash memory
 * Implements structure to validate and publish sensor data to a Broker, allowing seamless configuration of sensor parameters (minimum and maximum allowed values, resolution)
@@ -36,9 +36,10 @@ The MQTT client features the required functions to connect, subscribe and publis
 * Basic set of status information included in publications: Device ID, RSSI (strenght signal indicator), parent address
 * Basic set of commands included as default: toggle LED, reboot, enable and disable sensors, change periodic publish interval
 
-### Features
+### How does it works?
 
 ### What do I need?
+
 
 ## Supported IoT cloud platforms
 
