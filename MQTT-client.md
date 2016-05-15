@@ -51,9 +51,19 @@ The following are just the first use cases implemented, providing real-world app
 
 ### How does it works?
 
-The MQTT client just requires to know
+The MQTT client just requires to things: a MQTT broker or cloud platform to publish and subscribe to, and sensors/actuators, that's it.  The magic happens in the `Makefile`:
 
+````
+# Platform options: relayr, thingsio, bluemix
+MQTT_PLATFORM ?= bluemix
 
+# Sensor options: fridge, agriculture, remote, irrigation
+MQTT_SENSORS  ?= remote
+````
+
+Or over the command line:
+
+`make mqtt-client MQTT_PLATFORM=bluemix MQTT_SENSORS_remote`
 
 ### What do I need?
 
