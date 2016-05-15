@@ -1,0 +1,49 @@
+# Zolertia MQTT client
+
+## What is MQTT?
+
+MQTT (formerly MQ Telemetry Transport) is a publish-subscribe based messaging protocol on top of the TCP/IP protocol. It is designed for connections with remote locations where a _small code footprint_ is required or where the network bandwidth is limited.
+
+The publish-subscribe messaging pattern requires a message broker. The broker is responsible for distributing messages to interested clients based on the topic of a message.
+
+MQTT has defined three levels of Quality of Service (QoS):
+
+* QoS 0: The broker/client will deliver the message once, with no confirmation (fire and forget)
+* QoS 1: The broker/client will deliver the message at least once, with confirmation required.
+* QoS 3: The broker/client will deliver the message exactly once by using a four-step handshake.
+
+Other features of MQTT are:
+
+* Keep-Alive message (PINGREQ, PINGRESP).
+* A broker can detect client disconnection, even without an explicit DISCONNECT message.
+* _Last Will and Testament_ message: specified in CONNECT message with topic, QoS and retain. On unexpected client disconnection, the “Last Will and Testament” message is sent to subscribed clients.
+* _Retain_ message: a PUBLISH message on a topic is kept on the broker which allows a new connected subscriber on the same topic to receive this message (last known good message).
+* _Durable_ subscription: on client disconnection, all subscriptions are kept on the broker and recovered on client reconnection.
+
+MQTT reserves TCP/IP port 1883 and 8883, the later for using MQTT over SSL.
+
+## Zolertia MQTT client
+
+The MQTT client features the required functions to connect, subscribe and publish data to a MQTT broker, easily allowing cloud-specific applications and sensors/actuators to be implemented on top, fastening the implementation of real-world applications.  The MQTT client features:
+
+* Supports IPv4 and IPv6 cloud platforms
+* Support out-of-the-box for the following cloud platforms: IBM Bluemix, The Things.io, Relayr.io
+* Provisioning over browser (configuring user and password over Chrome, Firefox, ...)
+* Save provisioning information to flash memory
+* Implements structure to validate and publish sensor data to a Broker, allowing seamless configuration of sensor parameters (minimum and maximum allowed values, resolution)
+* Implements structure to check for values over/below given thresholds to publish alarms to a Broker
+* Implements structure to receive commands handlers, to implement custom commands at the application level
+* Basic set of status information included in publications: Device ID, RSSI (strenght signal indicator), parent address
+* Basic set of commands included as default: toggle LED, reboot, enable and disable sensors, change periodic publish interval
+
+### Features
+
+### What do I need?
+
+## Supported IoT cloud platforms
+
+### IBM Bluemix
+
+### Relayr.io
+
+### TheThings.io
