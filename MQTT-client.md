@@ -1,5 +1,7 @@
 # Zolertia MQTT client
 
+The MQTT client allows to connect different cloud platforms and sensors into real-world applications.
+
 ## What is MQTT?
 
 MQTT (formerly MQ Telemetry Transport) is a publish-subscribe based messaging protocol on top of the TCP/IP protocol. It is designed for connections with remote locations where a _small code footprint_ is required or where the network bandwidth is limited.
@@ -43,11 +45,60 @@ The following are just the first use cases implemented, providing real-world app
 
 #### RE-Mote demonstrator
 
+Exposes the hardware functionalities and allows to quick-dive into your very own RE-Mote platform.
+
+* Publish periodically the device ID, parent address, RSSI
+* Publish periodically the internal core temperature and battery level
+* Publish periodically the on-board ADC (analogue to digital converter) values (ADC1 and ADC3 ports), you can connect any sensor and see its value.
+* Remotely toggle the LEDs using commands
+* Remotely change the periodic publish interval
+
 #### Cold chain monitoring
+
+Remotely monitor the temperature and humidity of refrigerated units used to store and transport sensitive material, like medicines, organs and food supplies.
+
+* Publish periodically the device ID, parent address, RSSI
+* Publish periodically the temperature and humidity values
+* Publish periodically the configured temperature and humidity threshold, used to check for values over the configured threshold and send an alarm (a publication to a separate alarm topic).
+* Remotely toggle the LEDs using commands
+* Remotely change the periodic publish interval
+* Enable and disable the sensors remotely
+
+This application requires the [Temperature and Humidity sensor: SHT21/SHT25](http://zolertia.io/product/sensors/temp-humidity-sensor-sht21) sensor.
 
 #### Basic agriculture weather monitoring
 
+Monitor the weather conditions of your crops, greenhouses and gardens remotely.  Smartening your agriculture process will optimize for the best quality of agricultural products.  Use with the Irrigation use case to also control the soil moisture level of your crops.
+
+* Publish periodically the device ID, parent address, RSSI
+* Publish periodically the temperature, humidity, ambient light and atmospheric pressure values
+* Publish periodically the configured temperature, humidity, light and atmospheric pressure thresholds, used to check for values over the configured threshold and send an alarm (a publication to a separate alarm topic)
+* Remotely toggle the LEDs using commands
+* Remotely change the periodic publish interval
+* Enable and disable the sensors remotely
+
+This application requires the following sensors:
+
+* [Temperature and Humidity sensor: SHT21/SHT25](http://zolertia.io/product/sensors/temp-humidity-sensor-sht21)
+* [Ambient light sensor: TSL2563](http://zolertia.io/product/sensors/tsl-light-sensor-0)
+* [Atmospheric pressure sensor: BMP180](http://zolertia.io/product/barometer-sensor)
+
 #### Irrigation control
+
+The Irrigation application allows to control and monitor the moisture of your soil and remotely watering your plants.  Use together with the Basic Agriculture application for further results.
+
+* Publish periodically the device ID, parent address, RSSI
+* Publish periodically the soil moisture level
+* Publish periodically the configured soil moisture threshold, used to check for values over the configured threshold and send an alarm (a publication to a separate alarm topic)
+* Remotely activate an electrovalve and water your plans
+* Remotely toggle the LEDs using commands
+* Remotely change the periodic publish interval
+* Enable and disable the sensors remotely
+
+This application requires the following:
+
+* [Sparkfun Soil Moisture sensor](https://www.sparkfun.com/products/13322)
+* [Sparkfun solenoid valve](https://www.sparkfun.com/products/10456)
 
 ### How does it works?
 
