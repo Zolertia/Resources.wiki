@@ -260,3 +260,39 @@ Relayr: Command received --> toggle LED
 ````
 
 ### TheThings.io
+
+````
+Contiki-3.x-2283-gcebe6c5
+Zolertia RE-Mote platform
+Rime configured with address 00:12:4b:00:06:15:ab:25
+ Net: sicslowpan
+ MAC: CSMA
+ RDC: nullrdc
+
+Zolertia MQTT client
+  Broker IP:    ::ffff:36ab:7f82
+  Broken port:  1883
+Connecting to the WSN network... 
+
+Started MQTT webserver for provisioning
+Warning: No hardcoded Auth User
+Warning: No hardcoded Auth Token
+Client: not found in flash
+No client information found!
+Awaiting provisioning over the httpd webserver
+````
+
+````
+Client: New Auth User config --> oR_GWgW1A5clNAEy7sFHNejXTl0z1XdnD89KXk9D-RI
+Client: saved in flash (MW 0xABCD, CRC16 65531, len 120)
+Auth User --------------> oR_GWgW1A5clNAEy7sFHNejXTl0z1XdnD89KXk9D-RI
+Auth Token -------------> 
+Pub Interval -----------> 45
+*** New configuration over httpd
+Configuration found, continuing...
+
+The Things.io process started
+  Client ID:    00124b15ab25
+  Data topic:   v2/things/oR_GWgW1A5clNAEy7sFHNejXTl0z1XdnD89KXk9D-RI
+  Cmd topic:    v2/things/oR_GWgW1A5clNAEy7sFHNejXTl0z1XdnD89KXk9D-RI/cmd
+````
