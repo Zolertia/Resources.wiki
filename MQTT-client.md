@@ -228,6 +228,8 @@ Awaiting provisioning over the httpd webserver
 
 ![](http://i.imgur.com/iikexu5.png)
 
+![](http://i.imgur.com/JBbqFUs.png)
+
 ![](http://i.imgur.com/xHlv7vQ.png)
 
 ![](http://i.imgur.com/t9CzEgS.png)
@@ -303,6 +305,18 @@ No client information found!
 Awaiting provisioning over the httpd webserver
 ````
 
+![](http://i.imgur.com/KMVCtHk.png)
+
+![](http://i.imgur.com/8ZKf82E.png)
+
+![](http://i.imgur.com/bId9aMx.png)
+
+![](http://i.imgur.com/2CRu9QR.png)
+
+![](http://i.imgur.com/NE6lvFF.png)
+
+![](http://i.imgur.com/rE6mFzz.png)
+
 ````
 Client: New Auth User config --> oR_GWgW1A5clNAEy7sFHNejXTl0z1XdnD89KXk9D-RI
 Client: saved in flash (MW 0xABCD, CRC16 65531, len 120)
@@ -317,3 +331,9 @@ The Things.io process started
   Data topic:   v2/things/oR_GWgW1A5clNAEy7sFHNejXTl0z1XdnD89KXk9D-RI
   Cmd topic:    v2/things/oR_GWgW1A5clNAEy7sFHNejXTl0z1XdnD89KXk9D-RI/cmd
 ````
+
+![](http://i.imgur.com/OH1pX0H.png)
+
+![](http://i.imgur.com/i0V4Y1C.png)
+
+![](http://i.imgur.com/sjEyUzr.png)
