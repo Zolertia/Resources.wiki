@@ -238,4 +238,25 @@ Relayr process started
   Cmd topic:    /v1/fee8c814-6c31-4469-9bd8-54e3a6ff10cb/cmd
 ````
 
+
+````
+Client: Publish [{"meaning":"ID","value":"Zolertia RE-Mote"},{"meaning":"core_temp","value":"35.71"},{"meaning":"battery","value":"3.29"},{"meaning":"ADC1","value":"2.32"},{"meaning":"ADC3","value":"1.50"},{"meaning":"uptime","value":"1146"},{"meaning":"parent","value":"fe80::212:4b00:616:f42"},{"meaning":"rssi","value":"-48"}] to /v1/fee8c814-6c31-4469-9bd8-54e3a6ff10cb/data
+````
+
+````
+RE-Mote: ...and button released!
+Relayr: Alarm! button_pres --> 12
+Client: Publish [{"meaning":"button_pres","value":12.00}] to /v1/fee8c814-6c31-4469-9bd8-54e3a6ff10cb/data
+````
+
+````
+MQTT - Got PUBLISH, called once per manageable chunk of message.
+MQTT - Handling publish on topic '/v1/fee8c814-6c31-4469-9bd8-54e3a6ff10cb/cmd'
+MQTT - This chunk is 35 bytes
+Client: Application received a publish on topic '/v1/fee8c814-6c31-4469-9bd8-54e3a6ff10cb/cmd'. Payload size is 35 bytes. Content:
+
+Relayr: Pub Handler, topic='/v1/fee8c814-6c31-4469-9bd8-54e3a6ff10cb/cmd' (len=44), chunk='{"name":"leds_toggle","value":true}', chunk_len=35
+Relayr: Command received --> toggle LED
+````
+
 ### TheThings.io
