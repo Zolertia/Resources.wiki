@@ -217,6 +217,35 @@ typedef struct command_values {
 } command_values_t;
 ````
 
+Basically the sensor/actuator component just register a command handler, and whenever the Cloud platform receives a command matching the `command_name` string it will invoke this command.  Commands are stored into an array inside the `command_values_t` structure.  The number of commands available is defined in the `Makefile` by each actuator process, using the `DEFAULT_COMMANDS_NUM` definition.
+
+#### The Cloud platforms
+
+Each platform should define the following:
+
+````
+#define DEFAULT_CONF_AUTH_TOKEN       ""
+#define DEFAULT_CONF_AUTH_USER        ""
+#define MQTT_DEMO_CONF_BROKER_IP_ADDR "::ffff:36ab:7f82"
+````
+
+The `DEFAULT_CONF_AUTH_TOKEN` and `DEFAULT_CONF_AUTH_USER` strings can be empty, only used if the user wants to hard-code this information (taking precedence over any credentials configured later over the configuration webservice).  The `MQTT_DEMO_CONF_BROKER_IP_ADDR` can be an IPv6 address or a IPv4 address in the format of NAT64 (preceding by the `::ffff:` prefix).
+
+The MQTT client upon initializing checks for the following:
+
+````
+#define DEFAULT_CONF_AUTH_IS_REQUIRED      1
+#define DEFAULT_CONF_AUTH_USER_IS_REQUIRED 1
+````
+
+If the `auth_user` and `auth_token` are required, then the `DEFAULT_CONF_AUTH_IS_REQUIRED` should be `1`, else it will not be checked.  If no values are hardcoded and no information is found in flash memory, then it will not continue until it is configured over the configuration webservice.
+
+The `DEFAULT_CONF_AUTH_USER_IS_REQUIRED` works in the same way as described above, but only checks for `auth_user`.
+
+####
+
+### How to use it?
+
 The magic happens in the `Makefile`:
 
 ````
