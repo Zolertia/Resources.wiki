@@ -194,4 +194,27 @@ IBM bluemix process started
 
 ### Relayr.io
 
+````
+Contiki-3.x-2283-gcebe6c5
+Zolertia RE-Mote platform
+Rime configured with address 00:12:4b:00:06:15:ab:25
+ Net: sicslowpan
+ MAC: CSMA
+ RDC: nullrdc
+
+Zolertia MQTT client
+  Broker IP:    ::ffff:36ab:7f82
+  Broken port:  1883
+Connecting to the WSN network... 
+
+Started MQTT webserver for provisioning
+Warning: No hardcoded Auth User
+Warning: No hardcoded Auth Token
+Client: not found in flash
+No client information found!
+Awaiting provisioning over the httpd webserver
+````
+
+
+
 ### TheThings.io
