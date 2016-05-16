@@ -163,7 +163,12 @@ INFO: 6LBR: CETIC 6LBR Started
 INFO: 6LBR: Set IPv4 address : 192.168.137.98
 ````
 
+![](http://i.imgur.com/FxKd4yg.png)
 
+
+![](http://i.imgur.com/PTprQ0L.png)
+
+![](http://alinanco.imgur.com/all/)
 
 ## Supported IoT cloud platforms
 
@@ -192,6 +197,8 @@ IBM bluemix process started
   Data topic:   iot-2/evt/data/fmt/json
 ````
 
+![](http://i.imgur.com/K3rtRtE.png)
+
 ### Relayr.io
 
 ````
@@ -215,6 +222,19 @@ No client information found!
 Awaiting provisioning over the httpd webserver
 ````
 
+![](http://i.imgur.com/PVa4On5.png)
+
+![](http://i.imgur.com/Ma96LtK.png)
+
+![](http://i.imgur.com/iikexu5.png)
+
+![](http://i.imgur.com/xHlv7vQ.png)
+
+![](http://i.imgur.com/t9CzEgS.png)
+
+![](http://i.imgur.com/BxcJ9pm.png)
+
+
 ````
 No client information found!
 Awaiting provisioning over the httpd webserver
@@ -237,6 +257,7 @@ Relayr process started
   Data topic:   /v1/fee8c814-6c31-4469-9bd8-54e3a6ff10cb/data
   Cmd topic:    /v1/fee8c814-6c31-4469-9bd8-54e3a6ff10cb/cmd
 ````
+
 
 
 ````
