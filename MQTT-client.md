@@ -215,6 +215,27 @@ No client information found!
 Awaiting provisioning over the httpd webserver
 ````
 
+````
+No client information found!
+Awaiting provisioning over the httpd webserver
+Client: New Auth User config --> fee8c814-6c31-4469-9bd8-54e3a6ff10cb
+Client: saved in flash (MW 0xABCD, CRC16 59049, len 124)
+Auth User --------------> fee8c814-6c31-4469-9bd8-54e3a6ff10cb
+Auth Token -------------> 
+Pub Interval -----------> 45
+*** New configuration over httpd
+Client: New Auth Token config --> d51S7bd1Eh5i
+Client: saved in flash (MW 0xABCD, CRC16 28316, len 124)
+Auth User --------------> fee8c814-6c31-4469-9bd8-54e3a6ff10cb
+Auth Token -------------> d51S7bd1Eh5i
+Pub Interval -----------> 45
+*** New configuration over httpd
+Configuration found, continuing...
 
+Relayr process started
+  Client ID:    00124b15ab25
+  Data topic:   /v1/fee8c814-6c31-4469-9bd8-54e3a6ff10cb/data
+  Cmd topic:    /v1/fee8c814-6c31-4469-9bd8-54e3a6ff10cb/cmd
+````
 
 ### TheThings.io
