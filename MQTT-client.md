@@ -175,6 +175,25 @@ Basically the platform follow the next approach:
 
 The Cloud platforms needs to register a `pub_handler` using the `MQTT_PUB_REGISTER_HANDLER`.  Whenever a new publication is received, the MQTT client will invoke this function for the Cloud platform to handle it.
 
+The MQTT client knows how to "talk" to platforms as it uses the following macro to expand:
+
+````
+#define SENSORS_NAME_EXPAND(x, y) x##y
+#define SENSORS_NAME(x, y) SENSORS_NAME_EXPAND(x, y)
+````
+
+Thus `PROCESS_NAME(PLATFORM_NAME(MQTT_PLATFORM,_process));` is expanded at compilation to `PROCESS_NAME(relayr_process)`, if we are using the `relayr` platform.
+
+The `Makefile` uses the following:
+
+````
+# Platform options: relayr, thingsio, bluemix
+MQTT_PLATFORM ?= bluemix
+
+# Sensor options: fridge, agriculture, remote, irrigation
+MQTT_SENSORS  ?= remote
+````
+
 The MQTT sensors provides the sensors the following schema:
 
 ````
@@ -219,6 +238,21 @@ typedef struct command_values {
 
 Basically the sensor/actuator component just register a command handler, and whenever the Cloud platform receives a command matching the `command_name` string it will invoke this command.  Commands are stored into an array inside the `command_values_t` structure.  The number of commands available is defined in the `Makefile` by each actuator process, using the `DEFAULT_COMMANDS_NUM` definition.
 
+Moreover the MQTT sensors module also provides the following helper functions:
+
+````
+/* Auxiliary function to fill the sensor_values_t structure */
+int mqtt_sensor_register(sensor_values_t *reg, uint8_t i, uint16_t val,
+                         char *name, char *alarm, char *config, int16_t min,
+                         int16_t max, int16_t thres, int16_t thresl,
+                         uint16_t pres);
+
+/* Auxiliary function to check the sensor values and send alarms or publish
+ * periodic sensor events */
+void mqtt_sensor_check(sensor_values_t *reg, process_event_t alarm,
+                       process_event_t data);
+````
+
 #### The Cloud platforms
 
 Each platform should define the following:
@@ -242,7 +276,123 @@ If the `auth_user` and `auth_token` are required, then the `DEFAULT_CONF_AUTH_IS
 
 The `DEFAULT_CONF_AUTH_USER_IS_REQUIRED` works in the same way as described above, but only checks for `auth_user`.
 
-####
+A minimal platform implementation is shown below:
+
+````
+/*---------------------------------------------------------------------------*/
+#define SENSORS_NAME_EXPAND(x, y) x##y
+#define SENSORS_NAME(x, y) SENSORS_NAME_EXPAND(x, y)
+/*---------------------------------------------------------------------------*/
+static void
+publish_alarm(sensor_val_t *sensor)
+{
+  /* Create a string with the data into the expected format (i.e JSON) */
+  if(etimer_expired(&alarm_expired)) {
+    publish((uint8_t *)app_buffer, data_topic, strlen(app_buffer));
+    /* Schedule the timer to prevent flooding the broker with the same event */
+    etimer_set(&alarm_expired, (CLOCK_SECOND * DEFAULT_ALARM_TIME));
+  }
+}
+/*---------------------------------------------------------------------------*/
+static void
+publish_event(sensor_values_t *msg)
+{
+  /* Create a string with the data into the expected format (i.e JSON) */
+  publish((uint8_t *)app_buffer, data_topic, strlen(app_buffer));
+}
+/*---------------------------------------------------------------------------*/
+/* This function handler receives publications to which we are subscribed */
+static void
+relayr_pub_handler(const char *topic, uint16_t topic_len, const uint8_t *chunk,
+            uint16_t chunk_len)
+{
+  /* Parse and check for received commands */
+}
+/*---------------------------------------------------------------------------*/
+static void
+init_platform(void)
+{
+  /* Register the publish callback handler */
+  MQTT_PUB_REGISTER_HANDLER(relayr_pub_handler);
+
+  /* Create client id */
+  /* Create topics */
+}
+/*---------------------------------------------------------------------------*/
+PROCESS_THREAD(relayr_process, ev, data)
+{
+  PROCESS_BEGIN();
+
+  /* Initialize platform-specific */
+  init_platform();
+
+  printf("\nRelayr process started\n");
+  printf("  Client ID:    %s\n", conf.client_id);
+  printf("  Data topic:   %s\n", data_topic);
+  printf("  Cmd topic:    %s\n\n", cmd_topic);
+
+  while(1) {
+    PROCESS_YIELD();
+    if(ev == mqtt_client_event_connected) {
+
+      /* Subscribe to topics (MQTT driver only supports 1 topic at the moment */
+      subscribe(cmd_topic);
+
+      /* Enable the sensor */
+      process_start(&SENSORS_NAME(MQTT_SENSORS, _sensors_process), NULL);
+    }
+
+    if(ev == mqtt_client_event_disconnected) {
+      /* We are not connected, disable the sensors */
+      process_stop(&SENSORS_NAME(MQTT_SENSORS, _sensors_process), NULL);
+    }
+
+    /* Check for periodic publish events */
+    if(ev == SENSORS_NAME(MQTT_SENSORS,_sensors_data_event)) {
+      seq_nr_value++;
+
+      /* The `pub_interval_check` is an external struct defined in mqtt-client */
+      if(!(seq_nr_value % conf.pub_interval_check)) {
+        sensor_values_t *msgPtr = (sensor_values_t *) data;
+        publish_event(msgPtr);
+      }
+    }
+
+    /* Check for alarms */
+    if(ev == SENSORS_NAME(MQTT_SENSORS,_sensors_alarm_event)) {
+      sensor_val_t *sensorPtr = (sensor_val_t *) data;
+      publish_alarm(sensorPtr);
+    }
+  }
+  PROCESS_END();
+}
+````
+
+Notice how we are also using a Macro to expand the sensor/actuator process name:
+
+````
+#define SENSORS_NAME_EXPAND(x, y) x##y
+#define SENSORS_NAME(x, y) SENSORS_NAME_EXPAND(x, y)
+````
+
+As we saw before the `MQTT_SENSORS` is defined in the `Makefile` and reflects the name of the enabled use case module.
+
+#### The sensors and actuators
+
+The modules containing the sensors and actuators need to implement the following:
+
+````
+extern process_event_t irrigation_sensors_data_event;
+extern process_event_t irrigation_sensors_alarm_event;
+/*---------------------------------------------------------------------------*/
+extern sensor_values_t irrigation_sensors;
+/*---------------------------------------------------------------------------*/
+extern command_values_t irrigation_commands;
+````
+
+In this example the `irrigation.c` module has created a `sensor_values_t` and `command_values_t` structures, in which it will define the sensors and actuators supported.  Moreover it will create two events named `irrigation_sensors_data_event` and `irrigation_sensors_alarm_event`, used to inform the Cloud platform when data is available, or whenever an alarm occurs.  Notice the `SENSORS_NAME` macro explained in the section before will use the name of the module to create during compilation names, for example `SENSORS_NAME(MQTT_SENSORS,_sensors_data_event)` in the Cloud platform module expands into the `irrigation_sensors_data_event` we just implemented in our module.
+
+
 
 ### How to use it?
 
