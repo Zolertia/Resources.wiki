@@ -163,8 +163,11 @@ INFO: 6LBR: CETIC 6LBR Started
 INFO: 6LBR: Set IPv4 address : 192.168.137.98
 ````
 
+![](http://i.imgur.com/1qOQBtr.png)
+
 ![](http://i.imgur.com/FxKd4yg.png)
 
+![](http://i.imgur.com/MP48leg.png)
 
 ![](http://i.imgur.com/PTprQ0L.png)
 
