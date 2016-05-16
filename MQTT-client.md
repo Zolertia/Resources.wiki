@@ -26,9 +26,14 @@ MQTT reserves TCP/IP port 1883 and 8883, the later for using MQTT over SSL.
 
 ## Zolertia MQTT client
 
-The MQTT client features the required functions to connect, subscribe and publish data to a MQTT broker, easily allowing cloud-specific applications and sensors/actuators to be implemented on top, fastening the implementation of real-world applications.  The MQTT client features:
+The MQTT client features the required functions to connect, subscribe and publish data to a MQTT broker, easily allowing cloud-specific applications and sensors/actuators to be implemented on top, fastening the implementation of real-world applications.  
+
+The MQTT application uses [Cetic 6lbr](http://cetic.github.io/6lbr/) as the Border Router, handling the configuration and traffic of the IPv4/IPv6 annd 6LoWPAN networks.
+
+The MQTT client features:
 
 * Supports IPv4 and IPv6 cloud platforms
+* DHCP enabled as default
 * Support out-of-the-box for the following cloud platforms: [IBM Bluemix](https://quickstart.internetofthings.ibmcloud.com/#/), [The Things.io](https://thethings.io/), [Relayr.io](https://relayr.io/)
 * Provisioning over browser (configuring user and password over Chrome, Firefox, ...)
 * Save provisioning information to flash memory
@@ -100,6 +105,9 @@ This application requires the following:
 * [Sparkfun Soil Moisture sensor](https://www.sparkfun.com/products/13322)
 * [Sparkfun solenoid valve](https://www.sparkfun.com/products/10456)
 
+### What do I need?
+
+
 ### How does it works?
 
 The MQTT client just requires to things: a MQTT broker or cloud platform to publish and subscribe to, and sensors/actuators, that's it.  The magic happens in the `Makefile`:
@@ -116,7 +124,45 @@ Or over the command line:
 
 `make mqtt-client MQTT_PLATFORM=bluemix MQTT_SENSORS_remote`
 
-### What do I need?
+
+````
+Contiki-develop-20160421-4-gde85971
+Zolertia eth-gw
+Rime configured with address 00:12:4b:00:06:16:0f:42
+ Net: sicslowpan
+ MAC: CSMA
+ RDC: nullrdc
+NOTICE: 6LBR: Starting 6LBR version 1.4.x (Contiki-develop-20160421-4-gde85971)
+INFO: NVM: Reading 6LBR NVM
+INFO: NVM: NVM Magic : 2009
+INFO: NVM: NVM Version : 5
+NOTICE: 6LBR: Log level: 30 (services: ffffffff)
+INFO: ETH: ENC28J60 init
+INFO: ETH: Eth MAC address : 06:00:06:16:0f:42
+INFO: ENC: resetting chip
+INFO: ETH: ENC-28J60 Process started
+INFO: LLSEC: Using 'nullsec' llsec driver
+INFO: 6LBR: Security layer initialized
+INFO: 6LBR: Tentative local IPv6 address fe80::212:4b00:616:f42
+INFO: 6LBR: Tentative global IPv6 address (WSN) aaaa::212:4b00:616:f42
+INFO: 6LBR: Tentative global IPv6 address (ETH) bbbb::100
+INFO: 6LBR: RA Daemon enabled
+INFO: 6LBR: Checking addresses duplication
+INFO: NVM: Flashing 6LBR NVM
+ERROR: NVM: verify NVM failed, retry
+INFO: NVM: Flashing 6LBR NVM
+INFO: 6LBR: Configured as DODAG Root aaaa::212:4b00:616:f42
+INFO: 6LBR: Starting IP64
+Starting DHCPv4
+INFO: 6LBR: Starting as RPL ROUTER
+INFO: NODECFG: Node Config init
+INFO: HTTP: Starting webserver on port 80
+INFO: UDPS: UDP server started
+INFO: DNS: DNS proxy started
+INFO: 6LBR: CETIC 6LBR Started
+INFO: 6LBR: Set IPv4 address : 192.168.137.35
+````
+
 
 
 ## Supported IoT cloud platforms
