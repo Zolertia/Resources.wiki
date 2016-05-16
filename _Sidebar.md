@@ -13,6 +13,10 @@
  - [[Toolchain and tools]]
  - [[Program the Zolertia platforms]]
 
+## Aplications
+
+- [[MQTT client (IBM Bluemix, Relayr.io, The Things.io) | MQTT-client]]
+
 ## External applications
 
  - [6lbr Border Router](https://github.com/Zolertia/Resources/wiki/6lbr)
