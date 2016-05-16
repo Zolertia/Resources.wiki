@@ -110,7 +110,114 @@ This application requires the following:
 
 ### How does it works?
 
-The MQTT client just requires to things: a MQTT broker or cloud platform to publish and subscribe to, and sensors/actuators, that's it.  The magic happens in the `Makefile`:
+![](http://i.imgur.com/wMGQ2Hp.jpg)
+
+The MQTT client just requires to things: a MQTT broker or cloud platform to publish and subscribe to, and sensors/actuators, that's it.
+
+The implementation ensures the Cloud platform implementation is independent from the MQTT client, having only to use the provided API and implement the proper _callback_ handlers.  The sensor and actuator implementations at the same time are not dependant on the Cloud platforms, but implement a standard structure to ensure many different sensors and actuators can be implemented together into business logic applications.
+
+This modelling approach ensures developers and makers build their own applications in minutes, just either by using an existing Cloud platform implementation and just implementing their own sensors, or even implementing a new platform on their own!
+
+#### The MQTT client
+
+The client is broken down into two components:
+
+* The MQTT client in `mqtt-client.c`, interfacing with the Cloud platforms
+* The MQTT sensors in `mqtt-sensors.c`, providing sensors and actuators a basic set of functionalities, like checking for valid values, trigger alarms, registering sensors, etc
+
+The MQTT client holds the MQTT user configuration in the following _extern_ structure available to the platforms:
+
+````
+/**
+ * \brief Data structure declaration for the MQTT client configuration, saved
+ * in flash memory
+ */
+typedef struct mqtt_client_config {
+  uint16_t magic_word;
+  char auth_user[DEFAULT_AUTH_USER_LEN];
+  char auth_token[DEFAULT_AUTH_TOKEN_LEN];
+  clock_time_t pub_interval;
+  uint16_t pub_interval_check;
+  char client_id[DEFAULT_IP_ADDR_STR_LEN];
+  uint16_t crc;
+} mqtt_client_config_t;
+
+extern mqtt_client_config_t conf; 
+````
+
+Whenever the `auth_user` and `auth_token` values are updated, the changes are stored in flash memory along with the current `pub_interval`, `pub_interval_check`, and the configured `client_id` (created by each platform). The `magic_word` and `crc` are variables used to validate the content retrieved from flash.
+
+The following functions are available for the Cloud platforms:
+
+````
+/* MQTT client available functions */
+void subscribe(char * topic);
+void publish(uint8_t *app_buffer, char *pub_topic, uint16_t len);
+int mqtt_write_config_to_flash(char *name, uint8_t *buf, uint16_t len);
+int mqtt_read_config_from_flash(char *name, uint8_t *buf, uint16_t len);
+/*---------------------------------------------------------------------------*/
+/* MQTT client process events */
+extern process_event_t mqtt_client_event_connected;
+extern process_event_t mqtt_client_event_disconnected;
+/*---------------------------------------------------------------------------*/
+/* Macro to register the callback handler when a PUBLISH event is received */
+#define MQTT_PUB_REGISTER_HANDLER(ptr) pub_handler = ptr;
+extern void (*pub_handler)(const char *topic, uint16_t topic_len,
+                           const uint8_t *chunk, uint16_t chunk_len);
+````
+
+Basically the platform follow the next approach:
+
+1. Wait for the MQTT client to initialize the platform process once the credentials (if required) and information from flash has been checked, fill in the `conf.client_id` field as it will be used for the connection
+2. Wait for the MQTT client to send a `mqtt_client_event_connected`, at this point the device is connected to the Broker
+3. `Subscribe` to topics if required
+4. Start the sensor process
+
+The Cloud platforms needs to register a `pub_handler` using the `MQTT_PUB_REGISTER_HANDLER`.  Whenever a new publication is received, the MQTT client will invoke this function for the Cloud platform to handle it.
+
+The MQTT sensors provides the sensors the following schema:
+
+````
+typedef struct sensor_val {
+  int16_t value;                            /* Sensor value */
+  int16_t over_threshold;                   /* Threshold (over) */
+  int16_t below_threshold;                  /* Threshold (below) */
+  int16_t min;                              /* Minimum allowed value */
+  int16_t max;                              /* Maximum allowed value */
+  uint16_t pres;                             /* Number of precision digits */
+  char sensor_name[SENSOR_NAME_STRING];     /* Sensor name (string) */
+  char alarm_name[SENSOR_NAME_STRING];      /* Alarm name (string) */
+  char sensor_config[SENSOR_NAME_STRING];   /* Configuration name (string) */
+} sensor_val_t;
+````
+
+This characterization allows to validate if a given sensor reading is invalid, or if the MQTT sensors component should trigger an alarm to the Cloud platform process if values over or below the threshold limits are reached.
+The `sensor_name` string is a readable name for the sensor used when publishing sensor data to the Broker.  The `alarm_name` consequently is also used when publishing data to the Broker in case the application prefers to use a different variable name and keep alarms separately.  The `sensor_config` string is used in case the application requires to configure a given sensor remotely, exposing this to the Cloud platform implementation when checking for received commands.
+
+The sensors are stored into an array inside the `sensor_values_t`.  The number of sensors is defined by the sensor component at the `Makefile` using the `DEFAULT_SENSORS_NUM` value.
+
+````
+typedef struct sensors_values {
+  uint8_t num;                              /* Number of sensors */
+  sensor_val_t sensor[DEFAULT_SENSORS_NUM]; /* Array of sensor_val_t */
+} sensor_values_t;
+````
+
+Similar as done for the sensors, the MQTT sensors component also provides the following structure for actuators (switches, electro-valves, LEDs, etc):
+
+````
+typedef struct command_val {
+  int (* cmd) (int arg);
+  char command_name[COMMAND_NAME_STRING];     /* Command name (string) */
+} command_val_t;
+
+typedef struct command_values {
+  uint8_t num;                                /* Number of commands */
+  command_val_t command[DEFAULT_COMMANDS_NUM]; /* Array of command_val_t */
+} command_values_t;
+````
+
+The magic happens in the `Makefile`:
 
 ````
 # Platform options: relayr, thingsio, bluemix
@@ -123,6 +230,7 @@ MQTT_SENSORS  ?= remote
 Or over the command line:
 
 `make mqtt-client MQTT_PLATFORM=bluemix MQTT_SENSORS_remote`
+
 
 
 ````
