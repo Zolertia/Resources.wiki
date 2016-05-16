@@ -160,7 +160,7 @@ INFO: HTTP: Starting webserver on port 80
 INFO: UDPS: UDP server started
 INFO: DNS: DNS proxy started
 INFO: 6LBR: CETIC 6LBR Started
-INFO: 6LBR: Set IPv4 address : 192.168.137.35
+INFO: 6LBR: Set IPv4 address : 192.168.137.98
 ````
 
 
