@@ -111,8 +111,40 @@ This application requires the following:
 
 To build the application you will need:
 
-* At least one [[Zolertia RE-Mote | RE-Mote]]
-* A Border Router, check this page for instruction on [[how to setup a Border Router using an ENC28J60 ethernet module | 6lbr#zolertia-ethernet-iot-gateway]]
+* At least one [[**Zolertia RE-Mote** | RE-Mote]]
+* A **Border Router** (same as Edge Router), check this page for instruction on [[how to setup a Border Router using an ENC28J60 ethernet module | 6lbr#zolertia-ethernet-iot-gateway]]
+
+And of course [the firmware to compile and program](https://github.com/alignan/contiki/tree/zolertia-workshop) the devices.
+
+````
+git clone https://github.com/alignan/contiki
+cd contiki
+git checkout zolertia-workshop
+cd examples/zolertia/zoul/mqtt-client
+````
+
+There are already binaries available to download and save you the trouble of compiling:
+
+The Border Router:
+
+* [6lbr border router for the eth-gw](https://github.com/alignan/contiki/raw/zolertia-workshop/examples/zolertia/zoul/mqtt-client/Binaries/router/cetic_6lbr_router_eth_gw.bin).
+* [6lbr border router for the RE-Mote and ENC28J60](https://github.com/alignan/contiki/raw/zolertia-workshop/examples/zolertia/zoul/mqtt-client/Binaries/router/cetic_6lbr_router_remote.bin).
+
+And [compiled examples for the Use Cases](https://github.com/alignan/contiki/tree/zolertia-workshop/examples/zolertia/zoul/mqtt-client/Binaries/nodes)
+
+For instructions on how to compile and flash a binary please see the guides below:
+
+* [[Toolchain and tools | Toolchain-and-tools]]
+* [[Flash the platforms | Program-the-Zolertia-platforms]]
+
+Mind the Border Router should be flashed starting the address `0x00200000` and the MQTT nodes start at the `0x00202000` address.  If flashing using the BSL then it will look like:
+
+`python cc2538-bsl -e -v -w -a 0x00200000 cetic_6lbr_router_eth_gw.bin`
+
+Or:
+
+`python cc2538-bsl -e -v -w -a 0x00202000 mqtt-client-bluemix-remote.bin`
+
 
 ### How does it works?
 
@@ -476,10 +508,8 @@ Or over the command line:
 
 `make mqtt-client MQTT_PLATFORM=bluemix MQTT_SENSORS_remote`
 
-For instructions on how to compile and flash a binary please see the guides below:
+Depending on the platform selected this part of the tutorial will continue on the next sections.
 
-* [[Toolchain and tools | Toolchain-and-tools]]
-* [[Flash the platforms | Program-the-Zolertia-platforms]]
 
 
 ````
