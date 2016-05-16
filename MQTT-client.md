@@ -107,6 +107,12 @@ This application requires the following:
 
 ### What do I need?
 
+![](http://i.imgur.com/bdxiXbF.jpg)
+
+To build the application you will need:
+
+* At least one [[Zolertia RE-Mote | RE-Mote]]
+* A Border Router, check this page for instruction on [[how to setup a Border Router using an ENC28J60 ethernet module | 6lbr#zolertia-ethernet-iot-gateway]]
 
 ### How does it works?
 
@@ -470,6 +476,10 @@ Or over the command line:
 
 `make mqtt-client MQTT_PLATFORM=bluemix MQTT_SENSORS_remote`
 
+For instructions on how to compile and flash a binary please see the guides below:
+
+* [[Toolchain and tools | Toolchain-and-tools]]
+* [[Flash the platforms | Program-the-Zolertia-platforms]]
 
 
 ````
