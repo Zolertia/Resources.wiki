@@ -111,7 +111,7 @@ This application requires the following:
 
 To build the application you will need:
 
-* At least one [[**Zolertia RE-Mote** | RE-Mote]]
+* At least one **[[Zolertia RE-Mote | RE-Mote]]**
 * A **Border Router** (same as Edge Router), check this page for instruction on [[how to setup a Border Router using an ENC28J60 ethernet module | 6lbr#zolertia-ethernet-iot-gateway]]
 
 And of course [the firmware to compile and program](https://github.com/alignan/contiki/tree/zolertia-workshop) the devices.
@@ -560,7 +560,6 @@ We need the `6LBR: Set IPv4 address : 192.168.137.98` information to access the 
 
 ![](http://i.imgur.com/PTprQ0L.png)
 
-![](http://alinanco.imgur.com/all/)
 
 ## Supported IoT cloud platforms
 
