@@ -392,7 +392,67 @@ extern command_values_t irrigation_commands;
 
 In this example the `irrigation.c` module has created a `sensor_values_t` and `command_values_t` structures, in which it will define the sensors and actuators supported.  Moreover it will create two events named `irrigation_sensors_data_event` and `irrigation_sensors_alarm_event`, used to inform the Cloud platform when data is available, or whenever an alarm occurs.  Notice the `SENSORS_NAME` macro explained in the section before will use the name of the module to create during compilation names, for example `SENSORS_NAME(MQTT_SENSORS,_sensors_data_event)` in the Cloud platform module expands into the `irrigation_sensors_data_event` we just implemented in our module.
 
+A basic sensor and actuator module is shown below:
 
+````
+/*---------------------------------------------------------------------------*/
+static int
+activate_electrovalve(int arg)
+{
+  /* Activate electrovalve */
+}
+/*---------------------------------------------------------------------------*/
+static void
+poll_sensors(void)
+{
+  /*  Save value into structure */
+  irrigation_sensors.sensor[IRRIGATION_SENSOR_SOIL].value = soil_hum.value(1);
+  /* Use this function to check for proper values and alarms occurrences */
+  mqtt_sensor_check(&irrigation_sensors, irrigation_sensors_alarm_event,
+                    irrigation_sensors_data_event);
+}
+/*---------------------------------------------------------------------------*/
+PROCESS_THREAD(irrigation_sensors_process, ev, data)
+{
+  /* This is where our process start */
+  PROCESS_BEGIN();
+
+  /* Load sensor defaults */
+  irrigation_sensors.num = 0;
+  mqtt_sensor_register(&irrigation_sensors, IRRIGATION_SENSOR_SOIL,
+                       DEFAULT_SOIL_MOIST_MAX, DEFAULT_PUBLISH_EVENT_SOIL,
+                       DEFAULT_PUBLISH_ALARM_SOIL, DEFAULT_SUBSCRIBE_CFG_SOILTHR,
+                       DEFAULT_SOIL_MOIST_MIN, DEFAULT_SOIL_MOIST_MAX,
+                       DEFAULT_SOIL_THRESH, DEFAULT_SOIL_THRESL, 0);
+
+  /* Load commands default */
+  irrigation_commands.num = 1;
+  memcpy(irrigation_commands.command[IRRIGATION_COMMAND_VALVE].command_name,
+         DEFAULT_COMMAND_EVENT_VALVE, strlen(DEFAULT_COMMAND_EVENT_VALVE));
+  irrigation_commands.command[IRRIGATION_COMMAND_VALVE].cmd = activate_electrovalve;
+
+  /* Get an event ID for our events */
+  irrigation_sensors_data_event = process_alloc_event();
+  irrigation_sensors_alarm_event = process_alloc_event();
+
+  /* Start the periodic process */
+  etimer_set(&et, DEFAULT_SAMPLING_INTERVAL);
+
+  /* Configure ADC channel for soil moisture measurements */
+  SENSORS_ACTIVATE(soil_hum);
+  /* Configure GPIO for Relay activation */
+  grove_relay_configure();
+  
+  while(1) {
+    PROCESS_YIELD();
+    if(ev == PROCESS_EVENT_TIMER && data == &et) {
+      poll_sensors();
+      etimer_reset(&et);
+    }
+  }
+  PROCESS_END();
+}
+````
 
 ### How to use it?
 
