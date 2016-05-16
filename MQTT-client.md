@@ -508,9 +508,9 @@ Or over the command line:
 
 `make mqtt-client MQTT_PLATFORM=bluemix MQTT_SENSORS_remote`
 
-Depending on the platform selected this part of the tutorial will continue on the next sections.
+Depending on the platform selected this part of the tutorial will continue [[on the next sections | MQTT-client#supported-iot-cloud-platforms]].
 
-
+The Border Router when it boots will display the following information if connected over the USB:
 
 ````
 Contiki-develop-20160421-4-gde85971
@@ -549,6 +549,8 @@ INFO: DNS: DNS proxy started
 INFO: 6LBR: CETIC 6LBR Started
 INFO: 6LBR: Set IPv4 address : 192.168.137.98
 ````
+
+We need the `6LBR: Set IPv4 address : 192.168.137.98` information to access the Border Router webservice and explore the options provided by `6lbr`.
 
 ![](http://i.imgur.com/1qOQBtr.png)
 
