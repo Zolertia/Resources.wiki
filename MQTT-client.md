@@ -107,6 +107,9 @@ This application requires the following sensors:
 
 The Irrigation application allows to control and monitor the moisture of your soil and remotely watering your plants.  Use together with the Basic Agriculture application for further results.
 
+![](http://i.imgur.com/rkk9vEJm.jpg)
+> Image taken from [Donna Vincent Roa](http://donnavincentroa.com/explosive-smart-irrigation/)
+
 * Publish periodically the device ID, parent address, RSSI
 * Publish periodically the soil moisture level
 * Publish periodically the configured soil moisture threshold, used to check for values over the configured threshold and send an alarm (a publication to a separate alarm topic)
@@ -121,8 +124,6 @@ This application requires the following:
 * [Sparkfun solenoid valve](https://www.sparkfun.com/products/10456)
 
 ### What do I need?
-
-![](http://i.imgur.com/bdxiXbF.jpg)
 
 To build the application you will need:
 
