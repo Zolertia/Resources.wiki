@@ -4,7 +4,7 @@ The MQTT client allows to connect different cloud platforms and sensors into rea
 
 ## What is MQTT?
 
-![](http://blog.thingstud.io/wp-content/uploads/mqttorg.png)
+![](http://i.imgur.com/LJx4Zfam.png)
 
 MQTT (formerly MQ Telemetry Transport) is a publish-subscribe based messaging protocol on top of the TCP/IP protocol. It is designed for connections with remote locations where a _small code footprint_ is required or where the network bandwidth is limited.
 
