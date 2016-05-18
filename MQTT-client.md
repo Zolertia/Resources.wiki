@@ -71,6 +71,8 @@ The implementation ensures the Cloud platform implementation is independent from
 
 This modelling approach ensures developers and makers build their own applications in minutes, just either by using an existing Cloud platform implementation and just implementing their own sensors, or even implementing a new platform on their own!
 
+#### Build your own!
+
 The magic happens in the `Makefile`:
 
 ````
@@ -96,6 +98,8 @@ git checkout zolertia-workshop
 cd examples/zolertia/zoul/mqtt-client
 ````
 
+#### Download and program ready to use examples
+
 There are already **binaries available** to download and save you the trouble of compiling:
 
 The Border Router:
@@ -103,7 +107,7 @@ The Border Router:
 * [6lbr border router for the eth-gw](https://github.com/alignan/contiki/raw/zolertia-workshop/examples/zolertia/zoul/mqtt-client/Binaries/router/cetic_6lbr_router_eth_gw.bin).
 * [6lbr border router for the RE-Mote and ENC28J60](https://github.com/alignan/contiki/raw/zolertia-workshop/examples/zolertia/zoul/mqtt-client/Binaries/router/cetic_6lbr_router_remote.bin).
 
-And [compiled examples for the Use Cases](https://github.com/alignan/contiki/tree/zolertia-workshop/examples/zolertia/zoul/mqtt-client/Binaries/nodes)
+And [compiled examples for the Use Cases](https://github.com/alignan/contiki/tree/zolertia-workshop/examples/zolertia/zoul/mqtt-client/Binaries/nodes).  The use cases are properly detailed in the 
 
 For instructions on how to compile and flash a binary please see the guides below:
 
