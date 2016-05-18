@@ -8,6 +8,8 @@ The MQTT client allows to connect different cloud platforms and sensors into rea
 
 MQTT (formerly MQ Telemetry Transport) is a publish-subscribe based messaging protocol on top of the TCP/IP protocol. It is designed for connections with remote locations where a _small code footprint_ is required or where the network bandwidth is limited.
 
+![](http://i.imgur.com/3uH2TDa.png)
+
 The publish-subscribe messaging pattern requires a message broker. The broker is responsible for distributing messages to interested clients based on the topic of a message.
 
 MQTT has defined three levels of Quality of Service (QoS):
