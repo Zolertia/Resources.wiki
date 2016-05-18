@@ -1,11 +1,13 @@
-# Zolertia MQTT client
+# Zolertia InROut global wireless solution
 
-Zolertia solution allows to connect different cloud platforms and sensors into real-world applications, over Inmarsat global satellite network.
+**Zolertia InROut solution** allows to connect different cloud platforms and sensors into real-world applications, over Inmarsat global satellite network.
 
-The [Inmarsat global satellite network](http://www.inmarsat.com/about-us/our-satellites/our-coverage/) to ensure seamless connectivity and access from anywhere in the world to the wireless network.  By only requiring one single satellite modem as the Internet access point, Zolertia devices can be deployed in a large scale over a wireless mesh network effectively covering a larger area (kilometres wide), using affordable and low power 
+The [Inmarsat global satellite network](http://www.inmarsat.com/about-us/our-satellites/our-coverage/) to ensure seamless connectivity and access from anywhere in the world to the wireless network.  By only requiring one single satellite modem as the Internet access point, Zolertia devices equipped with sensors and actuators can be deployed in a large scale over a wireless mesh network effectively covering a larger area (kilometres wide), using affordable and low power 
 
 ![](http://www.inmarsat.com/wp-content/uploads/2015/03/alphasat_i-4_647x413.jpg)
 > Image taken from [Inmarsat](http://www.inmarsat.com/about-us/our-satellites/our-coverage/)
+
+The solution is built using MQTT IoT protocol to publish and subscribe 
 
 The sections below cover the solution implementation and a guide on how to deploy your very own application in no time.
 
