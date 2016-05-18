@@ -4,7 +4,7 @@ The MQTT client allows to connect different cloud platforms and sensors into rea
 
 ## What is MQTT?
 
-![](http://i.imgur.com/LJx4Zfam.png)
+![](http://mqtt.org/new/wp-content/uploads/2011/08/mqttorg-glow.png)
 
 MQTT (formerly MQ Telemetry Transport) is a publish-subscribe based messaging protocol on top of the TCP/IP protocol. It is designed for connections with remote locations where a _small code footprint_ is required or where the network bandwidth is limited.
 
@@ -59,6 +59,34 @@ To build the application you will need:
 * At least one **[[Zolertia RE-Mote | RE-Mote]]**
 * A **Border Router** (same as Edge Router), check this page for instruction on [[how to setup a Border Router using an ENC28J60 ethernet module | 6lbr#zolertia-ethernet-iot-gateway]]
 
+In the next section is shown how to create your own application, and how to use the ready-to-deploy examples available.
+
+### How does it works?
+
+![](http://i.imgur.com/wMGQ2Hp.jpg)
+
+The MQTT client just requires to things: a MQTT broker or cloud platform to publish and subscribe to, and sensors/actuators, that's it.
+
+The implementation ensures the Cloud platform implementation is independent from the MQTT client, having only to use the provided API and implement the proper _callback_ handlers.  The sensor and actuator implementations at the same time are not dependant on the Cloud platforms, but implement a standard structure to ensure many different sensors and actuators can be implemented together into business logic applications.
+
+This modelling approach ensures developers and makers build their own applications in minutes, just either by using an existing Cloud platform implementation and just implementing their own sensors, or even implementing a new platform on their own!
+
+The magic happens in the `Makefile`:
+
+````
+# Platform options: relayr, thingsio, bluemix
+MQTT_PLATFORM ?= bluemix
+
+# Sensor options: fridge, agriculture, remote, irrigation
+MQTT_SENSORS  ?= remote
+````
+
+Or over the command line:
+
+`make mqtt-client MQTT_PLATFORM=bluemix MQTT_SENSORS_remote`
+
+Depending on the platform selected this part of the tutorial will continue [[on the next sections | MQTT-client#supported-iot-cloud-platforms]].
+
 And of course [the firmware to compile and program](https://github.com/alignan/contiki/tree/zolertia-workshop) the devices.
 
 ````
@@ -68,7 +96,7 @@ git checkout zolertia-workshop
 cd examples/zolertia/zoul/mqtt-client
 ````
 
-There are already binaries available to download and save you the trouble of compiling:
+There are already **binaries available** to download and save you the trouble of compiling:
 
 The Border Router:
 
@@ -90,16 +118,6 @@ Or:
 
 `python cc2538-bsl -e -v -w -a 0x00202000 mqtt-client-bluemix-remote.bin`
 
-
-### How does it works?
-
-![](http://i.imgur.com/wMGQ2Hp.jpg)
-
-The MQTT client just requires to things: a MQTT broker or cloud platform to publish and subscribe to, and sensors/actuators, that's it.
-
-The implementation ensures the Cloud platform implementation is independent from the MQTT client, having only to use the provided API and implement the proper _callback_ handlers.  The sensor and actuator implementations at the same time are not dependant on the Cloud platforms, but implement a standard structure to ensure many different sensors and actuators can be implemented together into business logic applications.
-
-This modelling approach ensures developers and makers build their own applications in minutes, just either by using an existing Cloud platform implementation and just implementing their own sensors, or even implementing a new platform on their own!
 
 #### The MQTT client
 
@@ -437,23 +455,9 @@ PROCESS_THREAD(irrigation_sensors_process, ev, data)
 }
 ````
 
-### How to use it?
+### AAA
 
-The magic happens in the `Makefile`:
 
-````
-# Platform options: relayr, thingsio, bluemix
-MQTT_PLATFORM ?= bluemix
-
-# Sensor options: fridge, agriculture, remote, irrigation
-MQTT_SENSORS  ?= remote
-````
-
-Or over the command line:
-
-`make mqtt-client MQTT_PLATFORM=bluemix MQTT_SENSORS_remote`
-
-Depending on the platform selected this part of the tutorial will continue [[on the next sections | MQTT-client#supported-iot-cloud-platforms]].
 
 The Border Router when it boots will display the following information if connected over the USB:
 
