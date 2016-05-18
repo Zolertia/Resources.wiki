@@ -59,7 +59,7 @@ To build the application you will need:
 * At least one **[[Zolertia RE-Mote | RE-Mote]]**
 * A **Border Router** (same as Edge Router), check this page for instruction on [[how to setup a Border Router using an ENC28J60 ethernet module | 6lbr#zolertia-ethernet-iot-gateway]]
 
-In the next section is shown how to create your own application, and how to use the ready-to-deploy examples available.
+In the next section is shown [[how to create your own application | MQTT-client#build-your-own]], and [[how to use the ready-to-deploy examples available|MQTT-client#download-and-program-ready-to-use-examples]].
 
 ### How does it works?
 
