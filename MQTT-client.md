@@ -72,7 +72,7 @@ Exposes the hardware functionalities and allows to quick-dive into your very own
 
 Remotely monitor the temperature and humidity of refrigerated units used to store and transport sensitive material, like medicines, organs and food supplies.
 
-![](http://i.imgur.com/MdSc0hE.jpg)
+![](http://i.imgur.com/MdSc0hEm.jpg)
 > Image taken from [The Daily Star](http://www.thedailystar.net/cold-chain-can-save-food-supply-chain-41858)
 
 * Publish periodically the device ID, parent address, RSSI
