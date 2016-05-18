@@ -60,7 +60,7 @@ The following are just the first use cases implemented, providing real-world app
 
 Exposes the hardware functionalities and allows to quick-dive into your very own RE-Mote platform.  This example does not require any external sensors, so it is recommended as the first one to test.
 
-![](http://i.imgur.com/ZEt8h3km.jpg)
+![](http://i.imgur.com/ZEt8h3kl.jpg)
 
 * Publish periodically the device ID, parent address, RSSI
 * Publish periodically the internal core temperature and battery level
