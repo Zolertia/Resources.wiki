@@ -15,7 +15,7 @@
 
 ## Aplications
 
-- [[MQTT client (IBM Bluemix, Relayr.io, The Things.io) | MQTT-client]]
+- [[Zolertia inRout Inmarsat client (IBM Bluemix, Relayr.io, The Things.io) | MQTT-client]]
 
 ## External applications
 
