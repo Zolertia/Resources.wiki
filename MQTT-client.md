@@ -15,7 +15,7 @@ The publish-subscribe messaging pattern requires a message broker. The broker is
 MQTT has defined three levels of Quality of Service (QoS):
 
 ![](http://i.imgur.com/l4TUEJX.jpg)
-Image taken from [MQTT - A practical protocol for the Internet of Things](http://www.slideshare.net/BryanBoyd/mqtt-austin-api)
+> Image taken from [MQTT - A practical protocol for the Internet of Things](http://www.slideshare.net/BryanBoyd/mqtt-austin-api)
 
 * QoS 0: The broker/client will deliver the message once, with no confirmation (fire and forget)
 * QoS 1: The broker/client will deliver the message at least once, with confirmation required.
@@ -60,7 +60,7 @@ The following are just the first use cases implemented, providing real-world app
 
 Exposes the hardware functionalities and allows to quick-dive into your very own RE-Mote platform.  This example does not require any external sensors, so it is recommended as the first one to test.
 
-![](http://i.imgur.com/ZEt8h3k.jpg)
+![](http://i.imgur.com/ZEt8h3km.jpg)
 
 * Publish periodically the device ID, parent address, RSSI
 * Publish periodically the internal core temperature and battery level
@@ -73,7 +73,7 @@ Exposes the hardware functionalities and allows to quick-dive into your very own
 Remotely monitor the temperature and humidity of refrigerated units used to store and transport sensitive material, like medicines, organs and food supplies.
 
 ![](http://i.imgur.com/MdSc0hE.jpg)
-Image taken from (The Daily Star](http://www.thedailystar.net/cold-chain-can-save-food-supply-chain-41858)
+> Image taken from [The Daily Star](http://www.thedailystar.net/cold-chain-can-save-food-supply-chain-41858)
 
 * Publish periodically the device ID, parent address, RSSI
 * Publish periodically the temperature and humidity values
