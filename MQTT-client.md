@@ -1,6 +1,13 @@
 # Zolertia MQTT client
 
-The MQTT client allows to connect different cloud platforms and sensors into real-world applications.
+Zolertia solution allows to connect different cloud platforms and sensors into real-world applications, over Inmarsat global satellite network.
+
+The [Inmarsat global satellite network](http://www.inmarsat.com/about-us/our-satellites/our-coverage/) to ensure seamless connectivity and access from anywhere in the world to the wireless network.  By only requiring one single satellite modem as the Internet access point, Zolertia devices can be deployed in a large scale over a wireless mesh network effectively covering a larger area (kilometres wide), using affordable and low power 
+
+![](http://www.inmarsat.com/wp-content/uploads/2015/03/alphasat_i-4_647x413.jpg)
+> Image taken from [Inmarsat](http://www.inmarsat.com/about-us/our-satellites/our-coverage/)
+
+The sections below cover the solution implementation and a guide on how to deploy your very own application in no time.
 
 ## What is MQTT?
 
@@ -107,7 +114,7 @@ The Border Router:
 * [6lbr border router for the eth-gw](https://github.com/alignan/contiki/raw/zolertia-workshop/examples/zolertia/zoul/mqtt-client/Binaries/router/cetic_6lbr_router_eth_gw.bin).
 * [6lbr border router for the RE-Mote and ENC28J60](https://github.com/alignan/contiki/raw/zolertia-workshop/examples/zolertia/zoul/mqtt-client/Binaries/router/cetic_6lbr_router_remote.bin).
 
-And [compiled examples for the Use Cases](https://github.com/alignan/contiki/tree/zolertia-workshop/examples/zolertia/zoul/mqtt-client/Binaries/nodes).  The use cases are properly detailed in the 
+And [compiled examples for the Use Cases](https://github.com/alignan/contiki/tree/zolertia-workshop/examples/zolertia/zoul/mqtt-client/Binaries/nodes).  The use cases are properly detailed in the [[Use Cases implementation|MQTT-client#example-use-cases-implemented]] section, with a detailed step by step guide for the supported platforms.
 
 For instructions on how to compile and flash a binary please see the guides below:
 
@@ -459,7 +466,7 @@ PROCESS_THREAD(irrigation_sensors_process, ev, data)
 }
 ````
 
-### AAA
+### Setting up the application
 
 
 
