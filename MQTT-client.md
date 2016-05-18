@@ -7,7 +7,7 @@ The [Inmarsat global satellite network](http://www.inmarsat.com/about-us/our-sat
 ![](http://www.inmarsat.com/wp-content/uploads/2015/03/alphasat_i-4_647x413.jpg)
 > Image taken from [Inmarsat](http://www.inmarsat.com/about-us/our-satellites/our-coverage/)
 
-The solution is built using MQTT IoT protocol to publish and subscribe 
+The solution is built using MQTT IoT protocol to publish and subscribe to the IoT cloud platforms (a.k.a brokers), on top of a [6LoWPAN](https://en.wikipedia.org/wiki/6LoWPAN) low-power wireless mesh network.
 
 The sections below cover the solution implementation and a guide on how to deploy your very own application in no time.
 
@@ -470,7 +470,27 @@ PROCESS_THREAD(irrigation_sensors_process, ev, data)
 
 ### Setting up the application
 
+This section shows to deploy the application.
 
+For example purposes we are going to use the [Wideye Sabre Ranger BGAN M2M terminal](http://www.groundcontrol.com/BGAN_Wideye_Ranger_M2M.htm), but any BGAN terminal would do.
+
+![](http://www.groundcontrol.com/images/Wideye_Ranger_M2M_Product_01.png)
+
+First power-up the BGAN terminal and open the configuration webserver, for the Wideye Ranger is normally at IP address `192.168.1.35`, suing `admin` as user and `wideye` as password.  Check out the [User Guide](http://www.groundcontrol.com/bgan/Wideye_Sabre_Ranger_M2M_Users_Guide.pdf) and [Installation guide](http://www.groundcontrol.com/bgan/Wideye_Sabre_Ranger_M2M_Installation_Guide.pdf) for details.
+
+After power-up the model will display the signal level and closest satellite details and orientation.  We should orientate the model towards the satellite position using a compass (any mobile application would do!), trying to achieve a signal level over 45dBHz.
+
+![](http://i.imgur.com/jqU6vnCl.png)
+
+After registering to the Network then we should enable the enable the PDP context and enable Internet service, note we need to Activate the `Default Profile`, for which our `APN` will be `bgan.inmarsat.com` and if not provided an Username and Password for the SIM card, just leave blank.
+
+![](http://i.imgur.com/UY14Niw.jpg?1)
+
+We activate the profile and verify we have been assigned an IP address:
+
+![](http://i.imgur.com/krCTUgh.jpg?1)
+
+Now we connect the satellite modem to the inRout Border Router over the Ethernet and power up.
 
 The Border Router when it boots will display the following information if connected over the USB:
 
@@ -512,6 +532,8 @@ INFO: 6LBR: CETIC 6LBR Started
 INFO: 6LBR: Set IPv4 address : 192.168.137.98
 ````
 
+Now we have been assigned an IP private address.
+
 We need the `6LBR: Set IPv4 address : 192.168.137.98` information to access the Border Router webservice and explore the options provided by `6lbr`.  First we check the connectivity to the Border Router by making a `ping` to its address:
 
 ![](http://i.imgur.com/1qOQBtr.png)
@@ -532,6 +554,7 @@ This is important to remember, as mentioned before the MQTT client exposes a pro
 
 ![](http://i.imgur.com/PTprQ0L.png)
 
+We are officially connected to Inmarsat global satellite network! the next steps will detail the ready to use Use Case examples, and how to deploy your own.
 
 ## Example Use Cases implemented
 
@@ -607,9 +630,11 @@ This application requires the following:
 
 ## Supported IoT cloud platforms
 
+The following are the IoT cloud platforms supported out of the box by the **inRout** solution, this list will continue to grow overtime.
+
 ### IBM Bluemix
 
-IBM Bluemix quickstart allows to directly send and visualize your data without having to register, a truly plug and play platform service.
+IBM Bluemix quickstart allows to directly send and visualize your data without having to register, a truly plug and play platform service.  To visualize the data we only need to retrieve the `client id`, shown in the next 
 
 ````
 Rime configured with address 00:12:4b:00:06:15:ab:25
