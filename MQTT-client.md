@@ -501,9 +501,17 @@ We need the `6LBR: Set IPv4 address : 192.168.137.98` information to access the 
 
 Notice the Border Router also advertise a local IPv6 address (`bbbb::/64` as default), being the default Border Router address the `bbbb:100`.  We can use this address to also talk to the Border Router using IPv6.
 
+Open a browser and using the Border Router IPv4 address you will see the following page:
+
 ![](http://i.imgur.com/FxKd4yg.png)
 
+This is the 6lbr webservice showing the Border Router status and configuration options.  We can manage and configure both the IPv4/IPv6 and 6LoWPAN networks, and also manage the wireless nodes in our 6LoWPAN network.
+
 ![](http://i.imgur.com/MP48leg.png)
+
+In the `Sensors` tab the devices in our 6LoWPAN network are shown.  The Border Router uses static address mapping, allowing to address each device in the network from our IPv4 network (IPv6 individual addressing is out of the box).  If the Border Router has been assigned over `DHCP` the address `192.168.1.80`, then it will start mapping nodes in the network as `192.168.1.80:20000`.
+
+This is important to remember, as mentioned before the MQTT client exposes a provisioning webserver.  Following the example above, the configuration webserver should be accessible at `192.168.1.80:20000/config.html`.  Opening a different URL will return a `404 not found` error message.
 
 ![](http://i.imgur.com/PTprQ0L.png)
 
