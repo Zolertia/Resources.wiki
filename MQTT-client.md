@@ -107,7 +107,7 @@ This application requires the following sensors:
 
 The Irrigation application allows to control and monitor the moisture of your soil and remotely watering your plants.  Use together with the Basic Agriculture application for further results.
 
-![](http://i.imgur.com/rkk9vEJm.jpg)
+![](http://i.imgur.com/rkk9vEJl.jpg)
 > Image taken from [Donna Vincent Roa](http://donnavincentroa.com/explosive-smart-irrigation/)
 
 * Publish periodically the device ID, parent address, RSSI
