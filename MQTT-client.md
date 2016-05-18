@@ -4,11 +4,16 @@ The MQTT client allows to connect different cloud platforms and sensors into rea
 
 ## What is MQTT?
 
+![](http://blog.thingstud.io/wp-content/uploads/mqttorg.png)
+
 MQTT (formerly MQ Telemetry Transport) is a publish-subscribe based messaging protocol on top of the TCP/IP protocol. It is designed for connections with remote locations where a _small code footprint_ is required or where the network bandwidth is limited.
 
 The publish-subscribe messaging pattern requires a message broker. The broker is responsible for distributing messages to interested clients based on the topic of a message.
 
 MQTT has defined three levels of Quality of Service (QoS):
+
+![](http://i.imgur.com/l4TUEJX.jpg)
+Image taken from [MQTT - A practical protocol for the Internet of Things](http://www.slideshare.net/BryanBoyd/mqtt-austin-api)
 
 * QoS 0: The broker/client will deliver the message once, with no confirmation (fire and forget)
 * QoS 1: The broker/client will deliver the message at least once, with confirmation required.
@@ -26,13 +31,14 @@ MQTT reserves TCP/IP port 1883 and 8883, the later for using MQTT over SSL.
 
 ## Zolertia MQTT client
 
-The MQTT client features the required functions to connect, subscribe and publish data to a MQTT broker, easily allowing cloud-specific applications and sensors/actuators to be implemented on top, fastening the implementation of real-world applications.  
+The MQTT client features the required functions to connect, subscribe and publish data to a MQTT broker, easily allowing cloud-specific applications and sensors/actuators to be implemented on top, fastening the implementation of real-world applications.
 
 The MQTT application uses [Cetic 6lbr](http://cetic.github.io/6lbr/) as the Border Router, handling the configuration and traffic of the IPv4/IPv6 annd 6LoWPAN networks.
 
 The MQTT client features:
 
 * Supports IPv4 and IPv6 cloud platforms
+* Compatible with [Inmarsat BGAN M2M satellite modems](http://www.inmarsat.com/service/bgan-m2m)
 * DHCP enabled as default
 * Support out-of-the-box for the following cloud platforms: [IBM Bluemix](https://quickstart.internetofthings.ibmcloud.com/#/), [The Things.io](https://thethings.io/), [Relayr.io](https://relayr.io/)
 * Provisioning over browser (configuring user and password over Chrome, Firefox, ...)
@@ -44,13 +50,15 @@ The MQTT client features:
 * Basic set of commands included as default: toggle LED, reboot, enable and disable sensors, change periodic publish interval
 * Integrates several sensors and actuators, independently from the chosen Cloud platform
 
-### Implemented use cases
+### Example Use Cases implemented
 
 The following are just the first use cases implemented, providing real-world applications and business logic:
 
 #### RE-Mote demonstrator
 
-Exposes the hardware functionalities and allows to quick-dive into your very own RE-Mote platform.
+Exposes the hardware functionalities and allows to quick-dive into your very own RE-Mote platform.  This example does not require any external sensors, so it is recommended as the first one to test.
+
+![](http://i.imgur.com/ZEt8h3k.jpg)
 
 * Publish periodically the device ID, parent address, RSSI
 * Publish periodically the internal core temperature and battery level
@@ -61,6 +69,9 @@ Exposes the hardware functionalities and allows to quick-dive into your very own
 #### Cold chain monitoring
 
 Remotely monitor the temperature and humidity of refrigerated units used to store and transport sensitive material, like medicines, organs and food supplies.
+
+![](http://i.imgur.com/MdSc0hE.jpg)
+Image taken from (The Daily Star](http://www.thedailystar.net/cold-chain-can-save-food-supply-chain-41858)
 
 * Publish periodically the device ID, parent address, RSSI
 * Publish periodically the temperature and humidity values
@@ -74,6 +85,8 @@ This application requires the [Temperature and Humidity sensor: SHT21/SHT25](htt
 #### Basic agriculture weather monitoring
 
 Monitor the weather conditions of your crops, greenhouses and gardens remotely.  Smartening your agriculture process will optimize for the best quality of agricultural products.  Use with the Irrigation use case to also control the soil moisture level of your crops.
+
+![](http://i.imgur.com/ruiXohJ.png)
 
 * Publish periodically the device ID, parent address, RSSI
 * Publish periodically the temperature, humidity, ambient light and atmospheric pressure values
