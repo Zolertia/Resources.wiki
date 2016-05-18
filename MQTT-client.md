@@ -52,77 +52,6 @@ The MQTT client features:
 * Basic set of commands included as default: toggle LED, reboot, enable and disable sensors, change periodic publish interval
 * Integrates several sensors and actuators, independently from the chosen Cloud platform
 
-### Example Use Cases implemented
-
-The following are just the first use cases implemented, providing real-world applications and business logic:
-
-#### RE-Mote demonstrator
-
-Exposes the hardware functionalities and allows to quick-dive into your very own RE-Mote platform.  This example does not require any external sensors, so it is recommended as the first one to test.
-
-![](http://i.imgur.com/ZEt8h3kl.jpg)
-
-* Publish periodically the device ID, parent address, RSSI
-* Publish periodically the internal core temperature and battery level
-* Publish periodically the on-board ADC (analogue to digital converter) values (ADC1 and ADC3 ports), you can connect any sensor and see its value.
-* Remotely toggle the LEDs using commands
-* Remotely change the periodic publish interval
-
-#### Cold chain monitoring
-
-Remotely monitor the temperature and humidity of refrigerated units used to store and transport sensitive material, like medicines, organs and food supplies.
-
-![](http://i.imgur.com/MdSc0hEl.jpg)
-> Image taken from [The Daily Star](http://www.thedailystar.net/cold-chain-can-save-food-supply-chain-41858)
-
-* Publish periodically the device ID, parent address, RSSI
-* Publish periodically the temperature and humidity values
-* Publish periodically the configured temperature and humidity threshold, used to check for values over the configured threshold and send an alarm (a publication to a separate alarm topic).
-* Remotely toggle the LEDs using commands
-* Remotely change the periodic publish interval
-* Enable and disable the sensors remotely
-
-This application requires the [Temperature and Humidity sensor: SHT21/SHT25](http://zolertia.io/product/sensors/temp-humidity-sensor-sht21) sensor.
-
-#### Basic agriculture weather monitoring
-
-Monitor the weather conditions of your crops, greenhouses and gardens remotely.  Smartening your agriculture process will optimize for the best quality of agricultural products.  Use with the Irrigation use case to also control the soil moisture level of your crops.
-
-![](http://i.imgur.com/ruiXohJ.png)
-
-* Publish periodically the device ID, parent address, RSSI
-* Publish periodically the temperature, humidity, ambient light and atmospheric pressure values
-* Publish periodically the configured temperature, humidity, light and atmospheric pressure thresholds, used to check for values over the configured threshold and send an alarm (a publication to a separate alarm topic)
-* Remotely toggle the LEDs using commands
-* Remotely change the periodic publish interval
-* Enable and disable the sensors remotely
-
-This application requires the following sensors:
-
-* [Temperature and Humidity sensor: SHT21/SHT25](http://zolertia.io/product/sensors/temp-humidity-sensor-sht21)
-* [Ambient light sensor: TSL2563](http://zolertia.io/product/sensors/tsl-light-sensor-0)
-* [Atmospheric pressure sensor: BMP180](http://zolertia.io/product/barometer-sensor)
-
-#### Irrigation control
-
-The Irrigation application allows to control and monitor the moisture of your soil and remotely watering your plants.  Use together with the Basic Agriculture application for further results.
-
-![](http://i.imgur.com/rkk9vEJl.jpg)
-> Image taken from [Donna Vincent Roa](http://donnavincentroa.com/explosive-smart-irrigation/)
-
-* Publish periodically the device ID, parent address, RSSI
-* Publish periodically the soil moisture level
-* Publish periodically the configured soil moisture threshold, used to check for values over the configured threshold and send an alarm (a publication to a separate alarm topic)
-* Remotely activate an electrovalve and water your plans
-* Remotely toggle the LEDs using commands
-* Remotely change the periodic publish interval
-* Enable and disable the sensors remotely
-
-This application requires the following:
-
-* [Sparkfun Soil Moisture sensor](https://www.sparkfun.com/products/13322)
-* [Sparkfun solenoid valve](https://www.sparkfun.com/products/10456)
-
 ### What do I need?
 
 To build the application you will need:
@@ -566,15 +495,89 @@ INFO: 6LBR: CETIC 6LBR Started
 INFO: 6LBR: Set IPv4 address : 192.168.137.98
 ````
 
-We need the `6LBR: Set IPv4 address : 192.168.137.98` information to access the Border Router webservice and explore the options provided by `6lbr`.
+We need the `6LBR: Set IPv4 address : 192.168.137.98` information to access the Border Router webservice and explore the options provided by `6lbr`.  First we check the connectivity to the Border Router by making a `ping` to its address:
 
 ![](http://i.imgur.com/1qOQBtr.png)
+
+Notice the Border Router also advertise a local IPv6 address (`bbbb::/64` as default), being the default Border Router address the `bbbb:100`.  We can use this address to also talk to the Border Router using IPv6.
 
 ![](http://i.imgur.com/FxKd4yg.png)
 
 ![](http://i.imgur.com/MP48leg.png)
 
 ![](http://i.imgur.com/PTprQ0L.png)
+
+
+## Example Use Cases implemented
+
+The following are just the first use cases implemented, providing real-world applications and business logic:
+
+### RE-Mote demonstrator
+
+Exposes the hardware functionalities and allows to quick-dive into your very own RE-Mote platform.  This example does not require any external sensors, so it is recommended as the first one to test.
+
+![](http://i.imgur.com/ZEt8h3kl.jpg)
+
+* Publish periodically the device ID, parent address, RSSI
+* Publish periodically the internal core temperature and battery level
+* Publish periodically the on-board ADC (analogue to digital converter) values (ADC1 and ADC3 ports), you can connect any sensor and see its value.
+* Remotely toggle the LEDs using commands
+* Remotely change the periodic publish interval
+
+### Cold chain monitoring
+
+Remotely monitor the temperature and humidity of refrigerated units used to store and transport sensitive material, like medicines, organs and food supplies.
+
+![](http://i.imgur.com/MdSc0hEl.jpg)
+> Image taken from [The Daily Star](http://www.thedailystar.net/cold-chain-can-save-food-supply-chain-41858)
+
+* Publish periodically the device ID, parent address, RSSI
+* Publish periodically the temperature and humidity values
+* Publish periodically the configured temperature and humidity threshold, used to check for values over the configured threshold and send an alarm (a publication to a separate alarm topic).
+* Remotely toggle the LEDs using commands
+* Remotely change the periodic publish interval
+* Enable and disable the sensors remotely
+
+This application requires the [Temperature and Humidity sensor: SHT21/SHT25](http://zolertia.io/product/sensors/temp-humidity-sensor-sht21) sensor.
+
+### Basic agriculture weather monitoring
+
+Monitor the weather conditions of your crops, greenhouses and gardens remotely.  Smartening your agriculture process will optimize for the best quality of agricultural products.  Use with the Irrigation use case to also control the soil moisture level of your crops.
+
+![](http://i.imgur.com/ruiXohJ.png)
+
+* Publish periodically the device ID, parent address, RSSI
+* Publish periodically the temperature, humidity, ambient light and atmospheric pressure values
+* Publish periodically the configured temperature, humidity, light and atmospheric pressure thresholds, used to check for values over the configured threshold and send an alarm (a publication to a separate alarm topic)
+* Remotely toggle the LEDs using commands
+* Remotely change the periodic publish interval
+* Enable and disable the sensors remotely
+
+This application requires the following sensors:
+
+* [Temperature and Humidity sensor: SHT21/SHT25](http://zolertia.io/product/sensors/temp-humidity-sensor-sht21)
+* [Ambient light sensor: TSL2563](http://zolertia.io/product/sensors/tsl-light-sensor-0)
+* [Atmospheric pressure sensor: BMP180](http://zolertia.io/product/barometer-sensor)
+
+### Irrigation control
+
+The Irrigation application allows to control and monitor the moisture of your soil and remotely watering your plants.  Use together with the Basic Agriculture application for further results.
+
+![](http://i.imgur.com/rkk9vEJl.jpg)
+> Image taken from [Donna Vincent Roa](http://donnavincentroa.com/explosive-smart-irrigation/)
+
+* Publish periodically the device ID, parent address, RSSI
+* Publish periodically the soil moisture level
+* Publish periodically the configured soil moisture threshold, used to check for values over the configured threshold and send an alarm (a publication to a separate alarm topic)
+* Remotely activate an electrovalve and water your plans
+* Remotely toggle the LEDs using commands
+* Remotely change the periodic publish interval
+* Enable and disable the sensors remotely
+
+This application requires the following:
+
+* [Sparkfun Soil Moisture sensor](https://www.sparkfun.com/products/13322)
+* [Sparkfun solenoid valve](https://www.sparkfun.com/products/10456)
 
 
 ## Supported IoT cloud platforms
