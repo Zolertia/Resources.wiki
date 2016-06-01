@@ -115,3 +115,11 @@ If the problem persist, try and increase the timing at the `tools/cc2538-bsl/cc2
         # See contiki-os/contiki#1533
         time.sleep(0.002)
 ````
+
+## Flashing the RE-Mote using JTAG
+
+Pending to add
+
+![](http://i.imgur.com/sDOkojd.jpg)
+
+![](http://i.imgur.com/tQ6sKtG.jpg)
