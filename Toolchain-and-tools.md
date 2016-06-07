@@ -13,11 +13,8 @@ In this section we are going to show you how to install the [toolchain](https://
 
 ### Linux
 
-    # Add the repository
-    sudo add-apt-repository ppa:terry.guo/gcc-arm-embedded
-    sudo apt-get update
-
     # Install the toolchain
+    sudo apt-get update
     sudo apt-get install gcc-arm-none-eabi gdb-arm-none-eabi
 
 ### OSX
