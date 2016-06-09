@@ -122,17 +122,25 @@ If the problem persist, try and increase the timing at the `tools/cc2538-bsl/cc2
 
 ## Flashing the RE-Mote over JTAG
 
-The RE-Mote has a JTAG connector to flash and debug using a JTAG probe.
+The RE-Mote has a JTAG connector to flash and debug using a JTAG probe.  Note in the photo below it shows the CC2538 JTAG connector, the other non-populated connector corresponds to the on-board `PIC`.
 
 ![](http://i.imgur.com/tQ6sKtG.jpg)
 
-Below are two ways to flash the `RE-Mote` over JTAG:
+Below are two ways to flash the `RE-Mote` over JTAG, depending on the hardware available and the Operating system.
 
 ### Flash the RE-Mote using the SmartRF06 board
 
-Pending to add
+This is perhaps the simplest way to flash the `RE-Mote` over JTAG, if are lucky and have one of this boards then you are good to go.
+
+The [SmartRF06 from Texas Instruments](http://www.ti.com/tool/smartrf06ebk) is commercially available, and over JTAG you can also do some cool stuff, like controlling the `CC2538` built-in 2.4GHz interface using [SmartRF Studio](http://www.ti.com/tool/smartrftm-studio).
 
 ![](http://i.imgur.com/sDOkojd.jpg)
+
+Additionally you will need the [SmartRF flash programmer](http://www.ti.com/tool/flash-programmer).
+
+Just connect over USB, choose the `CC2538` in the `Connected devices` tab, and select the binary to be flashed.  Next mark the `Erase` and `Program` Actions box fields and hit the button (the one with the white arrow inside the blue circle).  Don't worry if the first time fails, the second time normally works as the flash memory should be erased by then.
+
+![](http://i.imgur.com/ha981ZD.png)
 
 
 ### Flash the RE-Mote using a J-Link from Segger
