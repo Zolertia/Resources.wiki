@@ -288,6 +288,7 @@ On the `JLink` terminal something similar as below should be read:
 `Downloading 1668 bytes @ address 0x00213894`
 `Downloading 8 bytes @ address 0x00213F18`
 `Downloading 44 bytes @ address 0x0027FFD4`
+
 `Writing register (PC = 0x0027ffd4)`
 `Read 4 bytes @ address 0x0027FFD4 (Data = 0xF3FFFFFF)`
 `Read 2 bytes @ address 0x0027FFD4 (Data = 0xFFFF)`
