@@ -138,6 +138,8 @@ The [SmartRF06 from Texas Instruments](http://www.ti.com/tool/smartrf06ebk) is c
 
 Additionally you will need the [SmartRF flash programmer](http://www.ti.com/tool/flash-programmer).
 
+Note on the photo the `RE-Mote` is also powered over its own USB connector, and should be powered externally!
+
 Just connect over USB, choose the `CC2538` in the `Connected devices` tab, and select the binary to be flashed.  Next mark the `Erase` and `Program` Actions box fields and hit the button (the one with the white arrow inside the blue circle).  Don't worry if the first time fails, the second time normally works as the flash memory should be erased by then.
 
 ![](http://i.imgur.com/ha981ZD.png)
@@ -145,7 +147,13 @@ Just connect over USB, choose the `CC2538` in the `Connected devices` tab, and s
 
 ### Flash the RE-Mote using a J-Link from Segger
 
+Another way to flash the `RE-Mote` is to purchase a `J-Link` programmer from [Segger](https://www.segger.com/jlink-debug-probes.html).
+
 ![](http://i.imgur.com/JVBt2u1.jpg?1)
+
+Note on the photo the `RE-Mote` is also powered over its own USB connector, and should be powered externally!
+
+First install the required software:
 
 Download the J-Link library (x86 or 64 bits):
 
