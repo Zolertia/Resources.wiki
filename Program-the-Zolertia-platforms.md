@@ -54,6 +54,10 @@ Be sure to install the required CP2104 drivers (Linux users not not required as 
 
 [Get the CP2104 driver](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx)
 
+Connect the `RE-Mote` using USB:
+
+![](http://i.imgur.com/M1Iz3Kdl.jpg)
+
 And then to flash the devices:
 
     python tools/cc2538-bsl.py -e -w -v -p /dev/ttyUSB0 image.bin
