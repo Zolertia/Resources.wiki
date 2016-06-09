@@ -130,3 +130,33 @@ Download the J-Link library (x86 or 64 bits):
 http://www.segger.com/jlink-software.html?step=1&file=JLinkLinuxDEB32_4.84.6
 http://www.segger.com/jlink-software.html?step=1&file=JLinkLinuxDEB64_4.84.6
 ````
+
+Then install:
+
+`sudo dpkg --install jlink_4.84.6_x86_64.deb`
+
+Open a `JLink` connection:
+
+````
+$ JLinkExe -device CC2538SF53
+SEGGER J-Link Commander V4.84f ('?' for help)
+Compiled May  9 2014 20:12:00
+Info: Device "CC2538SF53" selected (512 KB flash, 32 KB RAM).
+DLL version V4.84f, compiled May  9 2014 20:11:58
+Firmware: J-Link ARM V8 compiled Nov 28 2014 13:44:46
+Hardware: V8.00
+S/N: 268006863 
+OEM: SEGGER-EDU 
+Feature(s): FlashBP, GDB 
+VTarget = 3.345V
+Info: TotalIRLen = 10, IRPrint = 0x0011
+Info: Found Cortex-M3 r2p0, Little endian.
+Info: FPUnit: 6 code (BP) slots and 2 literal slots
+Info: TPIU fitted.
+Found 2 JTAG devices, Total IRLen = 10:
+#0 Id: 0x4BA00477, IRLen: 04, IRPrint: 0x1, CoreSight JTAG-DP (ARM)
+#1 Id: 0x8B96402F, IRLen: 06, IRPrint: 0x1, TI ICEPick
+Cortex-M3 identified.
+Target interface speed: 100 kHz
+J-Link>
+````
