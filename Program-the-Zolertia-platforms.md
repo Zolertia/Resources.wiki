@@ -153,6 +153,8 @@ Another way to flash the `RE-Mote` is to purchase a `J-Link` programmer from [Se
 
 Note on the photo the `RE-Mote` is also powered over its own USB connector, and should be powered externally!
 
+Note also you will need an [adapter to match](https://www.olimex.com/Products/ARM/JTAG/ARM-JTAG-20-10/) the 10-pin JTAG connector on the `RE-Mote` to the 20-pin connector of the `J-Link`:
+
 First install the required software:
 
 Download the J-Link library (x86 or 64 bits):
