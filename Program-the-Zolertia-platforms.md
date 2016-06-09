@@ -181,3 +181,51 @@ Erasing device (CC2538SF53)...
 Info: J-Link: Flash download: Total time needed: 10.945s (Prepare: 2.229s, Compare: 0.000s, Erase: 6.678s, Program: 0.000s, Verify: 0.000s, Restore: 2.037s)
 Erasing done.
 ````
+
+Then open a GDB connection:
+
+````
+$ JLinkGDBServer -device CC2538SF53
+SEGGER J-Link GDB Server V4.84f Command Line Version
+
+JLinkARM.dll V4.84f (DLL compiled May  9 2014 20:11:58)
+
+-----GDB Server start settings-----
+GDBInit file:                  none
+GDB Server Listening port:     2331
+SWO raw output listening port: 2332
+Terminal I/O port:             2333
+Accept remote connection:      yes
+Generate logfile:              off
+Verify download:               off
+Init regs on start:            on
+Silent mode:                   off
+Single run mode:               off
+Target connection timeout:     5 sec.
+------J-Link related settings------
+J-Link Host interface:         USB
+J-Link script:                 none
+J-Link settings file:          none
+------Target related settings------
+Target device:                 CC2538SF53
+Target interface:              JTAG
+Target interface speed:        1000kHz
+Target endian:                 little
+
+Connecting to J-Link...
+J-Link is connected.
+Firmware: J-Link ARM V8 compiled Nov 28 2014 13:44:46
+Hardware: V8.00
+S/N: 268006863
+OEM: SEGGER-EDU
+Feature(s): FlashBP, GDB
+Checking target voltage...
+Target voltage: 3.34 V
+Listening on TCP/IP port 2331
+Connecting to target...
+J-Link found 2 JTAG devices, Total IRLen = 10
+JTAG ID: 0x4BA00477 (Cortex-M3)
+Connected to target
+Waiting for GDB connection...
+````
+
