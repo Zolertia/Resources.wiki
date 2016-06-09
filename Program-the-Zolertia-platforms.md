@@ -229,3 +229,72 @@ Connected to target
 Waiting for GDB connection...
 ````
 
+On another terminal use the `arm-none-eabi-gdb` to configure our remote target.  You can copy and paste the commands below the `arm-none-eabi-gdb` line.
+
+````
+$ arm-none-eabi-gdb
+target remote localhost:2331
+monitor interface jtag
+monitor speed 5000
+monitor endian little
+monitor flash download = 1
+monitor flash breakpoints = 1
+monitor reset
+````
+
+On out previous `JLink` terminal we should see something like:
+
+````
+Waiting for GDB connection...Connected to 127.0.0.1
+Reading all registers
+Read 4 bytes @ address 0x00000000 (Data = 0x20008000)
+Read 2 bytes @ address 0x00000000 (Data = 0x8000)
+Select JTAG as target interface
+Target interface speed set to 4800 kHz
+Target endianess set to "little endian"
+Flash download enabled
+Flash breakpoints enabled
+Resetting target
+````
+
+Now we are prepared to flash the `RE-Mote`, note it only accepts `.elf` binaries.  Note also the starting flash address is `0x00202000`.
+
+````
+load hello-world.elf
+Loading section .text, size 0x11892 lma 0x202000
+Loading section .data, size 0x684 lma 0x213894
+Loading section .ARM.exidx, size 0x8 lma 0x213f18
+Loading section .flashcca, size 0x2c lma 0x27ffd4
+Start address 0x27ffd4, load size 73546
+Transfer rate: 4488 KB/sec, 3502 bytes/write.
+````
+
+On the `JLink` terminal something similar as below should be read:
+
+````
+Downloading 4096 bytes @ address 0x00202000
+Downloading 4096 bytes @ address 0x00203000
+Downloading 4096 bytes @ address 0x00204000
+Downloading 4096 bytes @ address 0x00205000
+Downloading 4096 bytes @ address 0x00206000
+Downloading 4096 bytes @ address 0x00207000
+Downloading 4096 bytes @ address 0x00208000
+Downloading 4096 bytes @ address 0x00209000
+Downloading 4096 bytes @ address 0x0020A000
+Downloading 4096 bytes @ address 0x0020B000
+Downloading 4096 bytes @ address 0x0020C000
+Downloading 4096 bytes @ address 0x0020D000
+Downloading 4096 bytes @ address 0x0020E000
+Downloading 4096 bytes @ address 0x0020F000
+Downloading 4096 bytes @ address 0x00210000
+Downloading 4096 bytes @ address 0x00211000
+Downloading 4096 bytes @ address 0x00212000
+Downloading 2194 bytes @ address 0x00213000
+Downloading 1668 bytes @ address 0x00213894
+Downloading 8 bytes @ address 0x00213F18
+Downloading 44 bytes @ address 0x0027FFD4
+
+Writing register (PC = 0x0027ffd4)
+Read 4 bytes @ address 0x0027FFD4 (Data = 0xF3FFFFFF)
+Read 2 bytes @ address 0x0027FFD4 (Data = 0xFFFF)
+````
