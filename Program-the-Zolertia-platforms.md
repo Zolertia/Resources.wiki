@@ -116,13 +116,24 @@ If the problem persist, try and increase the timing at the `tools/cc2538-bsl/cc2
         time.sleep(0.002)
 ````
 
-## Flashing the RE-Mote using JTAG
+## Flashing the RE-Mote over JTAG
+
+The RE-Mote has a JTAG connector to flash and debug using a JTAG probe.
+
+![](http://i.imgur.com/tQ6sKtG.jpg)
+
+Below are two ways to flash the `RE-Mote` over JTAG:
+
+### Flash the RE-Mote using the SmartRF06 board
 
 Pending to add
 
 ![](http://i.imgur.com/sDOkojd.jpg)
 
-![](http://i.imgur.com/tQ6sKtG.jpg)
+
+### Flash the RE-Mote using a J-Link from Segger
+
+![](http://i.imgur.com/JVBt2u1.jpg?1)
 
 Download the J-Link library (x86 or 64 bits):
 
