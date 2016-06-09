@@ -160,3 +160,24 @@ Cortex-M3 identified.
 Target interface speed: 100 kHz
 J-Link>
 ````
+
+This will show the following:
+
+````
+J-Link>r
+Reset delay: 0 ms
+Reset type NORMAL: Resets core & peripherals via SYSRESETREQ & VECTRESET bit.
+J-Link>halt
+PC = 00202708, CycleCnt = 40000000
+R0 = 20004EF8, R1 = 00000001, R2 = 00000001, R3 = 0001B3CE
+R4 = 20004EF8, R5 = 200041E8, R6 = 20004F28, R7 = 00000FB9
+R8 = 00000000, R9 = 00000000, R10= 00000000, R11= 00000000
+R12= 00002000
+SP(R13)= 200070C8, MSP= 200070C8, PSP= 00000000, R14(LR) = 00204625
+XPSR = 01000000: APSR = nzcvq, EPSR = 01000000, IPSR = 000 (NoException)
+CFBP = 00000000, CONTROL = 00, FAULTMASK = 00, BASEPRI = 00, PRIMASK = 00
+J-Link>erase
+Erasing device (CC2538SF53)...
+Info: J-Link: Flash download: Total time needed: 10.945s (Prepare: 2.229s, Compare: 0.000s, Erase: 6.678s, Program: 0.000s, Verify: 0.000s, Restore: 2.037s)
+Erasing done.
+````
