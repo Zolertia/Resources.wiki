@@ -9,3 +9,5 @@ http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/rel
 tar -xzf eclipse-cpp-kepler-SR2-linux-gtk.tar.gz
 
 # Blah
+
+http://gnuarmeclipse.github.io/plugins/install/
