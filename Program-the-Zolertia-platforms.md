@@ -157,7 +157,7 @@ Note also you will need an [adapter to match](https://www.olimex.com/Products/AR
 
 First install the required software:
 
-Download the J-Link library (x86 or 64 bits):
+Download the [J-Link library](https://www.segger.com/jlink-software.html) (x86 or 64 bits):
 
 ````
 http://www.segger.com/jlink-software.html?step=1&file=JLinkLinuxDEB32_4.84.6
