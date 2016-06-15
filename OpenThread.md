@@ -37,3 +37,30 @@ A comprehensive list of the available commands in available at:
 
 https://github.com/openthread/openthread/blob/master/src/cli/README.md
 
+### Configure the network and devices
+
+To test the `CLI` first retrieve the current channel
+
+````
+channel
+````
+
+This should return something like (echo is enabled):
+
+````
+channel
+11
+Done
+````
+
+Change the `channel` to `26` as follows:
+
+````
+channel 26
+````
+
+Read back the `channel` parameter to check it has been set.  Next set the followings:
+
+````
+
+````
