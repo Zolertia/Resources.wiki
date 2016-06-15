@@ -45,10 +45,10 @@ To test the `CLI` first retrieve the current channel
 channel
 ````
 
-This should return something like (echo is enabled):
+This should return something like:
 
 ````
-channel
+> channel
 11
 Done
 ````
@@ -62,22 +62,22 @@ channel 26
 Read back the `channel` parameter to check it has been set.  Read also the following address parameters to be used later:
 
 ````
-extaddr
+> extaddr
 fd7fdbf2624f1f25
 Done
 
-extpanid
+> extpanid
 dead00beef00cafe
 Done
 
-ipaddr
+> ipaddr
 fdde:ad00:beef:0:0:ff:fe00:0
 fe80:0:0:0:0:ff:fe00:0
 fdde:ad00:beef:0:3b99:9bab:4d1f:ac08
 fe80:0:0:0:ff7f:dbf2:624f:1f25
 Done
 
-networkname
+> networkname
 OpenThread
 Done
 ````
