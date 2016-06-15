@@ -1,5 +1,11 @@
 # OpenThread
 
+![](https://github.com/openthread/openthread/raw/master/doc/images/openthread_logo.png)
+
+> [OpenThread](https://github.com/openthread/openthread) is an open-source implementation of the [Thread](http://threadgroup.org/technology/ourtechnology) networking protocol. With OpenThread, Nest is making the technology used in Nest products more broadly available to accelerate the development of products for the connected home.
+
+> The Thread specification defines an IPv6-based reliable, secure and low-power wireless device-to-device communication protocol for home applications. More information about Thread can be found on threadgroup.org.
+
 ## Install
 
 New [Pull Request](https://github.com/openthread/openthread/pull/148) adding support for the CC2538 system-on-chip, the same used in the [[RE-Mote]]:
