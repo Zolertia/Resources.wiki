@@ -29,4 +29,11 @@ To flash the binary to the `RE-Mote`:
 python $HOME/cc2538-bsl/cc2538-bsl.py -e -w -v -a 0x00200000 output/bin/arm-none-eabi-soc.bin
 ````
 
-## Running the `CLI` app
+## Running the `CLI` and your first OpenThread application
+
+The OpenThread CLI exposes configuration and management APIs via a command line interface.  This CLI may be used to play with OpenThread and may be used along side additional application code.  The OpenThread test scripts use this CLI to execute test cases.
+
+A comprehensive list of the available commands in available at:
+
+https://github.com/openthread/openthread/blob/master/src/cli/README.md
+
