@@ -8,7 +8,17 @@
 
 ## Install
 
-New [Pull Request](https://github.com/openthread/openthread/pull/148) adding support for the CC2538 system-on-chip, the same used in the [[RE-Mote]]:
+The [Pull Request](https://github.com/openthread/openthread/pull/148) adding support for the CC2538 system-on-chip, the same used in the [[RE-Mote]].  The following instructions assume you are using Linux and alike, in a nutshell we will first clone the OpenThread repository, the toolchain to compile the examples and the necessary scripts to flash the Zolertia RE-Motes.
+
+````
+sudo apt-get update
+sudo apt-get install gcc-arm-none-eabi gdb-arm-none-eabi
+sudo apt-get install python-pip
+pip install intelhex
+pip install python-magic
+````
+
+Get the code and configure:
 
 ````
 cd $HOME
@@ -35,10 +45,19 @@ Connect the `RE-Mote` over a micro-USB cable as shown below.
 
 ![](http://i.imgur.com/M1Iz3Kd.jpg)
 
+There's no need to manually unlock the bootloader, the on-board PIC on the `RE-Mote` will automatically handle this.
+
 And run the following command:
 
 ````
 python $HOME/cc2538-bsl/cc2538-bsl.py -e -w -v -d /dev/ttyUSB0 -a 0x00200000 output/bin/arm-none-eabi-soc.bin
+````
+
+Note the `/dev/ttyUSB0` is the USB port to which the `RE-Mote` is connected, to find out you can run this command:
+
+````
+dmesg | grep ttyUSB
+[ 1390.565238] usb 3-2: *cp210x converter now attached to ttyUSB0*
 ````
 
 ## Running the `CLI` and your first OpenThread application
