@@ -8,7 +8,7 @@
 
 ## Install
 
-The [Pull Request](https://github.com/openthread/openthread/pull/148) adding support for the CC2538 system-on-chip, the same used in the [[RE-Mote]].  The following instructions assume you are using Linux and alike, in a nutshell we will first clone the OpenThread repository, the toolchain to compile the examples and the necessary scripts to flash the Zolertia RE-Motes.
+The [Pull Request](https://github.com/openthread/openthread/pull/148) added support for the CC2538 system-on-chip, the same used in the [[RE-Mote]].  The following instructions assume you are using Linux and alike, in a nutshell we will first clone the OpenThread repository, the toolchain to compile the examples and the necessary scripts to flash the Zolertia RE-Motes.
 
 ````
 sudo apt-get update
@@ -25,8 +25,6 @@ cd $HOME
 git clone --recursive https://github.com/openthread/openthread
 git clone --recursive https://github.com/JelmerT/cc2538-bsl
 cd openthread
-git remote add jwhui https://github.com/jwhui/openthread
-git fetch jwhui && git checkout pr/cc2538-example
 ./bootstrap
 ````
 
@@ -50,7 +48,7 @@ There's no need to manually unlock the bootloader, the on-board PIC on the `RE-M
 And run the following command:
 
 ````
-python $HOME/cc2538-bsl/cc2538-bsl.py -e -w -v -d /dev/ttyUSB0 -a 0x00200000 output/bin/arm-none-eabi-soc.bin
+python $HOME/cc2538-bsl/cc2538-bsl.py -e -w -v -p /dev/ttyUSB0 -a 0x00200000 output/bin/arm-none-eabi-soc.bin
 ````
 
 Note the `/dev/ttyUSB0` is the USB port to which the `RE-Mote` is connected, to find out you can run this command:
@@ -69,6 +67,10 @@ A comprehensive list of the available commands in available at:
 https://github.com/openthread/openthread/blob/master/src/cli/README.md
 
 ### Configure the network and devices
+
+For this example you will need at least two Zolertia `RE-Motes`.  Flash both devices as shown above and connect over USB.
+
+You can use any serial console program like [Putty](https://apps.ubuntu.com/cat/applications/oneiric/putty/) or [Minicom](https://help.ubuntu.com/community/Minicom), using `115200 8/N/1` as configuration.
 
 To test the `CLI` first retrieve the current channel
 
@@ -90,7 +92,9 @@ Change the `channel` to `26` as follows:
 channel 26
 ````
 
-Read back the `channel` parameter to check it has been set.  Read also the following address parameters to be used later:
+Read back the `channel` parameter to check it has been set.
+
+Repeat the above for the second `RE-Mote` and read also the following address parameters to be used later:
 
 ````
 > extaddr
@@ -111,4 +115,24 @@ Done
 > networkname
 OpenThread
 Done
+````
+
+### Configure the leader Node
+
+We are assuming we have two Zolertia `RE-Motes`, one connected in `/dev/ttyUSB0` and the other in `/dev/ttyUSB1`.  Let us start `OpenThread` by running the `start` command, wait a few seconds and check if we are the network leader using the `state` command.
+
+````
+> start
+start
+Done
+> state
+state
+leader
+Done
+````
+
+Now start the second node (the one connected in `/dev/ttyUSB1` in our example):
+
+````
+
 ````
