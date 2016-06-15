@@ -66,7 +66,7 @@ A comprehensive list of the available commands in available at:
 
 https://github.com/openthread/openthread/blob/master/src/cli/README.md
 
-### Configure the network and devices
+### Configure the devices and network parameters
 
 For this example you will need at least two Zolertia `RE-Motes`.  Flash both devices as shown above and connect over USB.
 
@@ -94,7 +94,7 @@ channel 26
 
 Read back the `channel` parameter to check it has been set.
 
-Repeat the above for the second `RE-Mote` and read also the following address parameters to be used later:
+Repeat the above for the second `RE-Mote` and also set/read the following parameters in both devices to be used later:
 
 ````
 > extaddr
@@ -120,7 +120,18 @@ OpenThread
 Done
 ````
 
-### Configure the leader Node
+Note: the following block in `src/core/mac/mac.cpp` was returning the same extended address for both nodes:
+
+````
+    for (size_t i = 0; i < sizeof(mExtAddress); i++)
+    {
+        mExtAddress.m8[i] = otPlatRandomGet();
+    }
+````
+
+So we changed the `mExtAddress.m8` values manually, thus compiled two different binaries.  If you want to change the default values such as the channel number or PAN ID, this is the file to do so.
+
+### Create a wireless OpenThread network
 
 We are assuming we have two Zolertia `RE-Motes`, one connected in `/dev/ttyUSB0` and the other in `/dev/ttyUSB1`.  Let us start `OpenThread` by running the `start` command, wait a few seconds and check if we are the network leader using the `state` command.
 
@@ -140,9 +151,12 @@ Now start the second node (the one connected in `/dev/ttyUSB1` in our example):
 > start
 start
 Done
+> state
+router
+Done
 ````
 
-Scanning for available networks using the `scan` command should yield:
+Do an IEEE 802.15.4 Active Scan for available networks using the `scan` command, on the `router` device console should yield:
 
 ````
 > scan
@@ -152,9 +166,22 @@ Scanning for available networks using the `scan` command should yield:
 Done
 ````
 
-Ping the device using the `ping` command
+Ping the leader device using the `ping` command
 
 ````
-ping fdde:ad00:beef:0:3b99:9bab:4d1f:ac08
-16 bytes from fdde:ad00:beef:0:3b99:9bab:4d1f:ac08: icmp_seq=0 hlim=64
+> ping fdde:ad00:beef:0:3b99:9bab:4d1f:ac08
+> 16 bytes from fdde:ad00:beef:0:3b99:9bab:4d1f:ac08: icmp_seq=0 hlim=64
+````
+
+And likewise on the `leader` device console:
+
+````
+scan
+| J | Network Name     | Extended PAN     | PAN  | MAC Address      | Ch | dBm | LQI |
++---+------------------+------------------+------+------------------+----+-----+-----+
+| 0 | OpenThread       | dead00beef00cafe | 04d2 | 0001020304050607 |  0 | -96 | 101 |
+Done
+
+> ping fdde:ad00:beef:0:96fe:c89:516:282d
+> 16 bytes from fdde:ad00:beef:0:96fe:c89:516:282d: icmp_seq=1 hlim=64
 ````
