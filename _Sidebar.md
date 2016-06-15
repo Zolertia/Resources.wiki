@@ -13,13 +13,15 @@
  - [[Toolchain and tools]]
  - [[Program the Zolertia platforms]]
 
-## Aplications
+## IoT applications, protocols and standards
 
-- [[Zolertia inRout Inmarsat client (IBM Bluemix, Relayr.io, The Things.io) | MQTT-client]]
+- [[Zolertia inRout Inmarsat MQTT client (IBM Bluemix, Relayr.io, The Things.io) | MQTT-client]]
+- [[Test OpenThread | OpenThread]]
 
 ## External applications
 
  - [6lbr Border Router](https://github.com/Zolertia/Resources/wiki/6lbr)
+
 ## Online resources
 
  - [[Datasheets]]
