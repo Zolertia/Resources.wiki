@@ -101,6 +101,9 @@ Repeat the above for the second `RE-Mote` and read also the following address pa
 fd7fdbf2624f1f25
 Done
 
+> panid 1234
+Done
+
 > extpanid
 dead00beef00cafe
 Done
@@ -134,5 +137,24 @@ Done
 Now start the second node (the one connected in `/dev/ttyUSB1` in our example):
 
 ````
+> start
+start
+Done
+````
 
+Scanning for available networks using the `scan` command should yield:
+
+````
+> scan
+| J | Network Name     | Extended PAN     | PAN  | MAC Address      | Ch | dBm | LQI |
++---+------------------+------------------+------+------------------+----+-----+-----+
+| 0 | OpenThread       | dead00beef00cafe | 04d2 | fd7fdbf2624f1f25 |  0 | -90 | 107 |
+Done
+````
+
+Ping the device using the `ping` command
+
+````
+ping fdde:ad00:beef:0:3b99:9bab:4d1f:ac08
+16 bytes from fdde:ad00:beef:0:3b99:9bab:4d1f:ac08: icmp_seq=0 hlim=64
 ````
