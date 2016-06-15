@@ -59,8 +59,25 @@ Change the `channel` to `26` as follows:
 channel 26
 ````
 
-Read back the `channel` parameter to check it has been set.  Next set the followings:
+Read back the `channel` parameter to check it has been set.  Read also the following address parameters to be used later:
 
 ````
+extaddr
+fd7fdbf2624f1f25
+Done
 
+extpanid
+dead00beef00cafe
+Done
+
+ipaddr
+fdde:ad00:beef:0:0:ff:fe00:0
+fe80:0:0:0:0:ff:fe00:0
+fdde:ad00:beef:0:3b99:9bab:4d1f:ac08
+fe80:0:0:0:ff7f:dbf2:624f:1f25
+Done
+
+networkname
+OpenThread
+Done
 ````
