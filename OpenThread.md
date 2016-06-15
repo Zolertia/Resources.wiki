@@ -31,8 +31,14 @@ arm-none-eabi-objcopy -O binary output/bin/arm-none-eabi-soc output/bin/arm-none
 
 To flash the binary to the `RE-Mote`:
 
+Connect the `RE-Mote` over a micro-USB cable as shown below.
+
+![](http://i.imgur.com/M1Iz3Kd.jpg)
+
+And run the following command:
+
 ````
-python $HOME/cc2538-bsl/cc2538-bsl.py -e -w -v -a 0x00200000 output/bin/arm-none-eabi-soc.bin
+python $HOME/cc2538-bsl/cc2538-bsl.py -e -w -v -d /dev/ttyUSB0 -a 0x00200000 output/bin/arm-none-eabi-soc.bin
 ````
 
 ## Running the `CLI` and your first OpenThread application
