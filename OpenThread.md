@@ -120,16 +120,7 @@ OpenThread
 Done
 ````
 
-Note: the following block in `src/core/mac/mac.cpp` was returning the same extended address for both nodes:
-
-````
-    for (size_t i = 0; i < sizeof(mExtAddress); i++)
-    {
-        mExtAddress.m8[i] = otPlatRandomGet();
-    }
-````
-
-So we changed the `mExtAddress.m8` values manually, thus compiled two different binaries.  If you want to change the default values such as the channel number or PAN ID, this is the file to do so.
+If you want to change the default values such as the channel number or PAN ID, `src/core/mac/mac.cpp` is the file to do so.
 
 ### Create a wireless OpenThread network
 
