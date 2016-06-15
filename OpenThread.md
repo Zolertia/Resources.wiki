@@ -14,6 +14,8 @@ git fetch jwhui && git checkout pr/cc2538-example
 ./bootstrap
 ````
 
+## Compile and program a RE-Mote
+
 To compile the `RE-Mote (CC2538)` example:
 
 ````
@@ -26,3 +28,5 @@ To flash the binary to the `RE-Mote`:
 ````
 python $HOME/cc2538-bsl/cc2538-bsl.py -e -w -v -a 0x00200000 output/bin/arm-none-eabi-soc.bin
 ````
+
+## Running the `CLI` app
