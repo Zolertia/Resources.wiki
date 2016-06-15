@@ -8,7 +8,7 @@
 
 ## Install
 
-The [Pull Request](https://github.com/openthread/openthread/pull/148) added support for the CC2538 system-on-chip, the same used in the [[RE-Mote]].  The following instructions assume you are using Linux and alike, in a nutshell we will first clone the OpenThread repository, the toolchain to compile the examples and the necessary scripts to flash the Zolertia RE-Motes.
+The [#148 Pull Request](https://github.com/openthread/openthread/pull/148) added support for the CC2538 system-on-chip, the same used in the [[RE-Mote]].  The following instructions assume you are using Linux and alike, in a nutshell we will first clone the OpenThread repository, the toolchain to compile the examples and the necessary scripts to flash the Zolertia RE-Motes.
 
 ````
 sudo apt-get update
