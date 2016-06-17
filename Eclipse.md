@@ -4,6 +4,11 @@ The following is a step-by-step guide on how to set up Eclipse to work with the 
 
 The instructions above are meant for Ubuntu-based systems, any specific configuration for Windows or OSX is out of the scope of these page.  Zolertia has released a Virtual Machine image (soon to be published), with Eclipse already configured, using [VMWare](http://www.vmware.com/) it can be ran on the aforementioned mentioned OS.
 
+This guide also assumes you have the toolchain and support for the Zolertia `RE-Mote` and `zoul-based` boards, if not please go through the following guides:
+
+* [[Install the Zolertia platform toolchain | Toolchain-and-tools]]
+* [[Programming the Zolertia platforms | Program-the-Zolertia-platforms]]
+
 ## Download Eclipse and requirements
 
 At the moment of writing this tutorial the following versions were used:
