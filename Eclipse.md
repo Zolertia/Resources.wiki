@@ -109,10 +109,10 @@ Now open the `C/C++ Build` menu and click on `Build Variables`.  We are going to
 
 | Variable | Type  | Value  | Description  |
 |---|---|---|---|
-| BOARD              | String  | BOARD=remote    | Type of Zoul platform to compile  |
-| TARGET             | String  | BOARD=zoul      | Zoul-based board                  |
-| CONTIKI_BUILD_LOC  | String  | path_to_example | The location of the example/app to compile |
-| CONTIKI_APP        | String  | app_name.ext    | The name of the application to compile and binary extension (.bin/.elf)
+| `BOARD`              | String  | BOARD=remote    | Zoul-based platform  |
+| `TARGET`             | String  | BOARD=zoul      | Zolertia Zoul module                  |
+| `CONTIKI_BUILD_LOC`  | String  | path_to_example | The location of the application |
+| `CONTIKI_APP`        | String  | app_name.ext    | Application name and binary extension (.bin/.elf)
 
 The image below shows the above configuration for the `zoul-demo` example in the `examples/zolertia/zoul` folder:
 
@@ -122,9 +122,23 @@ Next in the `C/C++ Build menu` open the `Builder Settings` tab and fill as shown
 
 [![](http://i.imgur.com/tpGpue7.png)](http://i.imgur.com/tpGpue7.png)
 
+And in the `Behaviour` tab configure as shown:
+
+[![](http://i.imgur.com/0wzmrxh.png)](http://i.imgur.com/0wzmrxh.png)
+
 The following is not mandatory to configure, but I wanted to have editor options enabled such as highlight the current line, see the line number, etc.  Open the `Windows` menu and then `Preferences`.  Expand the `General` menu and click on `Text Editors`:
 
 [![](http://i.imgur.com/uhIYrNp.png)](http://i.imgur.com/uhIYrNp.png)
 
+
+## Compiling a Contiki application using Eclipse
+
+Right-click on the project and select the `Build Project`:
+
+[![](http://i.imgur.com/u0ZbLcZ.png)](http://i.imgur.com/u0ZbLcZ.png)
+
+The application will began to compile:
+
+[![](http://i.imgur.com/7OgGr1y.png)](http://i.imgur.com/7OgGr1y.png)
 
 
