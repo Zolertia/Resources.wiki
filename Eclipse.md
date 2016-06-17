@@ -1,5 +1,7 @@
 # Configure Eclipse to develop and debug with the Zolertia devices
 
+
+
 The following is a step-by-step guide on how to set up Eclipse to work with the Zolertia zoul-based devices, such as the [[RE-Mote]] or the [[Firefly]].
 
 The instructions above are meant for Ubuntu-based systems, any specific configuration for Windows or OSX is out of the scope of these page.  Zolertia has released a Virtual Machine image (soon to be published), with Eclipse already configured, using [VMWare](http://www.vmware.com/) it can be ran on the aforementioned mentioned OS.
@@ -54,6 +56,10 @@ Restart afterwards:
 
 [![](http://i.imgur.com/nZPzbYM.png)](http://i.imgur.com/nZPzbYM.png)
 
+Install also the `C/C++ GDB hardware Debugging support`.  Open the `Help` menu and click on the `Install New Software...` option:
+
+[![](http://i.imgur.com/3zmoNLB.png)](http://i.imgur.com/3zmoNLB.png)
+
 ## Importing Contiki to Eclipse
 
 Next we are going to import the existing Contiki directory into Eclipse as an `Existing Code as Makefile Project`.  Open the `File` menu and select `Import...`:
@@ -67,5 +73,50 @@ Name your project as you want (I used `contiki`), and select the `Cross ARM GCC`
 The newly imported `contiki` project should look like above:
 
 [![](http://i.imgur.com/Ad38qsi.png)](http://i.imgur.com/Ad38qsi.png)
+
+
+## Configuring the toolchain and Contiki
+
+Next we will configure the project and the toolchain options.  Open the `Project` menu and click on `Properties`:
+
+[![](http://i.imgur.com/njBrFf6.png)](http://i.imgur.com/njBrFf6.png)
+
+Click and expand the `C/C++ Build` tab and go to the `Settings` option.  In the `Toolchains` tab configure as shown below:
+
+[![](http://i.imgur.com/pVsaUuh.png)](http://i.imgur.com/pVsaUuh.png)
+
+Next expand the `C/C++ General` menu and click on `Paths and Symbols`-  In the `Includes` tab we are going to add the libraries and locations to include in our project.  Click `Add...` and then `File system` to search for the Contiki directories to add:
+
+[![](http://i.imgur.com/npFCezg.png)](http://i.imgur.com/npFCezg.png)
+
+Add also the compiler specifics libraries:
+
+[![](http://i.imgur.com/OSQFxFo.png)](http://i.imgur.com/OSQFxFo.png)
+
+[![](http://i.imgur.com/v8ZacLg.png)](http://i.imgur.com/v8ZacLg.png)
+
+Below is a list of the Contiki libraries added:
+
+[![](http://i.imgur.com/QahKsJ1.png)](http://i.imgur.com/QahKsJ1.png)
+
+[![](http://i.imgur.com/OGPHRj6.png)](http://i.imgur.com/OGPHRj6.png)
+
+Next open the `Source Location` tab and include the following folders:
+
+[![](http://i.imgur.com/4qA2qkf.png)](http://i.imgur.com/4qA2qkf.png)
+
+Now open the `C/C++ Build` menu and click on `Build Variables`.  We are going to define Contiki-specifics variable to be used when compiling project and examples in Eclipse:
+
+| Variable | Type  | Value  | Description  |
+|---|---|---|---|
+| BOARD              | String  | BOARD=remote    | Type of Zoul platform to compile  |
+| TARGET             | String  | BOARD=zoul      | Zoul-based board                  |
+| CONTIKI_BUILD_LOC  | String  | path_to_example | The location of the example/app to compile |
+| CONTIKI_APP        | String  | app_name.ext    | The name of the application to compile and binary extension (.bin/.elf)
+
+The following is not mandatory to configure, but I wanted to have editor options enabled such as highlight the current line, see the line number, etc.  Open the `Windows` menu and then `Preferences`.  Expand the `General` menu and click on `Text Editors`:
+
+[![](http://i.imgur.com/uhIYrNp.png)](http://i.imgur.com/uhIYrNp.png)
+
 
 
