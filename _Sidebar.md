@@ -12,6 +12,7 @@
  - [[Get the Code]]
  - [[Toolchain and tools]]
  - [[Program the Zolertia platforms]]
+ - [[Configure Eclipse (IDE) | Eclipse]]
 
 ## IoT applications, protocols and standards
 
