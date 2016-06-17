@@ -10,6 +10,12 @@ This guide also assumes you have the toolchain and support for the Zolertia `RE-
 * [[Install the Zolertia platform toolchain | Toolchain-and-tools]]
 * [[Programming the Zolertia platforms | Program-the-Zolertia-platforms]]
 
+## Index
+
+[Download Eclipse and requirements](#Download)
+[Install ARM plugin](#ARM_plugin)
+
+<a name="headers"/>
 ## Download Eclipse and requirements
 
 At the moment of writing this tutorial the following versions were used:
@@ -28,6 +34,7 @@ Run Eclipse and select your `workspace` location to whatever you prefer.  In the
 
 [![](http://i.imgur.com/2do49a4.png)](http://i.imgur.com/2do49a4.png)
 
+<a name="ARM_plugin"/>
 ## Install ARM plugin
 
 Next we need to install the [GNU ARM Eclipse plugin](http://gnuarmeclipse.github.io/plugins/install).  There are several ways to install (check [here](http://gnuarmeclipse.github.io/plugins/install)), we will use Eclipse Marketplace.
