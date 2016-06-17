@@ -178,3 +178,22 @@ In the next `Arguments` tab complement as follows:
 Running this will create a console connection as shown below:
 
 [![](http://i.imgur.com/OwjtyCS.png)](http://i.imgur.com/OwjtyCS.png)
+
+## Flashing a Zolertia RE-Mote over JTAG using J-Link
+
+Create a new configuration for the `GDB SEGGER J-Link Debugging`:
+
+[![](http://i.imgur.com/tqYiaRD.png)](http://i.imgur.com/tqYiaRD.png)
+
+In the `Debugger` tab configure the `GDB server` and `GDB client`:
+
+[![](http://i.imgur.com/Inf3FCg.png)](http://i.imgur.com/Inf3FCg.png)
+
+[![](http://i.imgur.com/QURMyj2.png)](http://i.imgur.com/QURMyj2.png)
+
+In the `Startup` tab configure as shown below:
+
+[![](http://i.imgur.com/lfUsB27.png)](http://i.imgur.com/lfUsB27.png)
+
+[![](http://i.imgur.com/ZFqlJAx.png)](http://i.imgur.com/ZFqlJAx.png)
+
