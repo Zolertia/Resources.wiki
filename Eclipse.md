@@ -15,11 +15,12 @@ This guide also assumes you have the toolchain and support for the Zolertia `RE-
 * [Download Eclipse and requirements](#eclipse_download)
 * [Install ARM plugin](#eclipse_ARM_plugin)
 * [Importing Contiki to Eclipse](#eclipse_import_contiki)
-* [Configuring the toolchain and Contiki](#eclipse_configuration)
+* [Configuring the toolchain in Eclipse](#eclipse_configuration)
 * [Compiling a Contiki application using Eclipse](#eclipse_compiling)
 * [Flashing a Zolertia RE-Mote over USB using Eclipse](#eclipse_usb_flash)
 * [Opening a serial console debug output in Eclipse](#eclipse_console)
 * [Flashing a Zolertia RE-Mote over JTAG using J-Link](#eclipse_jlink_flash)
+* [Configuring Contiki for JTAG debugging](#eclipse_contiki_dbg)
 
 <a name="eclipse_download"/>
 ## Download Eclipse and requirements
@@ -87,7 +88,7 @@ The newly imported `contiki` project should look like above:
 [![](http://i.imgur.com/Ad38qsi.png)](http://i.imgur.com/Ad38qsi.png)
 
 <a name="eclipse_configuration"/>
-## Configuring the toolchain and Contiki
+## Configuring the toolchain in Eclipse
 
 Next we will configure the project and the toolchain options.  Open the `Project` menu and click on `Properties`:
 
@@ -200,15 +201,26 @@ Create a new configuration for the `GDB SEGGER J-Link Debugging`:
 
 [![](http://i.imgur.com/tqYiaRD.png)](http://i.imgur.com/tqYiaRD.png)
 
-In the `Debugger` tab configure the `GDB server` and `GDB client`:
+In the `Debugger` tab configure the `GDB server` and `GDB client`.  Note we are using as extension `elf` rather than `bin`, as this is the supported binary format of `J-Link`.
 
 [![](http://i.imgur.com/Inf3FCg.png)](http://i.imgur.com/Inf3FCg.png)
 
 [![](http://i.imgur.com/QURMyj2.png)](http://i.imgur.com/QURMyj2.png)
 
-In the `Startup` tab configure as shown below:
+In the `Startup` tab configure as shown below.  These are the commands the `GDB client` will send to the `GDB server`
 
 [![](http://i.imgur.com/lfUsB27.png)](http://i.imgur.com/lfUsB27.png)
 
 [![](http://i.imgur.com/ZFqlJAx.png)](http://i.imgur.com/ZFqlJAx.png)
 
+
+<a name="eclipse_contiki_dbg"/>
+## Configuring Contiki for JTAG debugging
+
+Now we have everything set in Eclipse, and we are now capable of compiling and flashing any Contiki application, even run the debug console in Eclipse.  To debug our application step by step using the Eclipse debug capabilities over JTAG we need to compile Contiki having into consideration the following:
+
+* Turn off any optimization (`CFLAGS += -O0`)
+* Generate debugging information (`CFLAGS += -g`)
+* Debugging information in DWARF version 2 format (`CFLAGS += -gdwarf-2`)
+* Disable the watchdog (in `platforms/zoul/contiki-main.c` comment out [watchdog_init()](https://github.com/contiki-os/contiki/blob/master/platform/zoul/contiki-main.c#L159))
+* Disable Power savings (Set `LPM_CONF_ENABLE` to zero, see [here](https://github.com/contiki-os/contiki/blob/master/platform/zoul/contiki-conf.h#L397))
