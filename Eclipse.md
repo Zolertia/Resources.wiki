@@ -10,7 +10,7 @@ This guide also assumes you have the toolchain and support for the Zolertia `RE-
 * [[Install the Zolertia platform toolchain | Toolchain-and-tools]]
 * [[Programming the Zolertia platforms | Program-the-Zolertia-platforms]]
 
-## Requires steps
+## Required steps
 
 * [Download Eclipse and requirements](#eclipse_download)
 * [Install ARM plugin](#eclipse_ARM_plugin)
