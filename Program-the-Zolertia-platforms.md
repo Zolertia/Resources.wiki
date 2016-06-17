@@ -120,6 +120,12 @@ If the problem persist, try and increase the timing at the `tools/cc2538-bsl/cc2
         time.sleep(0.002)
 ````
 
+You can also manually put the `RE-Mote` in programming mode, that is, to manually do what the on-board PIC does as shown above.  This is useful if you want to put the `RE-Mote` in an `IDLE` state, or if you have problems flashing the `RE-Mote` as described above.
+
+To enter programming mode manually just: press and hold the `user button`, then press and hold the `reset button`, and proceed to release the `reset button` and the `user button`.  The video below shows how to do it:
+
+[![](http://img.youtube.com/vi/6vg4f7U_kF4/0.jpg)](https://www.youtube.com/watch?v=6vg4f7U_kF4)
+
 ## Flashing the RE-Mote over JTAG
 
 The RE-Mote has a JTAG connector to flash and debug using a JTAG probe.  Note in the photo below it shows the CC2538 JTAG connector, the other non-populated connector corresponds to the on-board `PIC`.
