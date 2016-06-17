@@ -114,6 +114,14 @@ Now open the `C/C++ Build` menu and click on `Build Variables`.  We are going to
 | CONTIKI_BUILD_LOC  | String  | path_to_example | The location of the example/app to compile |
 | CONTIKI_APP        | String  | app_name.ext    | The name of the application to compile and binary extension (.bin/.elf)
 
+The image below shows the above configuration for the `zoul-demo` example in the `examples/zolertia/zoul` folder:
+
+[![](http://i.imgur.com/aCGMC8I.png)](http://i.imgur.com/aCGMC8I.png)
+
+Next in the `C/C++ Build menu` open the `Builder Settings` tab and fill as shown:
+
+[![](http://i.imgur.com/tpGpue7.png)](http://i.imgur.com/tpGpue7.png)
+
 The following is not mandatory to configure, but I wanted to have editor options enabled such as highlight the current line, see the line number, etc.  Open the `Windows` menu and then `Preferences`.  Expand the `General` menu and click on `Text Editors`:
 
 [![](http://i.imgur.com/uhIYrNp.png)](http://i.imgur.com/uhIYrNp.png)
