@@ -6,6 +6,7 @@ The instructions above are meant for Ubuntu-based systems, any specific configur
 
 This guide also assumes you have the toolchain and support for the Zolertia `RE-Mote` and `zoul-based` boards, if not please go through the following guides:
 
+* [[Get the source code | https://github.com/Zolertia/Resources/wiki/Get-the-Code]]
 * [[Install the Zolertia platform toolchain | Toolchain-and-tools]]
 * [[Programming the Zolertia platforms | Program-the-Zolertia-platforms]]
 
@@ -52,3 +53,19 @@ And you are done! It should start installing right away.  As a caveat, I had to 
 Restart afterwards:
 
 [![](http://i.imgur.com/nZPzbYM.png)](http://i.imgur.com/nZPzbYM.png)
+
+## Importing Contiki to Eclipse
+
+Next we are going to import the existing Contiki directory into Eclipse as an `Existing Code as Makefile Project`.  Open the `File` menu and select `Import...`:
+
+[![](http://i.imgur.com/PMKEtuq.png)](http://i.imgur.com/PMKEtuq.png)
+
+Name your project as you want (I used `contiki`), and select the `Cross ARM GCC` toolchain.
+
+[![](http://i.imgur.com/ZMRRC18.png)](http://i.imgur.com/ZMRRC18.png)
+
+The newly imported `contiki` project should look like above:
+
+[![](http://i.imgur.com/Ad38qsi.png)](http://i.imgur.com/Ad38qsi.png)
+
+
