@@ -20,7 +20,7 @@ tar -xzf eclipse-cpp-kepler-SR2-linux-gtk.tar.gz
 
 Run Eclipse and select your `workspace` location to whatever you prefer.  In the next steps we are going to use the `Contiki` location instead as we will import it as an existing project.
 
-[![](http://i.imgur.com/2do49a4.png)](http://imgur.com/2do49a4)
+[![](http://i.imgur.com/2do49a4.png)](http://i.imgur.com/2do49a4.png)
 
 ## Install ARM plugin
 
