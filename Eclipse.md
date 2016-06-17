@@ -86,7 +86,7 @@ The newly imported `contiki` project should look like above:
 
 [![](http://i.imgur.com/Ad38qsi.png)](http://i.imgur.com/Ad38qsi.png)
 
-<a name="#eclipse_configuration"/>
+<a name="eclipse_configuration"/>
 ## Configuring the toolchain and Contiki
 
 Next we will configure the project and the toolchain options.  Open the `Project` menu and click on `Properties`:
@@ -142,7 +142,7 @@ The following is not mandatory to configure, but I wanted to have editor options
 
 [![](http://i.imgur.com/uhIYrNp.png)](http://i.imgur.com/uhIYrNp.png)
 
-<a name="#eclipse_compiling"/>
+<a name="eclipse_compiling"/>
 ## Compiling a Contiki application using Eclipse
 
 Right-click on the project and select the `Build Project`:
