@@ -124,7 +124,7 @@ You can also manually put the `RE-Mote` in programming mode, that is, to manuall
 
 To enter programming mode manually just: press and hold the `user button`, then press and hold the `reset button`, and proceed to release the `reset button` and the `user button`.  The video below shows how to do it:
 
-[![](http://img.youtube.com/vi/6vg4f7U_kF4/0.jpg)](https://www.youtube.com/watch?v=6vg4f7U_kF4)
+[![](http://img.youtube.com/vi/6vg4f7U_kF4/0.jpg)](https://youtu.be/6vg4f7U_kF4)
 
 ## Flashing the RE-Mote over JTAG
 
