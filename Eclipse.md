@@ -1,7 +1,5 @@
 # Configure Eclipse to develop and debug with the Zolertia devices
 
-
-
 The following is a step-by-step guide on how to set up Eclipse to work with the Zolertia zoul-based devices, such as the [[RE-Mote]] or the [[Firefly]].
 
 The instructions above are meant for Ubuntu-based systems, any specific configuration for Windows or OSX is out of the scope of these page.  Zolertia has released a Virtual Machine image (soon to be published), with Eclipse already configured, using [VMWare](http://www.vmware.com/) it can be ran on the aforementioned mentioned OS.
@@ -142,3 +140,41 @@ The application will began to compile:
 [![](http://i.imgur.com/7OgGr1y.png)](http://i.imgur.com/7OgGr1y.png)
 
 
+## Flashing a Zolertia RE-Mote over USB using Eclipse
+
+Now let's configure Eclipse to program the `RE-Mote` over USB.  Right click on the project and select the `Run As` option, then `Run Configurations...`.  Also you could open the `Run` menu and select the `Run Configurations...` option:
+
+[![](http://i.imgur.com/IFkH9n4.png)](http://i.imgur.com/IFkH9n4.png)
+
+On the `C/C++ Application` menu create a new instance (you can just double-click to create).  Select the `Main` tab and configure as shown below:
+
+[![](http://i.imgur.com/7CCG76z.png)](http://i.imgur.com/7CCG76z.png)
+
+Next on the `Arguments` tab on the `Program arguments` text box fill as shown below.  Notice you will have to specify the binary name to be flashed to the `RE-Mote` (the same corresponding to `CONTIKI_APP` variable name defined for the builder).  I still have not figured a way to share variables across the build/run blocks.
+
+[![](http://i.imgur.com/t4z5Qy2.png)](http://i.imgur.com/t4z5Qy2.png)
+
+Next to compile and flash an application over USB just click on `Run Configurations` and select our newly created configuration, or hit the `Run Contiki USB Flash` button in the newly expanded toolbar:
+
+[![](http://i.imgur.com/yAGsFkR.png)](http://i.imgur.com/yAGsFkR.png)
+
+
+## Opening a serial console debug output in Eclipse
+
+In Contiki we normally use the `make login` command to open a console debug connection between the Zolertia devices and our host, allowing to visualise the debug output and any information being printed over the USB.  As we did to configure the USB programming now add debug console support:
+
+Open the project `Properties` and on the `Run/Debug Settings` create a new configuration (in our case we named it `Contiki Login`):
+
+[![](http://i.imgur.com/OCx7u7P.png)](http://i.imgur.com/OCx7u7P.png)
+
+Edit and complement in the `Main` tab as follows:
+
+[![](http://i.imgur.com/0QSp3la.png)](http://i.imgur.com/0QSp3la.png)
+
+In the next `Arguments` tab complement as follows:
+
+[![](http://i.imgur.com/J0zqwI8.png)](http://i.imgur.com/J0zqwI8.png)
+
+Running this will create a console connection as shown below:
+
+[![](http://i.imgur.com/OwjtyCS.png)](http://i.imgur.com/OwjtyCS.png)
