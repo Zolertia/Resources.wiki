@@ -10,12 +10,18 @@ This guide also assumes you have the toolchain and support for the Zolertia `RE-
 * [[Install the Zolertia platform toolchain | Toolchain-and-tools]]
 * [[Programming the Zolertia platforms | Program-the-Zolertia-platforms]]
 
-## Index
+## Requires steps
 
-[Download Eclipse and requirements](#Download)
-[Install ARM plugin](#ARM_plugin)
+* [Download Eclipse and requirements](#eclipse_download)
+* [Install ARM plugin](#eclipse_ARM_plugin)
+* [Importing Contiki to Eclipse](#eclipse_import_contiki)
+* [Configuring the toolchain and Contiki](#eclipse_configuration)
+* [Compiling a Contiki application using Eclipse](#eclipse_compiling)
+* [Flashing a Zolertia RE-Mote over USB using Eclipse](#eclipse_usb_flash)
+* [Opening a serial console debug output in Eclipse](#eclipse_console)
+* [Flashing a Zolertia RE-Mote over JTAG using J-Link](#eclipse_jlink_flash)
 
-<a name="headers"/>
+<a name="eclipse_download"/>
 ## Download Eclipse and requirements
 
 At the moment of writing this tutorial the following versions were used:
@@ -34,7 +40,7 @@ Run Eclipse and select your `workspace` location to whatever you prefer.  In the
 
 [![](http://i.imgur.com/2do49a4.png)](http://i.imgur.com/2do49a4.png)
 
-<a name="ARM_plugin"/>
+<a name="eclipse_ARM_plugin"/>
 ## Install ARM plugin
 
 Next we need to install the [GNU ARM Eclipse plugin](http://gnuarmeclipse.github.io/plugins/install).  There are several ways to install (check [here](http://gnuarmeclipse.github.io/plugins/install)), we will use Eclipse Marketplace.
@@ -65,6 +71,7 @@ Install also the `C/C++ GDB hardware Debugging support`.  Open the `Help` menu a
 
 [![](http://i.imgur.com/3zmoNLB.png)](http://i.imgur.com/3zmoNLB.png)
 
+<a name="eclipse_import_contiki"/>
 ## Importing Contiki to Eclipse
 
 Next we are going to import the existing Contiki directory into Eclipse as an `Existing Code as Makefile Project`.  Open the `File` menu and select `Import...`:
@@ -79,7 +86,7 @@ The newly imported `contiki` project should look like above:
 
 [![](http://i.imgur.com/Ad38qsi.png)](http://i.imgur.com/Ad38qsi.png)
 
-
+<a name="#eclipse_configuration"/>
 ## Configuring the toolchain and Contiki
 
 Next we will configure the project and the toolchain options.  Open the `Project` menu and click on `Properties`:
@@ -135,7 +142,7 @@ The following is not mandatory to configure, but I wanted to have editor options
 
 [![](http://i.imgur.com/uhIYrNp.png)](http://i.imgur.com/uhIYrNp.png)
 
-
+<a name="#eclipse_compiling"/>
 ## Compiling a Contiki application using Eclipse
 
 Right-click on the project and select the `Build Project`:
@@ -146,7 +153,7 @@ The application will began to compile:
 
 [![](http://i.imgur.com/7OgGr1y.png)](http://i.imgur.com/7OgGr1y.png)
 
-
+<a name="eclipse_usb_flash"/>
 ## Flashing a Zolertia RE-Mote over USB using Eclipse
 
 Now let's configure Eclipse to program the `RE-Mote` over USB.  Right click on the project and select the `Run As` option, then `Run Configurations...`.  Also you could open the `Run` menu and select the `Run Configurations...` option:
@@ -165,7 +172,7 @@ Next to compile and flash an application over USB just click on `Run Configurati
 
 [![](http://i.imgur.com/yAGsFkR.png)](http://i.imgur.com/yAGsFkR.png)
 
-
+<a name="eclipse_console"/>
 ## Opening a serial console debug output in Eclipse
 
 In Contiki we normally use the `make login` command to open a console debug connection between the Zolertia devices and our host, allowing to visualise the debug output and any information being printed over the USB.  As we did to configure the USB programming now add debug console support:
@@ -186,6 +193,7 @@ Running this will create a console connection as shown below:
 
 [![](http://i.imgur.com/OwjtyCS.png)](http://i.imgur.com/OwjtyCS.png)
 
+<a name="eclipse_jlink_flash"/>
 ## Flashing a Zolertia RE-Mote over JTAG using J-Link
 
 Create a new configuration for the `GDB SEGGER J-Link Debugging`:
