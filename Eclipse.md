@@ -24,6 +24,26 @@ Run Eclipse and select your `workspace` location to whatever you prefer.  In the
 
 ## Install ARM plugin
 
-Next 
+Next we need to install the [GNU ARM Eclipse plugin](http://gnuarmeclipse.github.io/plugins/install).  There are several ways to install (check [here](http://gnuarmeclipse.github.io/plugins/install)), we will use Eclipse Marketplace.
 
-http://gnuarmeclipse.github.io/plugins/install/
+Open the `Help` menu then `Eclipse Marketplace`:
+
+[![](http://i.imgur.com/iV1p1MY.png)](http://i.imgur.com/iV1p1MY.png)
+
+Then `find` the GNU ARM Eclipse plugin in the `Find` textbox.  The current version used at the moment of writing this guide is the `2.12.1`:
+
+[![](http://i.imgur.com/boaGAA1.png)](http://i.imgur.com/boaGAA1.png)
+
+Check the options shown on the image, then accept the required licenses
+
+[![](http://i.imgur.com/PhqN8ed.png)](http://i.imgur.com/PhqN8ed.png)
+
+[![](http://i.imgur.com/N4RRcaQ.png)](http://i.imgur.com/N4RRcaQ.png)
+
+And you are done! It should start installing right away.  As a caveat, I had to repeat this process at least two times, perhaps with issues with the Eclipse repository, as it was not resuming the process after an early exit because it was not able to retrieve the packages.
+
+[![](http://i.imgur.com/bLA9NEl.png)](http://i.imgur.com/bLA9NEl.png)
+
+Restart afterwards:
+
+[![](http://i.imgur.com/nZPzbYM.png)](http://i.imgur.com/nZPzbYM.png)
