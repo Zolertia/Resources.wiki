@@ -228,3 +228,25 @@ Now we have everything set in Eclipse, and we are now capable of compiling and f
 * Debugging information in DWARF version 2 format (`CFLAGS += -gdwarf-2`)
 * Disable the watchdog (in `platforms/zoul/contiki-main.c` comment out [watchdog_init()](https://github.com/contiki-os/contiki/blob/master/platform/zoul/contiki-main.c#L159))
 * Disable Power savings (Set `LPM_CONF_ENABLE` to zero, see [here](https://github.com/contiki-os/contiki/blob/master/platform/zoul/contiki-conf.h#L397))
+
+## Troubleshooting
+
+### Check the JTAG is properly connected
+
+````
+-Link is connected.
+Firmware: J-Link ARM V8 compiled Nov 28 2014 13:44:46
+Hardware: V8.00
+S/N: 268006863
+OEM: SEGGER-EDU
+Feature(s): FlashBP, GDB
+Checking target voltage...
+Target voltage: 2.56 V
+Listening on TCP/IP port 2331
+Connecting to target...ERROR: CC2538 (connect):Can not find ICE-Pick (IDCODE mismatch). Expected 0x0B00002F, found: 0x00000000
+ERROR: Could not connect to target.
+Target connection failed. GDBServer will be closed...Restoring target state and closing J-Link connection...
+Shutting down...
+````
+
+This means the JTAG connector is connected in the wrong position, the `Target voltage` should be close to `3.3V`.
