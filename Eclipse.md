@@ -1,4 +1,4 @@
-# Configure Eclipse to develop and debug with the Zolertia devices
+# Configure Eclipse to develop and debug Contiki applications with Zolertia devices
 
 ![](http://i.imgur.com/IP3XBTQl.jpg)
 
