@@ -1,6 +1,6 @@
 # Configure Eclipse to develop and debug with the Zolertia devices
 
-![](http://i.imgur.com/IP3XBTQ.jpg)
+![](http://i.imgur.com/IP3XBTQm.jpg)
 
 The following is a step-by-step guide on how to set up Eclipse to work with the Zolertia zoul-based devices, such as the [[RE-Mote]] or the [[Firefly]].
 
