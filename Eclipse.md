@@ -27,6 +27,8 @@ This guide also assumes you have the toolchain and support for the Zolertia `RE-
 <a name="eclipse_download"/>
 ## Download Eclipse and requirements
 
+![](http://i.imgur.com/wEih8EM.png)
+
 At the moment of writing this tutorial the following versions were used:
 
 [Download Eclipse Kepler (C/C++)](https://eclipse.org/downloads/packages/eclipse-ide-cc-developers/keplersr2)
