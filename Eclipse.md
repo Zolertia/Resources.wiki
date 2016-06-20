@@ -229,6 +229,10 @@ Now we have everything set in Eclipse, and we are now capable of compiling and f
 * Disable the watchdog (in `platforms/zoul/contiki-main.c` comment out [watchdog_init()](https://github.com/contiki-os/contiki/blob/master/platform/zoul/contiki-main.c#L159))
 * Disable Power savings (Set `LPM_CONF_ENABLE` to zero, see [here](https://github.com/contiki-os/contiki/blob/master/platform/zoul/contiki-conf.h#L397))
 
+Update (20/06/2016) I currently have the following problem:
+
+[![](http://i.imgur.com/wuuVqQ3.png)](http://i.imgur.com/wuuVqQ3.png)
+
 ## Troubleshooting
 
 ### Check the JTAG is properly connected
