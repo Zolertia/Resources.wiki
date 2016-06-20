@@ -1,5 +1,7 @@
 # Configure Eclipse to develop and debug with the Zolertia devices
 
+![](http://i.imgur.com/IP3XBTQ.jpg)
+
 The following is a step-by-step guide on how to set up Eclipse to work with the Zolertia zoul-based devices, such as the [[RE-Mote]] or the [[Firefly]].
 
 The instructions above are meant for Ubuntu-based systems, any specific configuration for Windows or OSX is out of the scope of these page.  Zolertia has released a Virtual Machine image (soon to be published), with Eclipse already configured, using [VMWare](http://www.vmware.com/) it can be ran on the aforementioned mentioned OS.
