@@ -9,6 +9,8 @@ To start working with the Zolertia platforms you only need three things:
 
 In this section we are going to show you how to install the [toolchain](https://en.wikipedia.org/wiki/Toolchain), a set of tools and libraries to turn your code into an executable, allowing you to program in your Operative System (Linux, Windows, OSX), applications to run inside the Zolertia platforms.
 
+The following works for both Contiki and RIOT OS.
+
 ## Zolertia Zoul (RE-Mote, Firefly, etc) requirements
 
 ### Linux
