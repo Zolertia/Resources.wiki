@@ -148,7 +148,7 @@ Note on the photo the `RE-Mote` is also powered over its own USB connector, and 
 
 Just connect over USB, choose the `CC2538` in the `Connected devices` tab, and select the binary to be flashed.  Next mark the `Erase` and `Program` Actions box fields and hit the button (the one with the white arrow inside the blue circle).  Don't worry if the first time fails, the second time normally works as the flash memory should be erased by then.
 
-Note you must specify a starter address, depending on the image you want to flash, it could be either `0x00200000` or `0x00202000`.  The latest is the default one if using an updated version of Contiki.
+Note you must specify a starter address, depending on the image you want to flash, it could be either `0x00200000` or `0x00202000`.  The latest is the default one if using an updated version of Contiki, and the `0x00200000` is the default one for the CC2538.
 
 ![](http://i.imgur.com/ha981ZD.png)
 
