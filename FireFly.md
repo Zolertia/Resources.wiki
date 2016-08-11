@@ -1,4 +1,4 @@
-# Zolertia Firefly platform
+# Zolertia FireFly platform
 
 The Firefly is a breakout board designed to inspire, build and develop from scratch any Internet of Things application.
 
