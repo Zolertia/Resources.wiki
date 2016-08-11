@@ -7,7 +7,7 @@ It exposes the most basic Zoul features, sporting only the most down-to-core fea
 * ARM Cortex-M3 with 512KB flash and 32KB RAM (16KB retention), 32MHz.
 * ISM 2.4-GHz IEEE 802.15.4 & Zigbee compliant.
 * ISM 868-, 915-, 920-, 950-MHz ISM/SRD Band.
-* On-board printed PCB sub-1GHz antenna, alternatively u.FL for sub-1GHz/2.4GHz external antennas.
+* On-board printed PCB sub-1GHz antenna, alternatively u.FL for sub-1GHz/2.4GHz external antenna.
 * AES-128/256, SHA2 Hardware Encryption Engine.
 * ECC-128/256, RSA Hardware Acceleration Engine for Secure Key Exchange.
 * Compatible with breadboards and protoboards.
