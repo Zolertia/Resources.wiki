@@ -34,8 +34,9 @@ The firefly can be programmed and debugged over JTAG and USB. The board has a CP
 
 * [X] Available interfaces and connectors to plug-in directly any different sensors (analogue and digital)
 
-* [X] Ultra-low power operation, ranging from 1uA to 150nA, what does this mean? you can power your application theoretically for more than 10 years, do the math: 2xAA battery holder has a 2300mAh capacity.
+* [X] Supports 3.3VDC and 2xAA/AAA batteries if using a battery holder
 
+[![](http://i.imgur.com/H7FgbrH.jpg)](http://i.imgur.com/H7FgbrH.jpg)
 
 ## What do I need to start working with the Firefly?
 
