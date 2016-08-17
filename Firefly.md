@@ -2,6 +2,8 @@
 
 The Firefly is a breakout board designed to inspire, build and develop from scratch any Internet of Things application.
 
+[![](http://i.imgur.com/zWbFzRu.jpg)](http://i.imgur.com/zWbFzRu.jpg)
+
 It exposes the most basic Zoul features, sporting only the most down-to-core features to work with the Zoul, providing the following:
 
 * ARM Cortex-M3 with 512KB flash and 32KB RAM (16KB retention), 32MHz.
