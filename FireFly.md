@@ -1,4 +1,4 @@
-# Zolertia FireFly platform
+# Zolertia Firefly platform
 
 The Firefly is a breakout board designed to inspire, build and develop from scratch any Internet of Things application.
 
@@ -35,7 +35,7 @@ The firefly can be programmed and debugged over JTAG and USB. The board has a CP
 * [X] Ultra-low power operation, ranging from 1uA to 150nA, what does this mean? you can power your application theoretically for more than 10 years, do the math: 2xAA battery holder has a 2300mAh capacity.
 
 
-## What do I need to start working with the FireFly?
+## What do I need to start working with the Firefly?
 
 Only a few steps are required to start working:
 
@@ -43,18 +43,18 @@ Only a few steps are required to start working:
 * [X] [Install the magic to compile your code](https://github.com/Zolertia/Resources/wiki/Toolchain-and-tools)
 * [X] [USB cable not needed to start!](https://github.com/Zolertia/Resources/wiki/Program-the-Zolertia-platforms)
 
-## FireFly pin-out
-The new FireFly in this current version A1 has the following pin-out
+## Firefly pin-out
+The new Firefly in this current version A1 has the following pin-out
 ![](http://i.imgur.com/OtLW1dl.png?1)
 
-## FireFly on-board connectors pin-out
+## Firefly on-board connectors pin-out
 
 The Zolertia platforms uses the [Molex 5-pin WM4903-ND male header connector](http://datasheets.globalspec.com/ds/5843/DigiKey/6D12815C-098E-40A3-86A0-22A3C50B75BA) to connect digital sensors based on I2C and SPI protocols, as well as other sensors or actuators you may need to connect.  The pins are 2.54 mm spaced and the connector has the following pin-out:
 
 ![](http://i.imgur.com/2DZ17PV.png) 
 ![](http://i.imgur.com/lzfbkCf.png?1)
 
-The FireFly also has available an ADC1 (3,3V) port that can be used with the [Molex 3-pin WM4901-ND male header connector](http://www.digikey.es/product-detail/en/0705530002/WM4901-ND/114955), providing the normally used `GND` and `VCC` pins to connect analogue sensors. The pins are 2.54 mm spaced and the connector has the following pin-out:
+The Firefly also has available an ADC1 (3,3V) port that can be used with the [Molex 3-pin WM4901-ND male header connector](http://www.digikey.es/product-detail/en/0705530002/WM4901-ND/114955), providing the normally used `GND` and `VCC` pins to connect analogue sensors. The pins are 2.54 mm spaced and the connector has the following pin-out:
 
 ![](http://i.imgur.com/vh7aYVk.jpg?1)
 ![](http://i.imgur.com/OtLW1dl.png?2)
