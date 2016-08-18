@@ -32,7 +32,7 @@ The next section analyses the commands one by one, explaining all options of tha
 | - [**Get Voltage**](#get-voltage) | 0x2A | 16 Bits | R |
 | - [**Get Firmware Version**](#get-firmware-version) | 0x2B | 8 Bits | R/W | 
 | - [**Get Number Cycles**](#get-number-cycles) | 0x2C | 32 Bits | R/W* |
-| - [**Data Custom Bytes**](#data-custom-bytes) | 0x32:0xFA* | 8 Bits | R/W |
+| - [**Data Custom Bytes**](#data-custom-bytes) | [0x32:0xFA]* | 8 Bits | R/W |
 
 ***
 ### Power Enable
@@ -96,10 +96,10 @@ Writing any value in this register cause to reset to 0.
 
 ***
 ### Data Custom Bytes
-This space have left by user custom actions. User can save and load data temporally (is not flash). 200 Bytes have been left. The addressable
+Starting accessible address: 0x32
+Final accessible address: 0xFA
 
-
-Starting Address: 0x
+This 200 bytes space have been left free by user custom actions. User can save and load data temporally (is not flash) until the device will not powered.  
 
 ***
 
