@@ -11,7 +11,7 @@ With all, we can added these basic characteristics:
    - Interface more easely than last versions.
 
 
-
+[Basic Schem of Power Management on RE-Mote](http://i.imgur.com/HRW29yB.png)
 
 ## Communication with power management
 To communicate with power management module is through I2C. The address is 0x7F (support 100 kpbs at maximum). Drivers of power suplpy is uploaded in repo.
@@ -77,7 +77,7 @@ Hard sleep is used with RTC. Enabling this method, the PM will wait until an eve
 
 ***
 ### Soft Sleep Configuration
-Writing "1" in this, cause a shut down in all system.
+Writing "1" in this, cause a shut down in all system. This needs a previous "Secure Soft Time". 
 
 ***
 ### Secure Soft Time
