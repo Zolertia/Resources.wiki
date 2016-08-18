@@ -1,6 +1,6 @@
 # RE-Mote Rev.B Power Management
 
- RE-Mote in revision B has a different functionality than older versions. This section describes the functionality, commands and procedure specs of the power management on rev.B. The main goal was place a power supply microcontroller to manage multiple options from battery charger and add additional control enhacements. The duty cycle when system is off has controlled better, and we can get more information.
+ RE-Mote in revision B has a different functionality than older versions. This section describes the functionality, commands and procedure specs of the power management on rev.B. The main goal was place a power supply microcontroller to manage multiple options from battery charger and add additional control enhacements. The duty cycle when system is off has controlled better, and we can get more information of that.
 
 With all, we can added these basic characteristics:
    - PIC16F1509 as main power supply microcontroller.
@@ -10,7 +10,8 @@ With all, we can added these basic characteristics:
    - 200 bytes of additional user data.
    - Interface more easely than last versions.
 
-Next commands will be avaliable on contiki
+
+
 
 ## Communication with power management
 To communicate with power management module is through I2C. The address is 0x7F (support 100 kpbs at maximum). Drivers of power suplpy is uploaded in repo.
@@ -18,6 +19,7 @@ To communicate with power management module is through I2C. The address is 0x7F 
 The next section analyses the commands one by one, explaining all options of that.
 
 ## Registers
+Next commands will be avaliable on contiki drivers
 
 | Name  | Register Number | Bits num | Read/Write |
 | :------- | :---------: | :-------: | :--------: |
