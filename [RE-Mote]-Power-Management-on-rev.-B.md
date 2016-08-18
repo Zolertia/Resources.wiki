@@ -14,6 +14,8 @@ With all, we can added these basic characteristics:
 
 ![](http://imgur.com/a/v6MeO)
 
+![]([Basic Schem of Power Management on RE-Mote](http://i.imgur.com/HRW29yB.png))
+
 ## Communication with power management
 To communicate with power management module is through I2C. The address is 0x7F (support 100 kpbs at maximum). Drivers of power suplpy is uploaded in repo.
 
