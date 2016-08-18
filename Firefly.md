@@ -48,7 +48,7 @@ Only a few steps are required to start working:
 
 ## Firefly pin-out
 The new Firefly in this current version A1 has the following pin-out
-![](http://i.imgur.com/OtLW1dl.png?1)
+![](http://i.imgur.com/BuN24P4.png)
 
 ## Firefly on-board connectors pin-out
 
