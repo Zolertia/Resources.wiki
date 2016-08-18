@@ -10,8 +10,7 @@ With all, we can added these basic characteristics:
    - 200 bytes of additional user data.
    - Interface more easely than last versions.
 
-
-[Basic Schem of Power Management on RE-Mote](http://i.imgur.com/HRW29yB.png)
+![]([Basic Schem of Power Management on RE-Mote](http://i.imgur.com/HRW29yB.png))
 
 ## Communication with power management
 To communicate with power management module is through I2C. The address is 0x7F (support 100 kpbs at maximum). Drivers of power suplpy is uploaded in repo.
