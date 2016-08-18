@@ -12,9 +12,6 @@ With all, we can added these basic characteristics:
 
 ![]([Basic Schem of Power Management on RE-Mote](http://i.imgur.com/HRW29yB.png))
 
-
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/v6MeO"><a href="//imgur.com/v6MeO">Zolertia_RE-Mote_PowerManagement</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
-
 ## Communication with power management
 To communicate with power management module is through I2C. The address is 0x7F (support 100 kpbs at maximum). Drivers of power suplpy is uploaded in repo.
 
@@ -108,6 +105,8 @@ This 200 bytes space have been left free by user custom actions. User can save a
 ***
 
 Fill examples:
+
+
 
 Add test code:
 
