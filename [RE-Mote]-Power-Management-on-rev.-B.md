@@ -12,11 +12,6 @@ With all, we can added these basic characteristics:
 
 ![]([Basic Schem of Power Management on RE-Mote](http://i.imgur.com/HRW29yB.png))
 
-![](http://imgur.com/a/v6MeO)
-
-![]([Basic Schem of Power Management on RE-Mote](http://i.imgur.com/HRW29yB.png))
-
-![](http://imgur.com/HRW29yB)
 
 <blockquote class="imgur-embed-pub" lang="en" data-id="a/v6MeO"><a href="//imgur.com/v6MeO">Zolertia_RE-Mote_PowerManagement</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
