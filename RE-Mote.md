@@ -116,6 +116,6 @@ This section includes technical documentation such as the datasheet, schematics 
 #### Revision A
 * [[Battery charging stops working | RE-Mote_revA_errata_battery_charging]]
 
-### Enhancements in Revision B
+### Enhancements in next Revision
 
 * [From Revision A to Revision B](https://github.com/Zolertia/Resources/wiki/RE-Mote:-Enhancements-from-Rev.A-to-Rev.B)
