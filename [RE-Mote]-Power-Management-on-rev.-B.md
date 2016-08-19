@@ -157,17 +157,42 @@ Fill examples:
 
 
 ## Test code
+### Soft Sleep Code
+Firstly of our implementation, we need to ensure that we have the needed prequisites.
+
+        err = pm_set_timeout(2);
+        if (err == PM_SUCCESS) {
+          printf("pm_set_timeout: %d, pm_get_timeout: %ld\n", 
+                                                      PM_SOFT_SHTDN_1_3_SEC, 
+                                                      (uint32_t)pm_get_timeout());
+          
+          // We need to write when can enter into soft sleep
+          err = pm_write_byte(PM_SOFT_SLEEP_CONFIG, PM_ENABLE);      
+          if (err == PM_SUCCESS) {
+            printf("Readed: %u\n ", pm_read_byte(PM_SOFT_SLEEP_CONFIG));
+          }
+        } else {
+          printf("%s error\n", print_pm(PM_SOFT_TIME));
+        }
+        break;
+
+
+
 ### Hard Sleep Code
-First of our test, we need to ensure that we have the needed prequisites. In our Makefile we need to place this code:
-    # Works in Linux and probably on OSX too (RTCC example)
+As prior code, the first of our test, place in our Makefile the definition of "DATE" extracted from system. This is a code for a Linux, Mac OS should be similar:
+
     CFLAGS = -DDATE="\"`date +"%02u %02d %02m %02y %02H %02M %02S"`\""
-This line cath the current time from system on our program.
 
 Also, we need to add the libraries on our code file:
+
     #include "power-mgmt.h"
     #include "rtcc.h"
 
 This is an example test code function to set a Hard sleep period. The definition of PM_TEST_WITH_SOFT_SECURITY submit a soft timer in low power management as timeout. This code it could be placed inside any thread with:
+
+        /* Local defines */
+        #define TEST_ALARM_MINUTE  16
+
         /* Hard Sleep: RTC Configuration */
         printf("RE-Mote RTCC+HARD SHUTDOWN test, system date: %s\n", DATE);
         if(strcmp("Unknown", DATE) == 0) {
@@ -178,28 +203,29 @@ This is an example test code function to set a Hard sleep period. The definition
         /* Configure RTC and return structure with all parameters */
         rtcc_init();
 
-        //RTCC_REGISTER_INT1(rtcc_interrupt_callback);
-        /* Configure the RTC with the current values */
-        simple_td->weekdays    = (uint8_t)strtol(DATE, &next, 10);
-        simple_td->day         = (uint8_t)strtol(next, &next, 10);
-        simple_td->months      = (uint8_t)strtol(next, &next, 10);
-        simple_td->years       = (uint8_t)strtol(next, &next, 10);
-        simple_td->hours       = (uint8_t)strtol(next, &next, 10);
-        simple_td->minutes     = (uint8_t)strtol(next, &next, 10);
-        simple_td->seconds     = (uint8_t)strtol(next, NULL, 10);
+        if (pm_get_num_cycles() == 0) {
+          /* Configure the RTC with the current values */
+          simple_td->weekdays    = (uint8_t)strtol(DATE, &next, 10);
+          simple_td->day         = (uint8_t)strtol(next, &next, 10);
+          simple_td->months      = (uint8_t)strtol(next, &next, 10);
+          simple_td->years       = (uint8_t)strtol(next, &next, 10);
+          simple_td->hours       = (uint8_t)strtol(next, &next, 10);
+          simple_td->minutes     = (uint8_t)strtol(next, &next, 10);
+          simple_td->seconds     = (uint8_t)strtol(next, NULL, 10);
         
-        simple_td->miliseconds = 0;
-        simple_td->mode = RTCC_24H_MODE;
-        simple_td->century = RTCC_CENTURY_20XX;
+          simple_td->miliseconds = 0;
+          simple_td->mode = RTCC_24H_MODE;
+          simple_td->century = RTCC_CENTURY_20XX;
         
-        if(rtcc_set_time_date(simple_td) == AB08_ERROR) {
-          printf("Fail: Time and date not configured\n");
-        }
-        printf("Wait a bit\n");
-        break;
+          if(rtcc_set_time_date(simple_td) == AB08_ERROR) {
+            printf("Fail: Time and date not configured\n");
+          }
+          printf("Wait a bit\n");
 
-      /* Second case of power management hard sleep configuration */
-      case PM_ORDER_HARD_SLEEP_CONFIG_2:
+          etimer_set(&et, (CLOCK_SECOND * 2));
+          PROCESS_WAIT_EVENT_UNTIL(etimer_expired(&et));
+        }
+
         if(rtcc_get_time_date(simple_td) == AB08_ERROR) {
           printf("Fail: Couldn't read time and date\n");
           PROCESS_EXIT();
@@ -225,12 +251,12 @@ This is an example test code function to set a Hard sleep period. The definition
         /* Config PIC to get the event from the RTCC to shutdown the system */        
 
         #ifdef PM_TEST_WITH_SOFT_SECURITY
-        err = pm_set_timeout(2);
-        if (err == PM_SUCCESS) {
-          printf("pm_set_timeout: %d, pm_get_timeout: %ld\n", 
+            err = pm_set_timeout(2);
+            if (err == PM_SUCCESS) {
+              printf("pm_set_timeout: %d, pm_get_timeout: %ld\n", 
                                                       PM_SOFT_SHTDN_1_3_SEC, 
                                                       (uint32_t)pm_get_timeout());
-        }
+            }
         #endif
         err = pm_write_byte(PM_HARD_SLEEP_CONFIG, PM_ENABLE);
         if (err == PM_SUCCESS) {
@@ -241,20 +267,11 @@ This is an example test code function to set a Hard sleep period. The definition
           printf("Theorically never reaches here: %u\n ", pm_read_byte(PM_HARD_SLEEP_CONFIG));
         }
         
-
-        break;
-
-
-
-
-
+With this code in your application, the system will be shutdown preiodically each 1,3 seconds when arrives at minute defined by TEST_ALARM_MINUTE.
 
 
 Add image and capture of the cycles:
 
 Add power supply data:
 
-
-// To add an image: 
-[![](http://i.imgur.com/2do49a4.png (58KB) )](http://i.imgur.com/2do49a4.png (58KB) )
 
