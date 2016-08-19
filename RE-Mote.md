@@ -118,4 +118,4 @@ This section includes technical documentation such as the datasheet, schematics 
 
 ### Enhancements in Revision B
 
-[From Revision A to Revision B](https://github.com/Zolertia/Resources/wiki/RE-Mote:-Enhancements-from-Rev.A-to-Rev.B)
+* [From Revision A to Revision B](https://github.com/Zolertia/Resources/wiki/RE-Mote:-Enhancements-from-Rev.A-to-Rev.B)
