@@ -4,4 +4,6 @@ The `RE-Mote` allows to measure the current consumption of the `CC2538` using a 
 
 [![](http://i.imgur.com/c3KSdtT.jpg)](http://i.imgur.com/c3KSdtT.jpg)
 
+This is directly connected to the CC2538's `D+SOC` pin, the SoC power supply.
+
 This feature is available in both `RE-Motes revision A` and `RE-Motes revision B`.
