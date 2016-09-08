@@ -23,7 +23,6 @@ These are the most important enhancements from Revision A:
 * Improved labelling on PCB for correct indication to user (USB and switch indicators, ...).
 * PA6 and PA7 mapped to the microSD SEL/CSn are exposed in the JP5 connector, to allow use as ADCx/AINx if a 0Ohm resistor is removed
 
-
 Main features improved:
 
 | features |RE-Mote Rev.A| RE-Mote Rev.B |
@@ -36,3 +35,7 @@ Main features improved:
 | Battery monitor | No | Measured by PIC Low Power|
 | RTCC Interrupt 1 | PA3 (CC2538 pin) | PD3 (CC2538 pin)|
 | 
+
+The github tracker for the revision changes 
+
+![]([http://i.imgur.com/T7SinRH.png](http://i.imgur.com/T7SinRH.png))
