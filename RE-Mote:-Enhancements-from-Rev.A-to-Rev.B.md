@@ -36,6 +36,4 @@ Main features improved:
 | RTCC Interrupt 1 | PA3 (CC2538 pin) | PD3 (CC2538 pin)|
 | 
 
-The github tracker for the revision changes 
-
-![]([http://i.imgur.com/T7SinRH.png](http://i.imgur.com/T7SinRH.png))
+[![](http://i.imgur.com/T7SinRH.png)](http://i.imgur.com/T7SinRH.png)
