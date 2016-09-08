@@ -1,4 +1,6 @@
 
+[![](http://i.imgur.com/QJdWMQx.jpg)](http://i.imgur.com/QJdWMQx.jpg)
+
 These are the most important enhancements from Revision A:
 
 * Replaced "Low Power PIC" PIC12F635 for PIC16F1509, to extend the number of pins and peripherals
