@@ -21,3 +21,7 @@ Next place the battery as shown on the photo below, notice the length of the wir
 [![](http://i.imgur.com/dVqGFdi.jpg?1)](http://i.imgur.com/dVqGFdi.jpg?1)
 
 Note batteries are not perfectly shaped and may have irregular edges or folds, take the instructions above with a pinch of salt in cases your battery may be a bit bigger due to the combing of the battery, corners, etc.
+
+## Result
+
+[![](http://i.imgur.com/eLiZrlu.jpg?1)](http://i.imgur.com/eLiZrlu.jpg?1)
