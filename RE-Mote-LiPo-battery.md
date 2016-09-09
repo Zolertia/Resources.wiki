@@ -1,4 +1,4 @@
-# Store a LiPo battery inside the RE-Mote enclosure
+# Store a battery inside the RE-Mote enclosure
 
 The [RE-Mote](RE-Mote) platform was designed to fit a custom indoor enclosure, perfect for demoing and stylish a workplace.  
 
