@@ -34,7 +34,7 @@ The firefly can be programmed and debugged over JTAG and USB. The board has a CP
 
 * [X] Available interfaces and connectors to plug-in directly any different sensors (analogue and digital)
 
-* [X] Supports 3.3VDC and 2xAA/AAA batteries if using a battery holder
+* [X] Supports 3.3VDC, 2xAA/AAA batteries or Coin Cell if using a battery holder
 
 [![](http://i.imgur.com/H7FgbrH.jpg)](http://i.imgur.com/H7FgbrH.jpg)
 
@@ -48,7 +48,7 @@ Only a few steps are required to start working:
 
 ## Firefly pin-out
 The new Firefly in this current version A1 has the following pin-out
-[![](http://i.imgur.com/BuN24P4.png)](http://i.imgur.com/BuN24P4.png)
+[![](http://i.imgur.com/m2acovV.png?1)](http://i.imgur.com/m2acovV.png?1)
 
 ## Firefly on-board connectors pin-out
 
@@ -64,6 +64,9 @@ The Firefly also has available an ADC1 (3,3V) port that can be used with the [Mo
 
 Note that some sensors and devices (like the ones from Grove) have a different pin spacing.  You can either solder your own wiring, or purchase ready to use [cables compatible with Grove digital and analogue cables](http://zolertia.io/store?field_product_catelog_tid=4).
 
+### Datasheet
+
+The datasheet is available for download [Here](https://github.com/Zolertia/Resources/raw/master/Firefly/Hardware/Revision%20A/Datasheets/ZOL-BO001-A%20-%20Firefly%20revision%20A%20Datasheet%20v.1.0.0.pdf)
 
 ### Specific guides
 
