@@ -75,10 +75,16 @@ Please find below more relevant information about your RE-Mote platform, such as
 
 ### RE-Mote pin-out
 
+#### RE-Mote revision A pin-out
+
 The RE-Mote in its current Revision A has the following pin-out:
 
-![RE-Mote pin-out (front)](https://github.com/contiki-os/contiki/blob/master/platform/zoul/images/remote-pinout-front.png)
-![RE-Mote pin-out (back)](https://github.com/contiki-os/contiki/blob/master/platform/zoul/images/remote-pinout-back.png)
+[![RE-Mote pin-out (front)](http://i.imgur.com/r9jW4PO.png)](http://i.imgur.com/r9jW4PO.png)
+[![RE-Mote pin-out (back)](http://i.imgur.com/vofrQdE.png)](http://i.imgur.com/vofrQdE.png)
+
+#### RE-Mote revision B pin-out
+
+[![RE-Mote pin-out (front)](http://i.imgur.com/PpWzzRJ.png)](http://i.imgur.com/PpWzzRJ.png)
 
 ### RE-Mote ports and connectors
 
