@@ -105,6 +105,10 @@ Note that some sensors and devices (like the ones from Grove) have a different p
 
 This section includes technical documentation such as the datasheet, schematics and others.  Click on the title or [here](https://github.com/Zolertia/Resources/wiki/Zolertia-Technical-documentation#the-re-mote-platform-documentation) to browse the available documents.  If you miss any other document, please drop us an email at <support@zolertia.io>
 
+#### Datasheet
+
+The datasheet is available for download [Here](https://github.com/Zolertia/Resources/raw/master/RE-Mote/Hardware/Revision%20B/Datasheets/ZOL-RM0x-B%20-%20RE-Mote%20revision%20B%20Datasheet%20v.1.0.0.pdf)
+
 ### Specific guides
 
 * [Program a 6lbr border router](https://github.com/Zolertia/Resources/wiki/6lbr)
