@@ -74,3 +74,5 @@ Libraries are available to import the Zoul as a component in the following CAD p
 * [Altium](https://github.com/Zolertia/Resources/tree/master/Zoul/Hardware/Revision%20A/Design/Footprints/Altium)
 * [Eagle](https://github.com/Zolertia/Resources/tree/master/Zoul/Hardware/Revision%20A/Design/Footprints/Eagle/Zoul)
 * [Fritzing](https://github.com/Zolertia/Resources/tree/master/Zoul/Hardware/Revision%20A/Design/Footprints/Fritzing)
+
+A design reference is available both in the Datasheet (BOM, schematics, PCB) and also [online](https://github.com/Zolertia/Resources/tree/master/Zoul/Hardware/Revision%20A/Design/Reference%20Design).
