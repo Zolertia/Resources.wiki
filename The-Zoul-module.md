@@ -78,3 +78,5 @@ Libraries are available to import the Zoul as a component in the following CAD p
 * [Fritzing](https://github.com/Zolertia/Resources/tree/master/Zoul/Hardware/Revision%20A/Design/Footprints/Fritzing)
 
 A design reference is available both in the Datasheet (BOM, schematics, PCB) and also [online](https://github.com/Zolertia/Resources/tree/master/Zoul/Hardware/Revision%20A/Design/Reference%20Design).
+
+A guide showing how to import The Zoul in Fritzing as a component is [available here](Fritzing).
