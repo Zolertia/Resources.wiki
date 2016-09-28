@@ -36,8 +36,6 @@ In Fritzing go to `File` and click on `Open`, the following prompt will show:
 
 Navigate to the Zolertia repository at your download/clone location and select the `Zolertia_Zoul.fzpz` file:
 
-[![](http://i.imgur.com/rUw6Irz.png)](http://i.imgur.com/rUw6Irz.png)
-
 And that's it! the Zoul will be loaded in `My Parts` panel:
 
 [![](http://i.imgur.com/rUw6Irz.png)](http://i.imgur.com/rUw6Irz.png)
