@@ -26,7 +26,11 @@ You can download the repository as a ZIP file or clone using GIT:
 git clone https://github.com/Zolertia/Resources.git
 ````
 
-Then go to `File` and click on `Open`, the following prompt will show:
+The Fritzing library is located at:
+
+[![](http://i.imgur.com/IhiiRAt.png)](http://i.imgur.com/IhiiRAt.png)
+
+In Fritzing go to `File` and click on `Open`, the following prompt will show:
 
 [![](http://i.imgur.com/P6QKnbv.png)](http://i.imgur.com/P6QKnbv.png)
 
@@ -40,8 +44,10 @@ And that's it! the Zoul will be loaded in `My Parts` panel:
 
 ## The Zoul resources
 
+The Zoul shown in the Schematic view:
+
 [![](http://i.imgur.com/ANb6R55.png)](http://i.imgur.com/ANb6R55.png)
 
-DDD
+The Zoul shown in the PCB view:
 
 [![](http://i.imgur.com/DqUb7WJ.png)](http://i.imgur.com/DqUb7WJ.png)
