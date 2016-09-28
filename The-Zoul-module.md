@@ -62,9 +62,15 @@ If you miss any other document, please drop us an email at <support@zolertia.io>
 
 ![Zoul dimensions](http://i.imgur.com/Gqj6Qjp.png)
 
-### Zoul pin-out
-
-[![](http://i.imgur.com/bLA9NEl.png)](http://i.imgur.com/bLA9NEl.png)
+#### Zoul pin-out
 
 [![Zoul pin-out (front)](http://i.imgur.com/x0XnoI8.png)](http://i.imgur.com/x0XnoI8.png)
 [![Zoul pin-out (back)](http://i.imgur.com/VEyY3rw.png)](http://i.imgur.com/VEyY3rw.png)
+
+#### Design Reference and Libraries
+
+Libraries are available to import the Zoul as a component in the following CAD programs:
+
+* [Altium](https://github.com/Zolertia/Resources/tree/master/Zoul/Hardware/Revision%20A/Design/Footprints/Altium)
+* [Eagle](https://github.com/Zolertia/Resources/tree/master/Zoul/Hardware/Revision%20A/Design/Footprints/Eagle/Zoul)
+* [Fritzing](https://github.com/Zolertia/Resources/tree/master/Zoul/Hardware/Revision%20A/Design/Footprints/Fritzing)
