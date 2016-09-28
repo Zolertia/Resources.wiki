@@ -54,7 +54,9 @@ A current [OpenWSN](https://openwsn.atlassian.net/wiki/pages/viewpage.action?pag
 
 ### [Online documentation](https://github.com/Zolertia/Resources/wiki/Zolertia-Technical-documentation#the-re-mote-platform-documentation)
 
-Zoul documentation (pin-out, datasheet, brochure, etc) will be updated in this section.  Also check our Resource repository at https://github.com/Zolertia/Resources for updated information.
+#### Datasheet
+
+The datasheet is available for download [Here](https://github.com/Zolertia/Resources/raw/master/Zoul/Hardware/Revision%20A/Datasheet/ZOL-ZOUL-A%20-%20Zoul%20revision%20A%20Datasheet%20v.1.0.0.pdf)
 
 If you miss any other document, please drop us an email at <support@zolertia.io>
 
@@ -63,4 +65,4 @@ If you miss any other document, please drop us an email at <support@zolertia.io>
 ### Zoul pin-out
 
 ![Zoul pin-out (front)](http://i.imgur.com/x0XnoI8.png)
-![Zoul pin-out (back)](http://i.imgur.com/07zfnNb.png)
+![Zoul pin-out (back)](http://i.imgur.com/VEyY3rw.png)
