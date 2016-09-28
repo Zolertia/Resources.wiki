@@ -52,9 +52,11 @@ The RE-Mote platform (current Revision A) has been successfully ported to the fo
 
 A current [OpenWSN](https://openwsn.atlassian.net/wiki/pages/viewpage.action?pageId=688187) port is currently under work.
 
-### [Online documentation](https://github.com/Zolertia/Resources/wiki/Zolertia-Technical-documentation#the-re-mote-platform-documentation)
+## Online documentation
 
-#### Datasheet
+The Zoul documentation is available in this [GitHub repository](https://github.com/Zolertia/Resources/wiki/Zolertia-Technical-documentation#the-re-mote-platform-documentation).  The information shown below is taken from the Zoul repository.
+
+### Datasheet
 
 The datasheet is available for download [Here](https://github.com/Zolertia/Resources/raw/master/Zoul/Hardware/Revision%20A/Datasheet/ZOL-ZOUL-A%20-%20Zoul%20revision%20A%20Datasheet%20v.1.0.0.pdf)
 
@@ -62,12 +64,12 @@ If you miss any other document, please drop us an email at <support@zolertia.io>
 
 ![Zoul dimensions](http://i.imgur.com/Gqj6Qjp.png)
 
-#### Zoul pin-out
+### Zoul pin-out
 
 [![Zoul pin-out (front)](http://i.imgur.com/x0XnoI8.png)](http://i.imgur.com/x0XnoI8.png)
 [![Zoul pin-out (back)](http://i.imgur.com/VEyY3rw.png)](http://i.imgur.com/VEyY3rw.png)
 
-#### Design Reference and Libraries
+### Design Reference and Libraries
 
 Libraries are available to import the Zoul as a component in the following CAD programs:
 
