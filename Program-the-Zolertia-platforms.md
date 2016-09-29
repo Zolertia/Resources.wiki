@@ -132,6 +132,8 @@ The RE-Mote has a JTAG connector to flash and debug using a JTAG probe.  Note in
 
 ![](http://i.imgur.com/tQ6sKtG.jpg)
 
+The JTAG connector product number is [M50-3500542](http://www.digikey.com/product-detail/en/harwin-inc/M50-3500542/952-1383-ND/2264364), available in Digikey, Farnell and other vendors.
+
 Below are two ways to flash the `RE-Mote` over JTAG, depending on the hardware available and the Operating system.
 
 ### Flash the RE-Mote using the SmartRF06 board
