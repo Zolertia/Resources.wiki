@@ -71,3 +71,4 @@ The datasheet is available for download [Here](https://github.com/Zolertia/Resou
 ### Specific guides
 
 * [Program a 6lbr border router](https://github.com/Zolertia/Resources/wiki/6lbr)
+* [Enabling external antennas on the Firefly](Firefly-revision-A-external-antennas)
