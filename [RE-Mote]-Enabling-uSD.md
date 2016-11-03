@@ -16,6 +16,8 @@ The next images show the position of the `R33` and `R26` 0Ohm resistors:
 
 ### R33/PA6 (on the side which has the Zoul and the micro-SD card holder)
 
+The red sticker shown on the photos below is covering the micro-SD holder, to find the R33 resistor locate the Micro-SD holder first.
+
 Placing the resistor:
 
 [![](http://i.imgur.com/xh0co3D.jpg?1)](http://i.imgur.com/xh0co3D.jpg?1)
