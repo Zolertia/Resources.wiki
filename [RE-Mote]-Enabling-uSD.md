@@ -4,16 +4,32 @@ A production batch of the `RE-Mote revision B` has been manufactured enabling as
 
 The `RE-Mote revision B` schematics can be found [Here](https://github.com/Zolertia/Resources/tree/master/RE-Mote/Hardware/Revision%20B/Datasheets)
 
-If you want use this pins for this purpose only need solder a 0R resistor in R33 and R26
+## Requirements
 
-## R33 (Zoul layer)
+To use the Micro-SD you will need to solder two 0Ohm resistors, or just short-circuit the pads using a drop of tin.  Note as default the `RE-Mote revision B` have this resistors already mounted, and only a small batch of RE-Motes were dispatched without these.  Please check beforehand if the resistors shown next are already placed or not.
+
+You can use the following resistors P/N: [ERJ-3GEY0R00V](http://www.digikey.com/product-detail/en/panasonic-electronic-components/ERJ-3GEY0R00V/P0.0GCT-ND/134711)
+
+## Instructions
+
+The next images show the position of the `R33` and `R26` 0Ohm resistors:
+
+### R33/PA6 (on the side which has the Zoul and the micro-SD card holder)
+
+Placing the resistor:
 [![](http://i.imgur.com/xh0co3D.jpg?1)](http://i.imgur.com/xh0co3D.jpg?1)
 
-If you don't have a 0603 0R resistor can place a drop of tin instead.
-
+Short-circuiting instead:
 [![](http://i.imgur.com/yexwWjM.jpg?1)](http://i.imgur.com/yexwWjM.jpg?1)
 
-## R26 (Buttons layer)
+If you prefer to use `PA6` as an ADC input channel or ADC voltage reference, then desolder the above.
+
+### R26/PA7 (on the side where the buttons are mounted)
+
+Placing the resistor:
 [![](http://i.imgur.com/sOAKq6Y.jpg?1)](http://i.imgur.com/sOAKq6Y.jpg?1)
 
+Short-circuiting instead:
 [![](http://i.imgur.com/etCDhms.jpg)](http://i.imgur.com/etCDhms.jpg)
+
+If you prefer to use `PA7` as an ADC input channel or ADC voltage reference, then desolder the above.
