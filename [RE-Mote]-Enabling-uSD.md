@@ -17,9 +17,11 @@ The next images show the position of the `R33` and `R26` 0Ohm resistors:
 ### R33/PA6 (on the side which has the Zoul and the micro-SD card holder)
 
 Placing the resistor:
+
 [![](http://i.imgur.com/xh0co3D.jpg?1)](http://i.imgur.com/xh0co3D.jpg?1)
 
 Short-circuiting instead:
+
 [![](http://i.imgur.com/yexwWjM.jpg?1)](http://i.imgur.com/yexwWjM.jpg?1)
 
 If you prefer to use `PA6` as an ADC input channel or ADC voltage reference, then desolder the above.
@@ -27,9 +29,11 @@ If you prefer to use `PA6` as an ADC input channel or ADC voltage reference, the
 ### R26/PA7 (on the side where the buttons are mounted)
 
 Placing the resistor:
+
 [![](http://i.imgur.com/sOAKq6Y.jpg?1)](http://i.imgur.com/sOAKq6Y.jpg?1)
 
 Short-circuiting instead:
+
 [![](http://i.imgur.com/etCDhms.jpg)](http://i.imgur.com/etCDhms.jpg)
 
 If you prefer to use `PA7` as an ADC input channel or ADC voltage reference, then desolder the above.
