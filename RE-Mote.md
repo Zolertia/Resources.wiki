@@ -126,7 +126,7 @@ The datasheet is available for download [Here](https://github.com/Zolertia/Resou
 ### Erratas
 
 ### Revision B
-* [[[RE Mote] Enabling uSD]]
+* [[Enable the Micro-SD or additional ADC channels | [RE Mote] Enabling uSD]]
 
 #### Revision A
 * [[Battery charging stops working | RE-Mote_revA_errata_battery_charging]]
