@@ -33,7 +33,6 @@ Main features improved:
 | Led RGB | CLV1A-FKB-CJ1M1F1BB7R4S3 | ASMB-MTB0-0A3A2 |
 | RTCC Interrupt 1 | PA3 (CC2538 pin) | PD3 (CC2538 pin)|
 | Battery monitor | No | Measured by PIC Low Power|
-| RTCC Interrupt 1 | PA3 (CC2538 pin) | PD3 (CC2538 pin)|
 | 
 
 [![](http://i.imgur.com/T7SinRH.png)](http://i.imgur.com/T7SinRH.png)
