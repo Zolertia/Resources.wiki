@@ -36,7 +36,7 @@ The firefly can be programmed and debugged over JTAG and USB. The board has a CP
 
 * [X] Supports 3.3VDC, 2xAA/AAA batteries or Coin Cell if using a battery holder
 
-[![](http://i.imgur.com/H7FgbrH.jpg)](http://i.imgur.com/H7FgbrH.jpg)
+[![](http://i.imgur.com/9WOjGtH.jpg)](http://i.imgur.com/9WOjGtH.jpg)
 
 ## What do I need to start working with the Firefly?
 
@@ -55,7 +55,7 @@ The new Firefly in this current version A1 has the following pin-out
 The Zolertia platforms uses the [Molex 5-pin WM4903-ND male header connector](http://datasheets.globalspec.com/ds/5843/DigiKey/6D12815C-098E-40A3-86A0-22A3C50B75BA) to connect digital sensors based on I2C and SPI protocols, as well as other sensors or actuators you may need to connect.  The pins are 2.54 mm spaced and the connector has the following pin-out:
 
 ![](http://i.imgur.com/2DZ17PV.png) 
-![](http://i.imgur.com/lzfbkCf.png?1)
+![](http://i.imgur.com/Cqv8Qwv.jpg?1)
 
 The Firefly also has available an ADC1 (3,3V) port that can be used with the [Molex 3-pin WM4901-ND male header connector](http://www.digikey.es/product-detail/en/0705530002/WM4901-ND/114955), providing the normally used `GND` and `VCC` pins to connect analogue sensors. The pins are 2.54 mm spaced and the connector has the following pin-out:
 
