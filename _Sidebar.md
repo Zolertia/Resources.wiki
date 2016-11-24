@@ -25,4 +25,4 @@
 
 ## Online resources
 
- - [[Datasheets]]
+ - [[Zolertia-Technical-documentation]]
