@@ -5,6 +5,7 @@
  - [[The Zoul module]]
    - [[RE-Mote]]
    - [[Firefly]]
+   - [[Sirius]]
  - [[The Z1 mote]]
 
 ## Guides
