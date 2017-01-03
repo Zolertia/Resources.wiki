@@ -5,7 +5,7 @@
  - [[The Zoul module]]
    - [[RE-Mote]]
    - [[Firefly]]
-   - [[Orion Ethernet Router]]
+   - [[Orion Ethernet Router | Orion]]
    - [[Sirius IDK]]
  - [[The Z1 mote]]
 
