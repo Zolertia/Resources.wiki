@@ -18,7 +18,7 @@
 
 ## IoT applications, protocols and standards
 
-- [[Zolertia inRout Inmarsat MQTT client (IBM Bluemix, Relayr.io, The Things.io) | MQTT-client]]
+- [[MQTT client (IBM Bluemix, Relayr.io, The Things.io, Ubidots) | MQTT-client]]
 - [[Test OpenThread | OpenThread]]
 
 ## External applications
