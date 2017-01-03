@@ -28,7 +28,7 @@ The firefly can be programmed and debugged over JTAG and USB. The board has a CP
 
 * [X] Two radios to use both residential/indoor and long-range applications. The maximum range is between 100 meters and 20 km, with highly configurable radio parameters such as modulation, data rate, transmission power, etc.
 
-* [X] Two radios (short and long range), compatible with existing and trending protocols such as [Thread](http://threadgroup.org) and [SIGFOX](http://www.sigfox.com/en), but you can also develop your own applications on top of very well supported protocols like [6LoWPAN](https://en.wikipedia.org/wiki/6LoWPAN) and [IEEE 802.15.4](https://en.wikipedia.org/wiki/IEEE_802.15.4), without vendor restrictions or licenses
+* [X] Two radios (short and long range), compatible with existing and trending protocols such as [Thread](http://threadgroup.org), but you can also develop your own applications on top of very well supported protocols like [6LoWPAN](https://en.wikipedia.org/wiki/6LoWPAN) and [IEEE 802.15.4](https://en.wikipedia.org/wiki/IEEE_802.15.4), without vendor restrictions or licenses
 
 * [X] Increased security with on-board hardware security (SHA2, AES-128/256, ECC-128/256 and RSA for secure key exchange)
 
