@@ -76,24 +76,7 @@ To start [using 6lbr and Zolertia visit this page](https://github.com/Zolertia/R
 
 ## Online documentation
 
-This section contains the latest available information of Zolertia platforms, including datasheet, design files (gerbers, layer information, etc.), pin-out, as well as useful information and publications about the devices.
+The latest available information of Zolertia platforms, including datasheet, design files (footprints, libraries, etc.), pin-out, as well as useful information and publications about the devices is available at:
 
-### Datasheets
+[[ Zolertia technical documentation | Zolertia-Technical-documentation ]]
 
-* Zolertia Z1 mote
-* [RE-Mote platform](https://github.com/Zolertia/Resources/wiki/Zolertia-Technical-documentation#the-re-mote-platform-documentation)
-
-### Pin-Out
-
-* Zolertia Z1 mote
-* [RE-Mote platform](https://github.com/Zolertia/Resources/wiki/RE-Mote#re-mote-pin-out)
-
-### Design files
-
-* Zolertia Z1 mote
-* [RE-Mote platform](https://github.com/Zolertia/Resources/wiki/Zolertia-Technical-documentation#the-re-mote-platform-documentation)
-
-### Others
-
-* Publications
-* Link to guides and sites
