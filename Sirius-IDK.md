@@ -47,7 +47,7 @@ This section includes technical documentation such as the datasheet, schematics 
 To do.
 
 ### Other information
-
+[Dali demostration](https://www.youtube.com/watch?v=_ExlKGx7OTU)
 [Get Code](https://github.com/Zolertia/Resources/wiki/Get-the-Code)
 
 [Quickstart Guide](https://github.com/Zolertia/Resources/wiki/Quickstart-Guide)
