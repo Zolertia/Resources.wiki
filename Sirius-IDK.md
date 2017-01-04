@@ -1,18 +1,24 @@
-#Zolertia Sirius IDK platform
-
-Sirius board is a development industrial tool. Designed for lighting or what you want.
+# Zolertia Sirius IDK platform
 
 [![](http://i.imgur.com/i5LPJjy.jpg)](http://i.imgur.com/i5LPJjy.jpg)
 
-This Board has a [Zoul](https://github.com/Zolertia/Resources/wiki/The-Zoul-module) with features but providing the following:
+The Sirius IDK (Industrial Development Kit) has been designed for a wide range of industrial applications, targeting the following verticals:
 
-* Control over 0-10V driver
-* Master/slave [DALI](http://www.dali-ag.org/) device
+* Lighting control
+* Preventive maintenance
+* Remote monitoring and control
+* Wire replacement
+
+This Board has a [Zoul](https://github.com/Zolertia/Resources/wiki/The-Zoul-module) and provides the following features:
+
+* 0-10V driver for dimming control (lighting)
+* Master/slave [DALI](http://www.dali-ag.org/) driver
 * Communication over RS-485
-* Isolated output over photocouple.
-* Relay up 5A/277VAC
-* BLE 4.2 and IEEE 802.15.4 PHY
-* External 4Mbits memory up 104Mbps.
+* Isolated output over photo-couple.
+* Isolated Relay, up to 5A/277VAC
+* Bluetooth Low Energy (BLE 4.2)
+* IEEE 802.15.4 dual band radios (2.4GHz and 868/915MHz)
+* External 4Mbit memory up 104Mbps.
 * Real Time Clock and Calendar with retention
 * On-board CP2104/PIC to flash over USB.
 * [mikroBus](http://www.mikroe.com/mikrobus/) compatible
@@ -22,15 +28,19 @@ This Board has a [Zoul](https://github.com/Zolertia/Resources/wiki/The-Zoul-modu
 The Sirius can be programmed and debugged over JTAG and USB. The board has a CP2104 USB to serial converter with a PIC, it allows to program the CC2538 without having to manually to put the device in bootloader mode.
 
 ## Sirius pin-out
+
 [![](http://i.imgur.com/b6LQag4.jpg)](http://i.imgur.com/b6LQag4.jpg)
 
 ## Sirius on board connectors
-The Zolertia Sirius Platofrm uses the Conexcon [BCEK500V](http://www.conexcon.com/PDF/BRW33.pdf) connector, (JP4 and JP5) this connector supports wire from 12 to 24 AVG.
+
+The Zolertia Sirius IDK uses the [Conexcon BCEK500V](http://www.conexcon.com/PDF/BRW33.pdf) connector, (JP4 and JP5) this connector supports wire from 12 to 24 AVG.
+
 Support for MikroElectronika mikroBUs and their boards.
 
-The Sirius include a RP-SMA for 2.4GHz and SMA for SubGHz both over Zoul and a 2.4Ghz PCB antenna for BLE.
+The Sirius IDK include a RP-SMA for 2.4GHz and SMA for Sub-GHz, and a 2.4Ghz PCB antenna for the BLE interface.
 
 ## Radio features
+
 * ISM 2.4-GHz IEEE 802.15.4 & Zigbee compliant.
 * Bluetooth low energy 4.2 & IEEE 802.15.4 PHY and MAC
 * ISM 868-, 915-, 920-, 950-MHz ISM/SRD Band.
