@@ -1,6 +1,6 @@
 #Zolertia Sirius IDK platform
 
-Sirius board is a development industrial tool. Desgined for ligthing or what you want.
+Sirius board is a development industrial tool. Designed for lighting or what you want.
 
 [![](http://i.imgur.com/i5LPJjy.jpg)](http://i.imgur.com/i5LPJjy.jpg)
 
