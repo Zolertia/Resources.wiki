@@ -40,7 +40,7 @@ The Sirius include a RP-SMA for 2.4GHz and SMA for SubGHz both over Zoul and a 2
 
 ## Technical documentation
 
-This section includes technical documentation such as the datasheet, schematics and others.  Click on the title or [here](https://github.com/Zolertia/Resources/wiki/Zolertia-Technical-documentation#the-re-mote-platform-documentation) to browse the available documents.  If you miss any other document, please drop us an email at <support@zolertia.io>
+This section includes technical documentation such as the datasheet, schematics and others.  Click [here](https://github.com/Zolertia/Resources/wiki/Zolertia-Technical-documentation#the-re-mote-platform-documentation) to browse the available documents.  If you miss any other document, please drop us an email at <support@zolertia.io>
 
 ## Datasheet
 
