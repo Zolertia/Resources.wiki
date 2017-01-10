@@ -145,7 +145,7 @@ The output should be similar to:
 Done
 ````
 
-#### light sensor
+#### Light sensor
 
 To use this command a [light sensor](https://www.seeedstudio.com/Grove-Digital-Light-Sensor-p-1281.html) is required.  As default the sensor is assumed to be connected to `PC2 (SDA)` and `PC3 (SCL)`, check the [Firefly pin-out](https://github.com/Zolertia/Resources/wiki/Firefly#firefly-pin-out) to locate these pins.
 
