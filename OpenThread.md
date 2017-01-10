@@ -126,6 +126,39 @@ Done
 
 The result is `228.0 mV` as the reading has one-digit precision.
 
+#### LEDS
+
+The [[Firefly]] has RGB leds (red, blue and green), you can turn the leds on and off using the CLI.
+
+The command has the following syntax:
+
+````
+leds <color> <state>
+````
+
+Where `color` could be either blue, red or green; and `state` is on or off.
+
+The output should be similar to:
+
+````
+> leds red on
+Done
+````
+
+#### light sensor
+
+To use this command a [light sensor](https://www.seeedstudio.com/Grove-Digital-Light-Sensor-p-1281.html) is required.  As default the sensor is assumed to be connected to `PC2 (SDA)` and `PC3 (SCL)`, check the [Firefly pin-out](https://github.com/Zolertia/Resources/wiki/Firefly#firefly-pin-out) to locate these pins.
+
+You can change the pin configuration at the [following line](https://github.com/Zolertia/openthread/blob/pull/zolertia-firefly/examples/platforms/cc2538/firefly/tsl2x6x.c#L132).
+
+The command to request a light reading is shown below:
+
+````
+> light
+214
+Done
+````
+
 ### Configure the devices and network parameters
 
 For this example you will need at least 2 x `Firefly`.  Flash both devices as shown above and connect over USB.
