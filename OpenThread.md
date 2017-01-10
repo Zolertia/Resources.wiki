@@ -63,7 +63,7 @@ These peripherals and resources has been added to the [CLI example (command line
 
 ## Compile and program a Zolertia Firefly
 
-To compile the `Firefly (CC2538)` example:
+To compile the [[Firefly ]] (CC2538-based)` example:
 
 ````
 ./bootstrap
