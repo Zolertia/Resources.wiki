@@ -38,13 +38,28 @@ git clone --recursive https://github.com/JelmerT/cc2538-bsl
 cd openthread
 ````
 
-The next steps are platform-dependent to the [[Firefly]], if you want to test the OpenThread as it is you can safely omit the following instructions, and jump to the next section.
+The next steps are platform-dependent to the [[Firefly]], if you want to test the OpenThread as it is you can safely omit the following instructions, and [jump to the next section](https://github.com/Zolertia/Resources/wiki/OpenThread#compile-and-program-a-zolertia-firefly).
 
 ````
 git remote add zolertia https://github.com/Zolertia/openthread
 git fetch zolertia
 git checkout pull/zolertia-firefly
 ````
+
+The `pull/zolertia-firefly` branch will add support for the following peripherals:
+
+* [ADC](https://github.com/Zolertia/openthread/blob/pull/zolertia-firefly/examples/platforms/cc2538/adc.c)
+* [I2C](https://github.com/Zolertia/openthread/blob/pull/zolertia-firefly/examples/platforms/cc2538/i2c.c)
+* [GPIO](https://github.com/Zolertia/openthread/blob/pull/zolertia-firefly/examples/platforms/cc2538/gpio.c)
+* [LEDS](https://github.com/Zolertia/openthread/blob/pull/zolertia-firefly/examples/platforms/cc2538/firefly/leds.h)
+
+And the following sensors:
+
+* [Digital Light sensor (TSL2561)](https://github.com/Zolertia/openthread/blob/pull/zolertia-firefly/examples/platforms/cc2538/firefly/tsl2x6x.c)
+
+We will expand this list and add more sensors and actuators.
+
+These peripherals and resources has been added to the [CLI example (command line interface)](https://github.com/Zolertia/openthread/blob/pull/zolertia-firefly/examples/platforms/cc2538/README.md#interact), allowing to control and command the Firefly over command line.
 
 ## Compile and program a Zolertia Firefly
 
@@ -53,10 +68,10 @@ To compile the `Firefly (CC2538)` example:
 ````
 ./bootstrap
 make -f examples/Makefile-cc2538 clean && make -f examples/Makefile-cc2538
-arm-none-eabi-objcopy -O binary output/bin/arm-none-eabi-soc output/bin/arm-none-eabi-soc.bin
+arm-none-eabi-objcopy -O binary output/bin/arm-none-eabi-ot-cli-ftd output/bin/arm-none-eabi-ot-cli-ftd.bin
 ````
 
-To flash the binary to the `RE-Mote`:
+To flash the binary to the `Firefly`:
 
 Connect the `RE-Mote` over a micro-USB cable as shown below.
 
@@ -67,7 +82,7 @@ There's no need to manually unlock the bootloader, the on-board PIC on the `RE-M
 And run the following command:
 
 ````
-python $HOME/cc2538-bsl/cc2538-bsl.py -e -w -v -p /dev/ttyUSB0 -a 0x00200000 output/bin/arm-none-eabi-soc.bin
+python $HOME/cc2538-bsl/cc2538-bsl.py -e -w -v -p /dev/ttyUSB0 -a 0x00200000  output/bin/arm-none-eabi-ot-cli-ftd.bin
 ````
 
 Note the `/dev/ttyUSB0` is the USB port to which the `RE-Mote` is connected, to find out you can run this command:
@@ -83,11 +98,37 @@ The OpenThread CLI exposes configuration and management APIs via a command line 
 
 A comprehensive list of the available commands in available at:
 
-https://github.com/openthread/openthread/blob/master/src/cli/README.md
+https://github.com/Zolertia/openthread/blob/pull/zolertia-firefly/src/cli/README.md
+
+### Firefly custom commands
+
+The following are specific CLI commands implemented for the Firefly in the [pull/zolertia-firefly](https://github.com/Zolertia/openthread/tree/pull/zolertia-firefly) branch:
+
+#### ADC
+
+Retrieve a reading from any of the available ADC channels.  Note: The `ADC0` and `ADC1` channels are reserved for the serial-to-USB communication to the device, thus are restricted and the application will return an error if selected.
+
+The command has the following syntax:
+
+````
+adc <pin>
+````
+
+Whereas `pin` can be any pin from 2 to 7.  See the [Firefly pin-out](https://github.com/Zolertia/Resources/wiki/Firefly#firefly-pin-out) for more information on the location of the pins.
+
+The command will return something as shown below:
+
+````
+> adc 5
+5: 2280
+Done
+````
+
+The result is `228.0 mV` as the reading has one-digit precision.
 
 ### Configure the devices and network parameters
 
-For this example you will need at least two Zolertia `RE-Motes`.  Flash both devices as shown above and connect over USB.
+For this example you will need at least 2 x `Firefly`.  Flash both devices as shown above and connect over USB.
 
 You can use any serial console program like [Putty](https://apps.ubuntu.com/cat/applications/oneiric/putty/) or [Minicom](https://help.ubuntu.com/community/Minicom), using `115200 8/N/1` as configuration.
 
