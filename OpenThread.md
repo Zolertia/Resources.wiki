@@ -6,9 +6,20 @@
 
 > The Thread specification defines an IPv6-based reliable, secure and low-power wireless device-to-device communication protocol for home applications. More information about Thread can be found on threadgroup.org.
 
+The [[Firefly]] platform has been widely used to test and develop with OpenThread, thus although the [[RE-Mote]] is a great choice as well, we focus on the [[Firefly]] as the de-facto choice for OpenThread due to:
+
+* Its simple form factor and more pins available for generic use
+* Dual radio enabled as default with on-board antennas (no need for external ones to start working)
+* Works at 3VDC, it can be powered over 2xAA or 2xAAA batteries, even a coin-cell!
+* The USB-A connector allows to easily plug and play to any host (Raspberry Pi, laptop, etc), event connect multiple devices in a single USB hub to easily deploy a testbed on your own
+
+[![](http://i.imgur.com/k4ckKR0.jpg)](http://i.imgur.com/k4ckKR0.jpg)
+
 ## Install
 
-The [#148 Pull Request](https://github.com/openthread/openthread/pull/148) added support for the CC2538 system-on-chip, the same used in the [[RE-Mote]].  The following instructions assume you are using Linux and alike, in a nutshell we will first clone the OpenThread repository, the toolchain to compile the examples and the necessary scripts to flash the Zolertia RE-Motes.
+The [#148 Pull Request](https://github.com/openthread/openthread/pull/148) added support for the CC2538 system-on-chip, the same used in the [[RE-Mote]] or the [[Firefly]], hurray!
+
+The following instructions assume you are using Linux and alike, in a nutshell we will first clone the OpenThread repository, the toolchain to compile the examples and the necessary scripts to flash the Zolertia RE-Motes.
 
 ````
 sudo apt-get update
@@ -18,22 +29,30 @@ pip install intelhex
 pip install python-magic
 ````
 
-Get the code and configure:
+Get the base code and flash installer:
 
 ````
 cd $HOME
 git clone --recursive https://github.com/openthread/openthread
 git clone --recursive https://github.com/JelmerT/cc2538-bsl
 cd openthread
+````
+
+The next steps are platform-dependent to the [[Firefly]], if you want to test the OpenThread as it is you can safely omit the following instructions, and jump to the next section.
+
+````
+git remote add zolertia https://github.com/Zolertia/openthread
+git fetch zolertia
+git checkout pull/zolertia-firefly
+````
+
+## Compile and program a Zolertia Firefly
+
+To compile the `Firefly (CC2538)` example:
+
+````
 ./bootstrap
-````
-
-## Compile and program a RE-Mote
-
-To compile the `RE-Mote (CC2538)` example:
-
-````
-make -f examples/cc2538/Makefile-cc2538
+make -f examples/Makefile-cc2538 clean && make -f examples/Makefile-cc2538
 arm-none-eabi-objcopy -O binary output/bin/arm-none-eabi-soc output/bin/arm-none-eabi-soc.bin
 ````
 
