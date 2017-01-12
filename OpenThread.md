@@ -187,7 +187,7 @@ channel 26
 
 Read back the `channel` parameter to check it has been set.
 
-Repeat the above for the second `RE-Mote` and also set/read the following parameters in both devices to be used later:
+Repeat the above for the second `Firefly` and also set/read the following parameters in both devices to be used later:
 
 ````
 > extaddr
