@@ -73,11 +73,11 @@ arm-none-eabi-objcopy -O binary output/bin/arm-none-eabi-ot-cli-ftd output/bin/a
 
 To flash the binary to the `Firefly`:
 
-Connect the `Firefly` over a micro-USB cable as shown below.
+Connect the `Firefly` to an USB port:
 
 ![](http://i.imgur.com/FzEvMmO.jpg)
 
-There's no need to manually unlock the bootloader, the on-board PIC on the `RE-Mote` will automatically handle this.
+There's no need to manually unlock the bootloader, the on-board PIC on the `Firefly` will automatically handle this.
 
 And run the following command:
 
@@ -85,7 +85,7 @@ And run the following command:
 python $HOME/cc2538-bsl/cc2538-bsl.py -e -w -v -p /dev/ttyUSB0 -a 0x00200000  output/bin/arm-none-eabi-ot-cli-ftd.bin
 ````
 
-Note the `/dev/ttyUSB0` is the USB port to which the `RE-Mote` is connected, to find out you can run this command:
+Note the `/dev/ttyUSB0` is the USB port to which the `Firefly` is connected, to find out you can run this command:
 
 ````
 dmesg | grep ttyUSB
