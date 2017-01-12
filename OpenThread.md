@@ -73,9 +73,9 @@ arm-none-eabi-objcopy -O binary output/bin/arm-none-eabi-ot-cli-ftd output/bin/a
 
 To flash the binary to the `Firefly`:
 
-Connect the `RE-Mote` over a micro-USB cable as shown below.
+Connect the `Firefly` over a micro-USB cable as shown below.
 
-![](http://i.imgur.com/M1Iz3Kd.jpg)
+![](http://i.imgur.com/FzEvMmO.jpg)
 
 There's no need to manually unlock the bootloader, the on-board PIC on the `RE-Mote` will automatically handle this.
 
