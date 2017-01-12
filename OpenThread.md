@@ -217,7 +217,7 @@ If you want to change the default values such as the channel number or PAN ID, `
 
 ### Create a wireless OpenThread network
 
-We are assuming we have two Zolertia `RE-Motes`, one connected in `/dev/ttyUSB0` and the other in `/dev/ttyUSB1`.  Let us start `OpenThread` by running the `start` command, wait a few seconds and check if we are the network leader using the `state` command.
+We are assuming we have two Zolertia `Fireflies`, one connected in `/dev/ttyUSB0` and the other in `/dev/ttyUSB1`.  Let us start `OpenThread` by running the `start` command, wait a few seconds and check if we are the network leader using the `state` command.
 
 ````
 > start
