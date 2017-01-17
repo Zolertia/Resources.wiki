@@ -1,4 +1,4 @@
-First batch of Fireflys Rev-A2 has a supply issue but can be solved on next production change a component.
+First batch of Fireflys Rev-A2 has a supply issue it's solved on next production changed a component.
 
 This issue is visible when you connect a external devices (sensors, actuators...) the selected component can not supplied enough current.
 
