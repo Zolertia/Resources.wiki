@@ -119,6 +119,45 @@ Server IPv6 addresses:
  0x80e2818: => fe80::212:4b00:60d:b1eb
 ````
 
+We can check the interface being created:
+
+````
+root@zolertia-antares:~# ifconfig
+enp0s17u1u1 Link encap:Ethernet  HWaddr 72:ee:2a:38:ac:c8  
+          inet addr:192.168.1.87  Bcast:192.168.1.255  Mask:255.255.255.0
+          inet6 addr: bbbb::70ee:2aff:fe38:acc8/64 Scope:Global
+          inet6 addr: fe80::70ee:2aff:fe38:acc8/64 Scope:Link
+          UP BROADCAST RUNNING MULTICAST DYNAMIC  MTU:1500  Metric:1
+          RX packets:19910 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:731 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:1779595 (1.6 MiB)  TX bytes:136032 (132.8 KiB)
+
+tun0      Link encap:UNSPEC  HWaddr 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00  
+          inet6 addr: fd00::1/64 Scope:Global
+          UP POINTOPOINT RUNNING NOARP MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:500 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+usb0      Link encap:Ethernet  HWaddr 02:00:86:5f:38:29  
+          inet addr:192.168.2.15  Bcast:192.168.2.255  Mask:255.255.255.0
+          UP BROADCAST MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+wlan0     Link encap:Ethernet  HWaddr 78:4b:87:ac:27:f2  
+          inet6 addr: fe80::7a4b:87ff:feac:27f2/64 Scope:Link
+          UP BROADCAST MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:6 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:0 (0.0 B)  TX bytes:508 (508.0 B)
+````
+
 ### Running Sparrow on a different device
 
 If you only have RE-Motes or Fireflies, you could one as Border Router connected to your laptop, or your favorite embedded device.  Our instructions are based on [Sparrow's Border Router and Serial Radio](https://github.com/sics-iot/sparrow/wiki/Sparrow-Border-Router-and-Serial-Radio) wiki page.
