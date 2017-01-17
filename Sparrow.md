@@ -8,25 +8,45 @@ Sparrow is based on [Contiki OS](http://www.contiki-os.org/) and it is fully ava
 
 The Zolertia's [[Firefly]] and [[RE-Mote]] are widely used in Sparrow and well-supported, most of the examples work out-of-the-box.  Additionally, Zolertia has built [[Antares: a 6LoWPAN outdoor Gateway | Antares-Outdoor-Gateway]], featuring an [Intel Edison](https://software.intel.com/en-us/iot/hardware/edison) module as the embedded heavy-lifter, with a [[Firefly]] used as [Sparrow's serial radio](https://github.com/sics-iot/sparrow/wiki/Sparrow-Border-Router-and-Serial-Radio)
 
-## Installing Sparrow
+## Installing and running Sparrow
 
 There are different recipes to start using Sparrow, depending on your available hardware.  The basic 6LoWPAN architecture requires one device, namely a Border Router, as the device sitting between our 6LoWPAN wireless network and the IPv6/IPv4 network.
 
-* If you are the proud owner or beta-tester of the [[Antares: a 6LoWPAN outdoor Gateway | Antares-Outdoor-Gateway]], you will need to flash the Intel Edison with our stock image.  The installation script to configure your own recipes will be uploaded soon!
-
-* If you only have RE-Motes or Fireflies, you could one as Border Router connected to your laptop, or your favorite embedded device.
-
-### Obtaining the code
-
 ````
-https://github.com/sics-iot/sparrow
+git clone --recursive https://github.com/sics-iot/sparrow
+cd sparrow
 ````
 
-## Running Sparrow
+Now create a Border Router using either a [[Firefly]] or a [[RE-Mote]].
+
+### Running Sparrow in the Antares Outdoor Gateway (Intel Edison inside)
+
+If you are the proud owner or beta-tester of the [[Antares: a 6LoWPAN outdoor Gateway | Antares-Outdoor-Gateway]], you will need to flash the Intel Edison with our stock image.  The installation script to configure your own recipes will be uploaded soon!
+
+[![](http://i.imgur.com/rgSYw3L.jpg)](http://i.imgur.com/rgSYw3L.jpg)
+
+The Antares Gateway is a complete 6LoWPAN base on Linux on Intel Edison embedded system providing the following features:
+
+* High-speed dual core processing unit
+* Integrated dual-band 2.4GHz and 5GHz Wifi* and Bluetooth* low energy
+* Yocto Linux* distribution 
+* 3xUSB PORTS
+* RTC with Supercapacitor retention 
+* External uSD storage 
+
+This devices has a Zolertia [[Firefly]] on board, it provides the next features:
+
+* Direct USB Serial communication with Intel Edison
+* USB powered
+* ISM 2.4GHz IEE 802.15.4 & Zigbee compliant
+* ISM 868-, 915-, 920-, 950-MHz ISM/SRD Band
+* On-board printed PCB sub1GHz antenna, ceramic antenna for 2.4GHz interfaz. Alternatively u.Fl for external outdoor antenna
+
+More information about Antares available at [[wiki page | Antares-Outdoor-Gateway]].
 
 ````
 root@zolertia-antares:/opt/6lowpan/sbin# ./border-router.native-sparrow -s /dev/
-ttyUSB0 aaaa::1/64
+ttyUSB0 fd00::1/64
 
 Contiki-3.x-2920-g0e77504 started with IPV6, RPL
 Network started with ll address 1.2.3.4.5.6.7.8
@@ -58,12 +78,12 @@ Tentative link-local IPv6 address fe80:0000:0000:0000:0302:0304:0506:0708
 2017-01-17 13:21:34.354 [nbr] INFO  -       bootloader:  0  capabilities: 0x000000000
 2017-01-17 13:21:34.356 [udp-cmd] INFO  - Started UDP cmd on port 49111
 2017-01-17 13:21:34.358 [server] INFO  - Started server on port 9999
-2017-01-17 13:21:34.359 [nbr] INFO  - Setting prefix aaaa::1
+2017-01-17 13:21:34.359 [nbr] INFO  - Setting prefix fd00::1
 2017-01-17 13:21:34.372 [enc] INFO  - SR: radio: mode set to 1
 2017-01-17 13:21:42.383 [tun] INFO  - opened tun device ``/dev/tun0''
 
 tun0      Link encap:UNSPEC  HWaddr 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00
-          inet6 addr: aaaa::1/64 Scope:Global
+          inet6 addr: fd00::1/64 Scope:Global
           UP POINTOPOINT RUNNING NOARP MULTICAST  MTU:1500  Metric:1
           RX packets:0 errors:0 dropped:0 overruns:0 frame:0
           TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
@@ -71,6 +91,14 @@ tun0      Link encap:UNSPEC  HWaddr 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00
           RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
 
 Server IPv6 addresses:
- 0x80e27f8: => aaaa::212:4b00:60d:b1eb
+ 0x80e27f8: => fd00::212:4b00:60d:b1eb
  0x80e2818: => fe80::212:4b00:60d:b1eb
 ````
+
+### Running Sparrow on a different device
+
+If you only have RE-Motes or Fireflies, you could one as Border Router connected to your laptop, or your favorite embedded device.  Our instructions are based on [Sparrow's Border Router and Serial Radio](https://github.com/sics-iot/sparrow/wiki/Sparrow-Border-Router-and-Serial-Radio) wiki page.
+
+````
+make IMAGE=1 TARGET=zoul-sparrow BOARD=firefly-reva
+
