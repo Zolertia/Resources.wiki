@@ -17,7 +17,115 @@ git clone --recursive https://github.com/sics-iot/sparrow
 cd sparrow
 ````
 
+The Border Router runs on a host, whereas we need to provide such with a 6LoWPAN wireless interface.  The [[Firefly]] and the [[RE-Mote]] can be connected over USB, and act as a SLIP radio (Serial over IP) to forward messages back and forth.
+
+### Create the Slip Radio device
+
+Our instructions are based on [Sparrow's Border Router and Serial Radio](https://github.com/sics-iot/sparrow/wiki/Sparrow-Border-Router-and-Serial-Radio) wiki page.
+
+````
+make IMAGE=1 TARGET=zoul-sparrow BOARD=firefly-reva
+`````
+
+This will compile an image, the result is as shown:
+
+````
+  CC        instance-radio.c
+  CC        transmit-buffer.c
+  CC        enc-net.c
+  CC        no-framer.c
+  CC        sniffer-rdc.c
+  CC        radio-scan.c
+  LD        serial-radio.elf
+serial-radio.elf  :
+section                           size         addr
+.text                           0xbc81     0x204000
+.socdata                          0x40   0x20000000
+.data                            0x230   0x20000040
+.ARM.exidx                         0x8     0x20feb4
+.bss                            0x32a3   0x20000270
+.free_RAM_for_stack_and_heap    0x4aed   0x20003513
+.comment                          0x6e          0x0
+.ARM.attributes                   0x31          0x0
+.debug_frame                     0x100          0x0
+Total                          0x13e28
+
+../../tools/sparrow/trailertool.py -T 70B3D57D51000004 -V now -I 0 -A 0x00204000 -P 0x0090DA0301010482ULL < serial-radio.bin > zoul-sparrow.1.flash
+rm obj_zoul-sparrow/instance-radio.o obj_zoul-sparrow/enc-net.o obj_zoul-sparrow/transmit-buffer.o obj_zoul-sparrow/startup-gcc.o obj_zoul-sparrow/sniffer-rdc.o serial-radio.co obj_zoul-sparrow/radio-scan.o obj_zoul-sparrow/no-framer.o
+````
+
+Create a rescue image:
+
+````
+$ make rescue-image BOARD=firefly-reva && make upload-rescue-image TARGET=zoul-sparrow BOARD=firefly-reva
+
+(...)
+Creating binary mfg from hex
+Creating cca area (serial bootloader enabled)
+Adding bootloader and padding
+Adding firmware image
+Adding cca
+Created file rescue-firefly-reva.bin
+
+BSL_ADDRESS_ARG=0x00200000
+python ../../contiki/tools/cc2538-bsl/cc2538-bsl.py -e -w -v -p /dev/ttyUSB0  rescue-firefly-reva.bin
+Opening port /dev/ttyUSB0, baud 500000
+Reading data from rescue-firefly-reva.bin
+Firmware file: Raw Binary
+Connecting to target...
+CC2538 PG2.0: 512KB Flash, 32KB SRAM, CCFG at 0x0027FFD4
+Primary IEEE Address: 06:0D:B1:EB:00:12:4B:00
+Erasing 524288 bytes starting at address 0x00200000
+    Erase done
+Writing 524288 bytes starting at address 0x00200000
+Write 16 bytes at 0x0027FFF0F8
+    Write done                                
+Verifying by comparing CRC32 calculations.
+    Verified (match: 0xc9275a15)
+````
+
+We are assuming the [[Firefly]] on this example thus the `BOARD=firefly-reva`, if you are using the [[RE-Mote]] use `BOARD=remote-revb` instead.
+
+And flash over USB:
+
+````
+make serial-radio.upload PORT=/dev/ttyUSB0
+
+(...)
+  CC        serial-radio.c
+  LD        serial-radio.elf
+serial-radio.elf  :
+section             size         addr
+.text             0xbcf1     0x202000
+.socdata            0x40   0x20000000
+.data              0x230   0x20000040
+.ARM.exidx           0x8     0x20df24
+.bss              0x32a3   0x20000270
+.flashcca           0x2c     0x27ffd4
+.comment            0x6e          0x0
+.ARM.attributes     0x31          0x0
+.debug_frame       0x100          0x0
+Total             0xf3d7
+
+Flashing /dev/ttyUSB0
+Opening port /dev/ttyUSB0, baud 460800
+Reading data from serial-radio.bin
+Firmware file: Raw Binary
+Connecting to target...
+CC2538 PG2.0: 512KB Flash, 32KB SRAM, CCFG at 0x0027FFD4
+Primary IEEE Address: 06:0D:B1:EB:00:12:4B:00
+Erasing 524288 bytes starting at address 0x00200000
+    Erase done
+Writing 516096 bytes starting at address 0x00202000
+Write 8 bytes at 0x0027FFF8F00
+    Write done                                
+Verifying by comparing CRC32 calculations.
+    Verified (match: 0xb75e6b8f)
+rm serial-radio.co obj_zoul-sparrow/startup-gcc.o
+````
+
 Now create a Border Router using either a [[Firefly]] or a [[RE-Mote]].
+
 
 ### Running Sparrow in the Antares Outdoor Gateway (Intel Edison inside)
 
@@ -43,6 +151,8 @@ This devices has a Zolertia [[Firefly]] on board, it provides the next features:
 * On-board printed PCB sub1GHz antenna, ceramic antenna for 2.4GHz interfaz. Alternatively u.Fl for external outdoor antenna
 
 More information about Antares available at [[wiki page | Antares-Outdoor-Gateway]].
+
+As done in the previous step, now we should have a [[Firefly]] programmed as Slip Radio.  Connect to the Antares Gateway over USB and continue.
 
 Log over a console terminal or via SSH to Antares.  To access over the Edison serial port, you will need a serial to USB converter, such as [the CP2102 USB 2.0 to TTL UART](https://www.amazon.com/CP2102-UART-6PIN-Serial-Converter/dp/B00CD264HG).  Instructions on how to connect over UART are available at [[Antares Wiki page | Antares-Outdoor-Gateway#communication-with-intel-edison]]
 
@@ -158,108 +268,82 @@ wlan0     Link encap:Ethernet  HWaddr 78:4b:87:ac:27:f2
           RX bytes:0 (0.0 B)  TX bytes:508 (508.0 B)
 ````
 
-### Running Sparrow on a different device
+### Running the Border Router on a different device (embedded or laptop)
 
-If you only have RE-Motes or Fireflies, you could one as Border Router connected to your laptop, or your favorite embedded device.  Our instructions are based on [Sparrow's Border Router and Serial Radio](https://github.com/sics-iot/sparrow/wiki/Sparrow-Border-Router-and-Serial-Radio) wiki page.
+If you only have RE-Motes or Fireflies, you could one as Border Router connected to your laptop, or your favorite embedded device.
 
-````
-make IMAGE=1 TARGET=zoul-sparrow BOARD=firefly-reva
-`````
+Pending to complete!
 
-This will compile an image, the result is as shown:
+### Running the first test
 
-````
-  CC        instance-radio.c
-  CC        transmit-buffer.c
-  CC        enc-net.c
-  CC        no-framer.c
-  CC        sniffer-rdc.c
-  CC        radio-scan.c
-  LD        serial-radio.elf
-serial-radio.elf  :
-section                           size         addr
-.text                           0xbc81     0x204000
-.socdata                          0x40   0x20000000
-.data                            0x230   0x20000040
-.ARM.exidx                         0x8     0x20feb4
-.bss                            0x32a3   0x20000270
-.free_RAM_for_stack_and_heap    0x4aed   0x20003513
-.comment                          0x6e          0x0
-.ARM.attributes                   0x31          0x0
-.debug_frame                     0x100          0x0
-Total                          0x13e28
-
-../../tools/sparrow/trailertool.py -T 70B3D57D51000004 -V now -I 0 -A 0x00204000 -P 0x0090DA0301010482ULL < serial-radio.bin > zoul-sparrow.1.flash
-rm obj_zoul-sparrow/instance-radio.o obj_zoul-sparrow/enc-net.o obj_zoul-sparrow/transmit-buffer.o obj_zoul-sparrow/startup-gcc.o obj_zoul-sparrow/sniffer-rdc.o serial-radio.co obj_zoul-sparrow/radio-scan.o obj_zoul-sparrow/no-framer.o
-````
-
-Create a rescue image:
+Now connect a different [[Firefly]] or [[RE-Mote]] and flash:
 
 ````
-$ make rescue-image BOARD=firefly-reva && make upload-rescue-image TARGET=zoul-sparrow BOARD=firefly-reva
+cd examples/zoul/remote
+make IMAGE=1 && make rescue-image
 
 (...)
+  CC        ../../../dev/cc1200/cc1200-868-fsk-1-2kbps.c
+  CC        ../../../dev/cc1200/cc1200.c
+  CC        ../../../lib/image-trailer/image-trailer.c
+  CC        remote.c
+  LD        remote.elf
+remote.elf  :
+section                           size         addr
+.text                          0x114fc     0x204000
+.socdata                          0x40   0x20000000
+.data                            0x89f   0x20000040
+.ARM.exidx                         0x8     0x215d9c
+.bss                            0x3b67   0x200008e0
+.free_RAM_for_stack_and_heap    0x3bb9   0x20004447
+.comment                          0x6e          0x0
+.ARM.attributes                   0x31          0x0
+.debug_frame                     0x3a4          0x0
+Total                          0x19946
+
 Creating binary mfg from hex
 Creating cca area (serial bootloader enabled)
 Adding bootloader and padding
 Adding firmware image
 Adding cca
-Created file rescue-firefly-reva.bin
+Created file rescue-remote-reva.bin
+````
 
+Connect a [[RE-Mote]] over USB and run:
+
+````
+make upload-rescue-image
+
+(...)
 BSL_ADDRESS_ARG=0x00200000
-python ../../contiki/tools/cc2538-bsl/cc2538-bsl.py -e -w -v -p /dev/ttyUSB0  rescue-firefly-reva.bin
+python ../../../contiki/tools/cc2538-bsl/cc2538-bsl.py -e -w -v -p /dev/ttyUSB0  rescue-remote-reva.bin
 Opening port /dev/ttyUSB0, baud 500000
-Reading data from rescue-firefly-reva.bin
+Reading data from rescue-remote-reva.bin
 Firmware file: Raw Binary
 Connecting to target...
 CC2538 PG2.0: 512KB Flash, 32KB SRAM, CCFG at 0x0027FFD4
-Primary IEEE Address: 06:0D:B1:EB:00:12:4B:00
+Primary IEEE Address: 06:0D:B2:E2:00:12:4B:00
 Erasing 524288 bytes starting at address 0x00200000
     Erase done
 Writing 524288 bytes starting at address 0x00200000
 Write 16 bytes at 0x0027FFF0F8
     Write done                                
 Verifying by comparing CRC32 calculations.
-    Verified (match: 0xc9275a15)
+    Verified (match: 0x4341ad5f)
 ````
 
-We are assuming the [[Firefly]] on this example thus the `BOARD=firefly-reva`, if you are using the [[RE-Mote]] use `BOARD=remote-revb` instead.
-
-And flash over USB:
+At the Border Router we should now see our device in our PAN:
 
 ````
-make serial-radio.upload PORT=/dev/ttyUSB0
-
-(...)
-  CC        serial-radio.c
-  LD        serial-radio.elf
-serial-radio.elf  :
-section             size         addr
-.text             0xbcf1     0x202000
-.socdata            0x40   0x20000000
-.data              0x230   0x20000040
-.ARM.exidx           0x8     0x20df24
-.bss              0x32a3   0x20000270
-.flashcca           0x2c     0x27ffd4
-.comment            0x6e          0x0
-.ARM.attributes     0x31          0x0
-.debug_frame       0x100          0x0
-Total             0xf3d7
-
-
-Flashing /dev/ttyUSB0
-Opening port /dev/ttyUSB0, baud 460800
-Reading data from serial-radio.bin
-Firmware file: Raw Binary
-Connecting to target...
-CC2538 PG2.0: 512KB Flash, 32KB SRAM, CCFG at 0x0027FFD4
-Primary IEEE Address: 06:0D:B1:EB:00:12:4B:00
-Erasing 524288 bytes starting at address 0x00200000
-    Erase done
-Writing 516096 bytes starting at address 0x00202000
-Write 8 bytes at 0x0027FFF8F00
-    Write done                                
-Verifying by comparing CRC32 calculations.
-    Verified (match: 0xb75e6b8f)
-rm serial-radio.co obj_zoul-sparrow/startup-gcc.o
+root@zolertia-antares:~# wget -qO- http://[fd00::212:4b00:60d:b1eb]/r
+fd00::212:4b00:60d:b2e2
+root@zolertia-antares:~# wget -qO- http://[fd00::212:4b00:60d:b1eb]  
+<html><head><title>ContikiRPL</title></head><body>
+Neighbors<pre>
+fe80::212:4b00:60d:b2e2
+</pre>
+Routes<pre>
+fd00::212:4b00:60d:b2e2/128 (via fe80::212:4b00:60d:b2e2) 29:57s
+</pre>
+</body></html>
 ````
