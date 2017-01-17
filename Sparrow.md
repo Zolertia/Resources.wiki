@@ -188,5 +188,38 @@ We are assuming the [[Firefly]] on this example thus the `BOARD=firefly-reva`, i
 And flash over USB:
 
 ````
+make serial-radio.upload PORT=/dev/ttyUSB0
 
+(...)
+  CC        serial-radio.c
+  LD        serial-radio.elf
+serial-radio.elf  :
+section             size         addr
+.text             0xbcf1     0x202000
+.socdata            0x40   0x20000000
+.data              0x230   0x20000040
+.ARM.exidx           0x8     0x20df24
+.bss              0x32a3   0x20000270
+.flashcca           0x2c     0x27ffd4
+.comment            0x6e          0x0
+.ARM.attributes     0x31          0x0
+.debug_frame       0x100          0x0
+Total             0xf3d7
+
+
+Flashing /dev/ttyUSB0
+Opening port /dev/ttyUSB0, baud 460800
+Reading data from serial-radio.bin
+Firmware file: Raw Binary
+Connecting to target...
+CC2538 PG2.0: 512KB Flash, 32KB SRAM, CCFG at 0x0027FFD4
+Primary IEEE Address: 06:0D:B1:EB:00:12:4B:00
+Erasing 524288 bytes starting at address 0x00200000
+    Erase done
+Writing 516096 bytes starting at address 0x00202000
+Write 8 bytes at 0x0027FFF8F00
+    Write done                                
+Verifying by comparing CRC32 calculations.
+    Verified (match: 0xb75e6b8f)
+rm serial-radio.co obj_zoul-sparrow/startup-gcc.o
 ````
