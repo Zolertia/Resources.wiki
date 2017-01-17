@@ -6,11 +6,15 @@
 
 Sparrow is based on [Contiki OS](http://www.contiki-os.org/) and it is fully available in its own [Sparrow Repository](https://github.com/sics-iot/sparrow).  Intel, SICS and Yanzi are the main supporters of Sparrow.
 
-The Zolertia's [[Firefly]] and [[RE-Mote]] are widely used in Sparrow and well-supported, most of the examples work out-of-the-box.  Additionally, Zolertia has built [[Orion: a 6LoWPAN outdoor Gateway | Antares-Outdoor-Gateway]], featuring an [Intel Edison](https://software.intel.com/en-us/iot/hardware/edison) module as the embedded heavy-lifter, with a [[Firefly]] used as [Sparrow's serial radio](https://github.com/sics-iot/sparrow/wiki/Sparrow-Border-Router-and-Serial-Radio)
+The Zolertia's [[Firefly]] and [[RE-Mote]] are widely used in Sparrow and well-supported, most of the examples work out-of-the-box.  Additionally, Zolertia has built [[Antares: a 6LoWPAN outdoor Gateway | Antares-Outdoor-Gateway]], featuring an [Intel Edison](https://software.intel.com/en-us/iot/hardware/edison) module as the embedded heavy-lifter, with a [[Firefly]] used as [Sparrow's serial radio](https://github.com/sics-iot/sparrow/wiki/Sparrow-Border-Router-and-Serial-Radio)
 
 ## Installing Sparrow
 
+There are different recipes to start using Sparrow, depending on your available hardware.  The basic 6LoWPAN architecture requires one device, namely a Border Router, as the device sitting between our 6LoWPAN wireless network and the IPv6/IPv4 network.
 
+* If you are the proud owner or beta-tester of the [[Antares: a 6LoWPAN outdoor Gateway | Antares-Outdoor-Gateway]], you will need to flash the Intel Edison with our stock image.  The installation script to configure your own recipes will be uploaded soon!
+
+* If you only have RE-Motes or Fireflies, you could one as Border Router connected to your laptop, or your favorite embedded device.
 
 ### Obtaining the code
 
