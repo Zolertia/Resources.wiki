@@ -51,6 +51,7 @@ Log over a console terminal or via SSH to Antares.  To access over the Edison se
 Connect to the Antares as follows:
 
 [![](http://i.imgur.com/Ne89PSC.jpg?1)](http://i.imgur.com/Ne89PSC.jpg?1)
+
 | Antares JP10 | CP2104|
 | :------- | :--------: |
  GND | GND 
