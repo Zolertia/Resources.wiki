@@ -21,6 +21,7 @@
 
 - [[MQTT client (IBM Bluemix, Relayr.io, The Things.io, Ubidots) | MQTT-client]]
 - [[Test OpenThread | OpenThread]]
+- [[Sparrow Framework | Sparrow ]]
 
 ## External applications
 
