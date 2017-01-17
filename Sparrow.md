@@ -44,6 +44,17 @@ This devices has a Zolertia [[Firefly]] on board, it provides the next features:
 
 More information about Antares available at [[wiki page | Antares-Outdoor-Gateway]].
 
+Log over a console terminal or via SSH to Antares.  To access over the Edison serial port, you will need a serial to USB converter, such as [the CP2102 USB 2.0 to TTL UART](https://www.amazon.com/CP2102-UART-6PIN-Serial-Converter/dp/B00CD264HG).  Instructions on how to connect over UART are available at [[Antares Wiki page | Antares-Outdoor-Gateway#communication-with-intel-edison]]
+
+[![](https://images-na.ssl-images-amazon.com/images/I/41bKhPHFi4L._SY355_.jpg)](https://images-na.ssl-images-amazon.com/images/I/41bKhPHFi4L._SY355_.jpg)
+
+````
+# dmesg | grep ttyUSB
+[ 4536.984588] usb 1-1.3: cp210x converter now attached to ttyUSB0
+````
+
+And start the Border Router as follows:
+
 ````
 root@zolertia-antares:/opt/6lowpan/sbin# ./border-router.native-sparrow -s /dev/
 ttyUSB0 fd00::1/64
