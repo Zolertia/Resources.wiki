@@ -51,11 +51,15 @@ Log over a console terminal or via SSH to Antares.  To access over the Edison se
 Connect to the Antares as follows:
 
 [![](http://i.imgur.com/Ne89PSC.jpg?1)](http://i.imgur.com/Ne89PSC.jpg?1)
+
 | Antares JP10 | CP2104|
 | :------- | :--------: |
  GND | GND 
  TXD | RXD 
  RXD | TXD 
+***
+
+And enter the credentials: default are `root` as user
 
 ````
 # dmesg | grep ttyUSB
@@ -121,4 +125,33 @@ If you only have RE-Motes or Fireflies, you could one as Border Router connected
 
 ````
 make IMAGE=1 TARGET=zoul-sparrow BOARD=firefly-reva
+`````
+
+This will compile an image, the result is as shown:
+
+````
+  CC        instance-radio.c
+  CC        transmit-buffer.c
+  CC        enc-net.c
+  CC        no-framer.c
+  CC        sniffer-rdc.c
+  CC        radio-scan.c
+  LD        serial-radio.elf
+serial-radio.elf  :
+section                           size         addr
+.text                           0xbc81     0x204000
+.socdata                          0x40   0x20000000
+.data                            0x230   0x20000040
+.ARM.exidx                         0x8     0x20feb4
+.bss                            0x32a3   0x20000270
+.free_RAM_for_stack_and_heap    0x4aed   0x20003513
+.comment                          0x6e          0x0
+.ARM.attributes                   0x31          0x0
+.debug_frame                     0x100          0x0
+Total                          0x13e28
+
+
+../../tools/sparrow/trailertool.py -T 70B3D57D51000004 -V now -I 0 -A 0x00204000 -P 0x0090DA0301010482ULL < serial-radio.bin > zoul-sparrow.1.flash
+rm obj_zoul-sparrow/instance-radio.o obj_zoul-sparrow/enc-net.o obj_zoul-sparrow/transmit-buffer.o obj_zoul-sparrow/startup-gcc.o obj_zoul-sparrow/sniffer-rdc.o serial-radio.co obj_zoul-sparrow/radio-scan.o obj_zoul-sparrow/no-framer.o
+````
 
