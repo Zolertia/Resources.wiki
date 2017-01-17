@@ -48,6 +48,15 @@ Log over a console terminal or via SSH to Antares.  To access over the Edison se
 
 [![](https://images-na.ssl-images-amazon.com/images/I/41bKhPHFi4L._SY355_.jpg)](https://images-na.ssl-images-amazon.com/images/I/41bKhPHFi4L._SY355_.jpg)
 
+Connect to the Antares as follows:
+
+[![](http://i.imgur.com/Ne89PSC.jpg?1)](http://i.imgur.com/Ne89PSC.jpg?1)
+| Antares JP10 | CP2104|
+| :------- | :--------: |
+ GND | GND 
+ TXD | RXD 
+ RXD | TXD 
+
 ````
 # dmesg | grep ttyUSB
 [ 4536.984588] usb 1-1.3: cp210x converter now attached to ttyUSB0
