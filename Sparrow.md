@@ -1,0 +1,72 @@
+# Sparrow Application Layer and tools
+
+> Sparrow is communicating on top of IPv6/UDP and defines an encapsulation format (called encap) that encapsulates different types of payload. The most important payload is the TLV payload. This is used for all of the application data to and from IoT devices running Sparrow. TLVs consist of type, length and values and are fairly similar to OMA TLVs used in OMA LWM2M.
+
+> The application layer also defines an object model where each IoT device can present a number of object instances at runtime. There is a discovery procedure to discover the number of objects that any IoT device implements and their type. All Sparrow devices have instance 0 which is a management and discovery instance. Instance 0 includes one variable that describes the number of instances available on this device and knowing the instance count, all other instances can be discovered (e.g. read out type of object and other parameters).
+
+Sparrow is based on [Contiki OS](http://www.contiki-os.org/) and it is fully available in its own [Sparrow Repository](https://github.com/sics-iot/sparrow).  Intel, SICS and Yanzi are the main supporters of Sparrow.
+
+The Zolertia's [[Firefly]] and [[RE-Mote]] are widely used in Sparrow and well-supported, most of the examples work out-of-the-box.  Additionally, Zolertia has built [[Orion: a 6LoWPAN outdoor Gateway | Antares-Outdoor-Gateway]], featuring an [Intel Edison](https://software.intel.com/en-us/iot/hardware/edison) module as the embedded heavy-lifter, with a [[Firefly]] used as [Sparrow's serial radio](https://github.com/sics-iot/sparrow/wiki/Sparrow-Border-Router-and-Serial-Radio)
+
+## Installing Sparrow
+
+
+
+### Obtaining the code
+
+````
+https://github.com/sics-iot/sparrow
+````
+
+## Running Sparrow
+
+````
+root@zolertia-antares:/opt/6lowpan/sbin# ./border-router.native-sparrow -s /dev/
+ttyUSB0 aaaa::1/64
+
+Contiki-3.x-2920-g0e77504 started with IPV6, RPL
+Network started with ll address 1.2.3.4.5.6.7.8
+MAC nullmac RDC br-rdc NETWORK sicslowpan
+Tentative link-local IPv6 address fe80:0000:0000:0000:0302:0304:0506:0708
+2017-01-17 13:21:33.301 [nbr] INFO  - RPL-Border router started
+2017-01-17 13:21:33.301 [watchdog] INFO  - Watchdog started!
+2017-01-17 13:21:33.305 [enc] INFO  - ******** started on ``/dev/ttyUSB0''
+2017-01-17 13:21:33.349 [ctrl] INFO  - Started control UDP on port 47000
+2017-01-17 13:21:33.350 [nbr] INFO  - Border router:
+2017-01-17 13:21:33.350 [nbr] INFO  -   sw revision: Sparrow_v2.0-NBR-baselineM
+2017-01-17 13:21:33.351 [nbr] INFO  -   Compiled at: Tue Jan 17 08:42:26 GMT 2017
+2017-01-17 13:21:33.351 [nbr] INFO  -   System clock: clock_gettime()
+2017-01-17 13:21:33.351 [nbr] INFO  - Network Configuration:
+  2500 routes
+  1000 neighbors
+  2 default routers
+  3 prefixes
+  3 unicast addresses
+  5 multicast addresses
+  2 anycast addresses
+  3600 seconds ND6 reachable
+  30 default lifetime units, 60 seconds per unit, for RPL
+2017-01-17 13:21:33.363 [enc] INFO  - SR: Packet input failed: -2 (len:7)
+2017-01-17 13:21:33.365 [enc] INFO  - SR: Got BR API version:3
+2017-01-17 13:21:33.366 [br-cmd] INFO  - Radio protocol version: 3
+2017-01-17 13:21:33.394 [udp-cmd] ERROR - radio did not give any chassis capabilities (9)
+2017-01-17 13:21:34.352 [nbr] INFO  - Radio sw revision: 3ab78ca1453d
+2017-01-17 13:21:34.354 [nbr] INFO  -       bootloader:  0  capabilities: 0x000000000
+2017-01-17 13:21:34.356 [udp-cmd] INFO  - Started UDP cmd on port 49111
+2017-01-17 13:21:34.358 [server] INFO  - Started server on port 9999
+2017-01-17 13:21:34.359 [nbr] INFO  - Setting prefix aaaa::1
+2017-01-17 13:21:34.372 [enc] INFO  - SR: radio: mode set to 1
+2017-01-17 13:21:42.383 [tun] INFO  - opened tun device ``/dev/tun0''
+
+tun0      Link encap:UNSPEC  HWaddr 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00
+          inet6 addr: aaaa::1/64 Scope:Global
+          UP POINTOPOINT RUNNING NOARP MULTICAST  MTU:1500  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:500
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+Server IPv6 addresses:
+ 0x80e27f8: => aaaa::212:4b00:60d:b1eb
+ 0x80e2818: => fe80::212:4b00:60d:b1eb
+````
