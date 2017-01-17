@@ -51,7 +51,6 @@ Log over a console terminal or via SSH to Antares.  To access over the Edison se
 Connect to the Antares as follows:
 
 [![](http://i.imgur.com/Ne89PSC.jpg?1)](http://i.imgur.com/Ne89PSC.jpg?1)
-
 | Antares JP10 | CP2104|
 | :------- | :--------: |
  GND | GND 
@@ -59,7 +58,7 @@ Connect to the Antares as follows:
  RXD | TXD 
 ***
 
-And enter the credentials: default are `root` as user
+And enter the credentials: default are `root` as user, the password should be `zolertia` (but you are prompted to change this)
 
 ````
 # dmesg | grep ttyUSB
@@ -150,8 +149,44 @@ section                           size         addr
 .debug_frame                     0x100          0x0
 Total                          0x13e28
 
-
 ../../tools/sparrow/trailertool.py -T 70B3D57D51000004 -V now -I 0 -A 0x00204000 -P 0x0090DA0301010482ULL < serial-radio.bin > zoul-sparrow.1.flash
 rm obj_zoul-sparrow/instance-radio.o obj_zoul-sparrow/enc-net.o obj_zoul-sparrow/transmit-buffer.o obj_zoul-sparrow/startup-gcc.o obj_zoul-sparrow/sniffer-rdc.o serial-radio.co obj_zoul-sparrow/radio-scan.o obj_zoul-sparrow/no-framer.o
 ````
 
+Create a rescue image:
+
+````
+$ make rescue-image BOARD=firefly-reva && make upload-rescue-image TARGET=zoul-sparrow BOARD=firefly-reva
+
+(...)
+Creating binary mfg from hex
+Creating cca area (serial bootloader enabled)
+Adding bootloader and padding
+Adding firmware image
+Adding cca
+Created file rescue-firefly-reva.bin
+
+BSL_ADDRESS_ARG=0x00200000
+python ../../contiki/tools/cc2538-bsl/cc2538-bsl.py -e -w -v -p /dev/ttyUSB0  rescue-firefly-reva.bin
+Opening port /dev/ttyUSB0, baud 500000
+Reading data from rescue-firefly-reva.bin
+Firmware file: Raw Binary
+Connecting to target...
+CC2538 PG2.0: 512KB Flash, 32KB SRAM, CCFG at 0x0027FFD4
+Primary IEEE Address: 06:0D:B1:EB:00:12:4B:00
+Erasing 524288 bytes starting at address 0x00200000
+    Erase done
+Writing 524288 bytes starting at address 0x00200000
+Write 16 bytes at 0x0027FFF0F8
+    Write done                                
+Verifying by comparing CRC32 calculations.
+    Verified (match: 0xc9275a15)
+````
+
+We are assuming the [[Firefly]] on this example thus the `BOARD=firefly-reva`, if you are using the [[RE-Mote]] use `BOARD=remote-revb` instead.
+
+And flash over USB:
+
+````
+
+````
