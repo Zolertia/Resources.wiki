@@ -3,7 +3,7 @@
 
 [![](http://i.imgur.com/rgSYw3L.jpg)](http://i.imgur.com/rgSYw3L.jpg)
 
-The Antares Gateway is a complete 6LowPan base on Linux on Intel Edison embedded system providing the following features:
+The Antares Gateway is a complete 6LoWPAN base on Linux on Intel Edison embedded system providing the following features:
 
 * High-speed dual core processing unit
 * Integrated dual-band 2.4GHz and 5GHz Wifi* and Bluetooth* low energy
