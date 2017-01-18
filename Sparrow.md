@@ -526,6 +526,14 @@ WS Server state initialized.
 Device server started at [fd00::1]:4444
 ````
 
-Open the browser:
+Open the browser with the Antares URL and the port `8000` as shown in the screenshot below.  The Border Router's web service will be loaded.  Our previous [[RE-Mote]] device used in the last section is shown in our network:
 
 [![](http://i.imgur.com/brwikPD.png)](http://i.imgur.com/brwikPD.png)
+
+The `Network Topology` tab shows how the tree-based topology of our PAN:
+
+[![](http://i.imgur.com/7xdUrxD.png)](http://i.imgur.com/7xdUrxD.png)
+
+The `BR and Serial Radio` tab has more information about the Border Router and our network, with some sweet features already built-in for our testing and administration pleasure:
+
+[![](http://i.imgur.com/Xjl4dhn.png)](http://i.imgur.com/Xjl4dhn.png)
