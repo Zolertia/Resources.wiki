@@ -216,7 +216,7 @@ Server IPv6 addresses:
 We can check the interface being created:
 
 ````
-root@zolertia-antares:~# ifconfig
+# ifconfig
 enp0s17u1u1 Link encap:Ethernet  HWaddr 72:ee:2a:38:ac:c8  
           inet addr:192.168.1.87  Bcast:192.168.1.255  Mask:255.255.255.0
           inet6 addr: bbbb::70ee:2aff:fe38:acc8/64 Scope:Global
@@ -252,11 +252,106 @@ wlan0     Link encap:Ethernet  HWaddr 78:4b:87:ac:27:f2
           RX bytes:0 (0.0 B)  TX bytes:508 (508.0 B)
 ````
 
+The next step is to configure RADVD to advertise our IPv6 network in the LAN, this is not mandatory but it is fun :-)
+
+First create a static IPv6 address on the preferred IP interface, I'm assuming the Antares is connected over Ethernet.
+
+````
+connmanctl services                    
+*AO Wired                ethernet_72ee2a38acc8_cable
+````
+
+The `ethernet_72ee2a38acc8_cable` is my Ethernet connection, to configure:
+
+````
+# connmanctl config ethernet_72ee2a38acc8_cable --ipv6 manual baba::100 64
+````
+
+We can check out `connman` configuration:
+
+````
+# cat /var/lib/connman/ethernet_72ee2a38acc8gs ble/setting
+[ethernet_72ee2a38acc8_cable]
+Name=Wired
+AutoConnect=true
+Modified=2017-01-18T12:04:44.573520Z
+IPv4.method=dhcp
+IPv4.DHCP.LastAddress=192.168.1.87
+IPv6.method=manual
+IPv6.privacy=disabled
+IPv6.netmask_prefixlen=64
+IPv6.local_address=baba::100
+````
+
+This will create a `baba:100/64` address:
+
+````
+# ifconfig
+enp0s17u1u1 Link encap:Ethernet  HWaddr 72:ee:2a:38:ac:c8  
+          inet addr:192.168.1.87  Bcast:192.168.1.255  Mask:255.255.255.0
+          inet6 addr: baba::100/64 Scope:Global
+          inet6 addr: fe80::70ee:2aff:fe38:acc8/64 Scope:Link
+          UP BROADCAST RUNNING MULTICAST DYNAMIC  MTU:1500  Metric:1
+          RX packets:6480 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:2694 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:547882 (535.0 KiB)  TX bytes:345664 (337.5 KiB)
+````
+
+Enable the IPv6 forwarding:
+
+````
+# sysctl -w net.ipv6.conf.all.forwarding=1
+net.ipv6.conf.all.forwarding = 1
+````
+
+And create a configuration file for RADVD if it doesn't exists:
+
+````
+cat /etc/radvd.conf 
+interface enp0s17u1u1
+{
+    AdvSendAdvert on;
+    prefix baba::/64
+    {
+        AdvOnLink on;
+        AdvAutonomous on;
+    };
+
+    route fd00::/64
+    {
+    };
+};
+````
+
+And start RADVD:
+
+````
+radvd
+````
+
+If everything goes OK you should see the Ethernet interface being auto-configured with the given `baba::` prefix as shown next:
+
+````
+enp0s17u1u1 Link encap:Ethernet  HWaddr 72:ee:2a:38:ac:c8  
+          inet addr:192.168.1.87  Bcast:192.168.1.255  Mask:255.255.255.0
+          inet6 addr: bbbb::70ee:2aff:fe38:acc8/64 Scope:Global
+          ***inet6 addr: baba::70ee:2aff:fe38:acc8/64 Scope:Global***
+          inet6 addr: baba::100/64 Scope:Global
+          inet6 addr: fe80::70ee:2aff:fe38:acc8/64 Scope:Link
+          UP BROADCAST RUNNING MULTICAST DYNAMIC  MTU:1500  Metric:1
+          RX packets:910 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:643 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:86629 (84.5 KiB)  TX bytes:96315 (94.0 KiB)
+````
+
 ### Running the Border Router on a different device (embedded or laptop)
 
 If you only have RE-Motes or Fireflies, you could one as Border Router connected to your laptop, or your favorite embedded device.
 
 Pending to complete!
+
 
 ### Running the first test
 
@@ -331,3 +426,4 @@ fd00::212:4b00:60d:b2e2/128 (via fe80::212:4b00:60d:b2e2) 29:57s
 </pre>
 </body></html>
 ````
+
