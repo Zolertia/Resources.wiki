@@ -23,8 +23,14 @@ The Border Router runs on a host, whereas we need to provide such with a 6LoWPAN
 
 Our instructions are based on [Sparrow's Border Router and Serial Radio](https://github.com/sics-iot/sparrow/wiki/Sparrow-Border-Router-and-Serial-Radio) wiki page.
 
+On the next sections we will compile the Slip Radio application and the rescue image for OTAP (Over the air programming), bundled into a single binary to be programmed to our device.  The following steps assume using a [[Firefly]], but you may also use the [[RE-Mote]].
+
+
+#### Compiling the Slip Radio image
+
 ````
-make IMAGE=1 TARGET=zoul-sparrow BOARD=firefly-reva
+cd products/sparrow-serial-radio
+make images TARGET=zoul-sparrow BOARD=firefly-reva
 `````
 
 This will compile an image, the result is as shown:
@@ -50,14 +56,23 @@ section                           size         addr
 .debug_frame                     0x100          0x0
 Total                          0x13e28
 
-../../tools/sparrow/trailertool.py -T 70B3D57D51000004 -V now -I 0 -A 0x00204000 -P 0x0090DA0301010482ULL < serial-radio.bin > zoul-sparrow.1.flash
-rm obj_zoul-sparrow/instance-radio.o obj_zoul-sparrow/enc-net.o obj_zoul-sparrow/transmit-buffer.o obj_zoul-sparrow/startup-gcc.o obj_zoul-sparrow/sniffer-rdc.o serial-radio.co obj_zoul-sparrow/radio-scan.o obj_zoul-sparrow/no-framer.o
+../../tools/sparrow/trailertool.py -T 70B3D57D51000004 -V now -I 0 -A 0x00242000 -P 0x0090DA0301010482ULL < serial-radio.bin > zoul-sparrow.2.flash
+rm serial-radio.co obj_zoul-sparrow/startup-gcc.o
+Creating image archive for serial-radio.images INC=0
 ````
 
-Create a rescue image:
+The next step is to create a rescue image.
+
+#### Create a rescue image
+
+The rescue image is a piece of firmware that allows the device to be programmed remotely over the wireless network, this Over the Air Programming (OTAP) is highly desirable to update and fix deployed devices in the field, without having to physically access the devices and program over USB, specially in cases the devices are hard-to-reach (i.e mounted in a light street pole) and maintenance costs are required to be kept to a minimum.
+
+Each device split its flash into two separate images, and the currently running image is used to flash the other image.
+
+The following command `make rescue-image` will prepare the Slip Radio image for OTAP, and then with `make upload-rescue-image` the final image will be flashed to the [[Firefly]]:
 
 ````
-$ make rescue-image BOARD=firefly-reva && make upload-rescue-image TARGET=zoul-sparrow BOARD=firefly-reva
+$ make rescue-image TARGET=zoul-sparrow BOARD=firefly-reva && make upload-rescue-image TARGET=zoul-sparrow BOARD=firefly-reva
 
 (...)
 Creating binary mfg from hex
@@ -86,42 +101,11 @@ Verifying by comparing CRC32 calculations.
 
 We are assuming the [[Firefly]] on this example thus the `BOARD=firefly-reva`, if you are using the [[RE-Mote]] use `BOARD=remote-revb` instead.
 
-And flash over USB:
+If you try to create the `rescue-image` before having the slip-radio compiled the following error will be thrown:
 
 ````
-make serial-radio.upload PORT=/dev/ttyUSB0
-
-(...)
-  CC        serial-radio.c
-  LD        serial-radio.elf
-serial-radio.elf  :
-section             size         addr
-.text             0xbcf1     0x202000
-.socdata            0x40   0x20000000
-.data              0x230   0x20000040
-.ARM.exidx           0x8     0x20df24
-.bss              0x32a3   0x20000270
-.flashcca           0x2c     0x27ffd4
-.comment            0x6e          0x0
-.ARM.attributes     0x31          0x0
-.debug_frame       0x100          0x0
-Total             0xf3d7
-
-Flashing /dev/ttyUSB0
-Opening port /dev/ttyUSB0, baud 460800
-Reading data from serial-radio.bin
-Firmware file: Raw Binary
-Connecting to target...
-CC2538 PG2.0: 512KB Flash, 32KB SRAM, CCFG at 0x0027FFD4
-Primary IEEE Address: 06:0D:B1:EB:00:12:4B:00
-Erasing 524288 bytes starting at address 0x00200000
-    Erase done
-Writing 516096 bytes starting at address 0x00202000
-Write 8 bytes at 0x0027FFF8F00
-    Write done                                
-Verifying by comparing CRC32 calculations.
-    Verified (match: 0xb75e6b8f)
-rm serial-radio.co obj_zoul-sparrow/startup-gcc.o
+make rescue-image
+make: *** No rule to make target `zoul-sparrow.1.flash', needed by `rescue-image'.  Stop.
 ````
 
 Now create a Border Router using either a [[Firefly]] or a [[RE-Mote]].
