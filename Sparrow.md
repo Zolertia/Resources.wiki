@@ -553,3 +553,37 @@ In this tab you are able to:
 An example of the sniffer is shown below:
 
 [![](http://i.imgur.com/ys1ePmQ.png)](http://i.imgur.com/ys1ePmQ.png)
+
+
+### Flashing a device wirelessly over OTAP
+
+Now that we have our network up and running, let's test programming a device remotely using Sparrow's over-the-air programming.  The upload of a new image use the Array TLV's described in the Encap and TLV page on [Sparrow's wiki](https://github.com/sics-iot/sparrow/wiki/Sparrow-OTA).
+
+Go to our previous example and increment the image number:
+
+````
+cd examples/zoul/remote
+make images INC=2
+````
+
+And run the tool to upload remotely using the target device address:
+
+````
+# make upload-fast DST=fd00::212:4b00:60d:b2e2
+../../../tools/sparrow/tlvupgrade.py -b 512 -i zoul-sparrow-firmware.jar -v -a fd00::212:4b00:60d:b2e2
+---- Upgrading ----
+Product label: Zolertia RE-Mote revision A  type: 70b3d57d53000001 instances: 6
+Booted at: 2017-01-18 16:35:07 - 12 min 5 sec 419 msec
+Instance 1: type: 0090da0303010010   Primary firmware
+	Version:    0090da028fc23140    untagged-20170117 inc: 0
+	Image Type: 70b3d57d51000001    Status: active
+Instance 2: type: 0090da0303010010   Backup firmware
+	Version:    0000000000000000    0.0.0branch inc: 0
+	Image Type: 70b3d57d51000001    Status: erased
+Upgrading instance 2 Backup firmware with image zoul-sparrow.2.flash  (73164 bytes)
+Got 143 segments.
+ Upgrading  142 2 460  at  72704 
+New image OK. Rebooting to new image.
+````
+
+Note this command was executed in a different device than the Antares, a laptop in the same LAN network.  As the RADVD advertises the network prefix, other hosts can auto-configure its IPv6 address and learn how to reach the Antares Gateway, and its wireless 6LoWPAN network.
