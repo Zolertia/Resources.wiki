@@ -8,6 +8,10 @@ Sparrow is based on [Contiki OS](http://www.contiki-os.org/) and it is fully ava
 
 The Zolertia's [[Firefly]] and [[RE-Mote]] are widely used in Sparrow and well-supported, most of the examples work out-of-the-box.  Additionally, Zolertia has built [[Antares: a 6LoWPAN outdoor Gateway | Antares-Outdoor-Gateway]], featuring an [Intel Edison](https://software.intel.com/en-us/iot/hardware/edison) module as the embedded heavy-lifter, with a [[Firefly]] used as [Sparrow's serial radio](https://github.com/sics-iot/sparrow/wiki/Sparrow-Border-Router-and-Serial-Radio)
 
+The following sections are available:
+
+* [[Sparrow#Installing and running Sparrow]]
+
 ## Installing and running Sparrow
 
 There are different recipes to start using Sparrow, depending on your available hardware.  The basic 6LoWPAN architecture requires one device, namely a Border Router, as the device sitting between our 6LoWPAN wireless network and the IPv6/IPv4 network.
@@ -555,7 +559,7 @@ An example of the sniffer is shown below:
 [![](http://i.imgur.com/ys1ePmQ.png)](http://i.imgur.com/ys1ePmQ.png)
 
 
-### Flashing a device wirelessly over OTAP
+### Flashing a device wirelessly with OTAP
 
 Now that we have our network up and running, let's test programming a device remotely using Sparrow's over-the-air programming.  The upload of a new image use the Array TLV's described in the Encap and TLV page on [Sparrow's wiki](https://github.com/sics-iot/sparrow/wiki/Sparrow-OTA).
 
