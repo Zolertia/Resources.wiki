@@ -530,6 +530,10 @@ Open the browser with the Antares URL and the port `8000` as shown in the screen
 
 [![](http://i.imgur.com/brwikPD.png)](http://i.imgur.com/brwikPD.png)
 
+We can ping the devices from the Web Server interface:
+
+[![](http://i.imgur.com/0hpeLEM.png)](http://i.imgur.com/0hpeLEM.png)
+
 The `Network Topology` tab shows how the tree-based topology of our PAN:
 
 [![](http://i.imgur.com/7xdUrxD.png)](http://i.imgur.com/7xdUrxD.png)
@@ -537,3 +541,15 @@ The `Network Topology` tab shows how the tree-based topology of our PAN:
 The `BR and Serial Radio` tab has more information about the Border Router and our network, with some sweet features already built-in for our testing and administration pleasure:
 
 [![](http://i.imgur.com/Xjl4dhn.png)](http://i.imgur.com/Xjl4dhn.png)
+
+In this tab you are able to:
+
+* Ping the Border Router
+* Change the channel and PAN ID of the network
+* Trigger Global network repairs
+* Sniff the wireless channel
+* Scan the wireless media energy level (RSSI)
+
+An example of the sniffer is shown below:
+
+[![](http://i.imgur.com/ys1ePmQ.png)](http://i.imgur.com/ys1ePmQ.png)
