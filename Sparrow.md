@@ -10,7 +10,9 @@ The Zolertia's [[Firefly]] and [[RE-Mote]] are widely used in Sparrow and well-s
 
 The following sections are available:
 
-* [[Installing and running Sparrow | Sparrow#Installing and running Sparrow]]
+* [[Installing and running Sparrow | Sparrow#installing-and-running-sparrow]]
+* [[Create the Slip Radio device | Sparrow#create-the-slip-radio-device]]
+* [[Running Sparrow in the Antares Outdoor Gateway (Intel Edison inside) | #Sparrow#unning-sparrow-in-the-antares-outdoor-gateway-(Intel-edison-inside)]]
 
 ## Installing and running Sparrow
 
