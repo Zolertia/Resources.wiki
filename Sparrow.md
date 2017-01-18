@@ -305,6 +305,12 @@ Enable the IPv6 forwarding:
 net.ipv6.conf.all.forwarding = 1
 ````
 
+To make this change persistent after a reboot (recommended):
+
+````
+echo 1 > /proc/sys/net/ipv6/conf/enp0s17u1u1/forwarding
+````
+
 And create a configuration file for RADVD if it doesn't exists:
 
 ````
