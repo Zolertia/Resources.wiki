@@ -368,6 +368,36 @@ Ethernet adapter Local Area Connection:
    Subnet Mask . . . . . . . . . . . : 255.255.255.0
 ````
 
+Now ping the Border Router's interface and the slip radio:
+
+````
+C:\WINDOWS\System32>ping -6 fd00::1
+
+Pinging fd00::1 with 32 bytes of data:
+Reply from fd00::1: time=1ms
+Reply from fd00::1: time=1ms
+Reply from fd00::1: time=1ms
+Reply from fd00::1: time=1ms
+
+Ping statistics for fd00::1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 1ms, Average = 1ms
+
+C:\WINDOWS\System32>ping -6 fd00::212:4b00:60d:b1eb
+
+Pinging fd00::212:4b00:60d:b1eb with 32 bytes of data:
+Reply from fd00::212:4b00:60d:b1eb: time=1ms
+Reply from fd00::212:4b00:60d:b1eb: time=1ms
+Reply from fd00::212:4b00:60d:b1eb: time=1ms
+Reply from fd00::212:4b00:60d:b1eb: time=1ms
+
+Ping statistics for fd00::212:4b00:60d:b1eb:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 1ms, Maximum = 1ms, Average = 1ms
+````
+
 ### Running the Border Router on a different device (embedded or laptop)
 
 If you only have RE-Motes or Fireflies, you could one as Border Router connected to your laptop, or your favorite embedded device.
