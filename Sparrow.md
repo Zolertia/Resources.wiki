@@ -12,7 +12,14 @@ The following sections are available:
 
 * [[Installing and running Sparrow | Sparrow#installing-and-running-sparrow]]
 * [[Create the Slip Radio device | Sparrow#create-the-slip-radio-device]]
-* [[Running Sparrow in the Antares Outdoor Gateway (Intel Edison inside) | #Sparrow#unning-sparrow-in-the-antares-outdoor-gateway-(Intel-edison-inside)]]
+* [[Running Sparrow in the Antares Outdoor Gateway (Intel Edison inside) | #Sparrow#running-sparrow-in-the-antares-outdoor-gateway-intel-edison-inside]]
+* [[Running the Border Router on a different device (embedded or laptop) | Sparrow#running-the-border-router-on-a-different-device-embedded-or-laptop]]
+* [[Testing Sparrow | Sparrow#running-a-sparrow-test]]
+* [[Running the WS Sparrow demo | Sparrow#running-the-ws-sparrow-demo]]
+* [[Flashing a device wirelessly with OTAP | Sparrow#flashing-a-device-wirelessly-with-otap]]
+
+***
+
 
 ## Installing and running Sparrow
 
