@@ -10,7 +10,7 @@ The Zolertia's [[Firefly]] and [[RE-Mote]] are widely used in Sparrow and well-s
 
 The following sections are available:
 
-* [[Sparrow#Installing and running Sparrow]]
+* [[Installing and running Sparrow | Sparrow#Installing and running Sparrow]]
 
 ## Installing and running Sparrow
 
