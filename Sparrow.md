@@ -526,3 +526,6 @@ WS Server state initialized.
 Device server started at [fd00::1]:4444
 ````
 
+Open the browser:
+
+[![](http://imgur.com/brwikPD)](http://imgur.com/brwikPD)
