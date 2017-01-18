@@ -369,9 +369,11 @@ If you only have RE-Motes or Fireflies, you could one as Border Router connected
 Pending to complete!
 
 
-### Running the first test
+### Running a Sparrow test
 
-Now connect a different [[Firefly]] or [[RE-Mote]] and flash:
+To test the connection between a device and the Border Router follow the next instructions:
+
+Connect a different [[Firefly]] or [[RE-Mote]] and flash:
 
 ````
 cd examples/zoul/remote
@@ -441,5 +443,50 @@ Routes<pre>
 fd00::212:4b00:60d:b2e2/128 (via fe80::212:4b00:60d:b2e2) 29:57s
 </pre>
 </body></html>
+````
+
+Ping the device!
+
+````
+root@zolertia-antares:~# ping6 fd00::212:4b00:60d:b2e2
+PING fd00::212:4b00:60d:b2e2 (fd00::212:4b00:60d:b2e2): 56 data bytes
+64 bytes from fd00::212:4b00:60d:b2e2: seq=0 ttl=63 time=26.525 ms
+64 bytes from fd00::212:4b00:60d:b2e2: seq=1 ttl=63 time=26.001 ms
+64 bytes from fd00::212:4b00:60d:b2e2: seq=2 ttl=63 time=26.135 ms
+64 bytes from fd00::212:4b00:60d:b2e2: seq=3 ttl=63 time=25.709 ms
+^C
+--- fd00::212:4b00:60d:b2e2 ping statistics ---
+4 packets transmitted, 4 packets received, 0% packet loss
+round-trip min/avg/max = 25.709/26.092/26.525 ms
+````
+
+### Running the WS Sparrow demo
+
+The following instructions assume you are running the commands from the [[Zolertia Antares Outdoor Gateway | Antares-Outdoor-Gateway]].  If you are running the next commands from a different embedded device, or your laptop, change accordingly.  The instructions were taken from the [Sparrow wiki](https://github.com/sics-iot/sparrow/wiki/Sparrow-Demo)
+
+This assumes you have already running the Border Router with the Slip Radio device connected to Antares.
+
+The `wsdemoserver` identifies the Border Router and running instances, exposing the configuration and features over a web server.
+
+````
+# cd opt/6lowpan/sbin/examples/sparrow
+# python wsdemoserver.py 
+Product label: border router
+instance: 1  type: 0090da0303010010   Primary firmware
+instance: 2  type: 0090da0303010010   Backup firmware
+instance: 3  type: 0090da0303010014   802.15.4 radio
+instance: 4  type: 0090da0302010015   Routing table
+	Router address: fd00::212:4b00:60d:b1eb
+	Network prefix: fd00::
+	Network address: fd00::1
+instance: 5  type: 0090da0303010022   Border Router Management
+instance: 6  type: 0090da0303010023   Network Statistics
+Setting beacon with length 40 in instance 3
+	fe02010a020090da0100001b5818020090da03fd000000000000000000000000000001115c000000
+Starting demo server
+httpd: forward prefix set to "fd00::"
+httpd: serving at port 8000
+WS Server state initialized.
+Device server started at [fd00::1]:4444
 ````
 
