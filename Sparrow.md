@@ -20,6 +20,7 @@ The following sections are available:
 
 ***
 
+[![](http://i.imgur.com/OQAH5eZ.jpg)](http://i.imgur.com/OQAH5eZ.jpg)
 
 ## Installing and running Sparrow
 
