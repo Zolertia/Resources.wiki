@@ -9,6 +9,7 @@ Below is a list of sensors and actuators known to be working with Zolertia platf
 * [[SHT21/SHT25 Temperature and Humidity sensor | SHT21-SHT25]]
 * [[BMP085 Atmospheric pressure and temperature sensor | BMP085_BMP180]]
 * [[BMP180 Atmospheric pressure and temperature sensor | BMP085_BMP180]]
+* [[HP206C Barometric pressure and temperature sensor | HP206C]]
 * [[TSL2563 Ambient light sensor | TSL2563]]
 * [[LCD display with RGB backlight | Grove_RGB ]]
 
@@ -20,6 +21,7 @@ Below is a list of sensors and actuators known to be working with Zolertia platf
 * [[Grove Loudness sensor | Loudness_sensor ]]
 * [[Grove Seeedstudio PIR motion sensor module | Motion_sensor]]
 * [[Grove Seeedstudio PIR sensor (blue) | Motion_sensor]]
+* [[Grove Barometer (High-Accurancy) | HP206C ]]
 
 
 ## Sparkfun sensors and devices
