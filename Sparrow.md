@@ -336,7 +336,7 @@ If everything goes OK you should see the Ethernet interface being auto-configure
 enp0s17u1u1 Link encap:Ethernet  HWaddr 72:ee:2a:38:ac:c8  
           inet addr:192.168.1.87  Bcast:192.168.1.255  Mask:255.255.255.0
           inet6 addr: bbbb::70ee:2aff:fe38:acc8/64 Scope:Global
-          ***inet6 addr: baba::70ee:2aff:fe38:acc8/64 Scope:Global***
+          **inet6 addr: baba::70ee:2aff:fe38:acc8/64 Scope:Global**
           inet6 addr: baba::100/64 Scope:Global
           inet6 addr: fe80::70ee:2aff:fe38:acc8/64 Scope:Link
           UP BROADCAST RUNNING MULTICAST DYNAMIC  MTU:1500  Metric:1
@@ -344,6 +344,22 @@ enp0s17u1u1 Link encap:Ethernet  HWaddr 72:ee:2a:38:ac:c8
           TX packets:643 errors:0 dropped:0 overruns:0 carrier:0
           collisions:0 txqueuelen:1000 
           RX bytes:86629 (84.5 KiB)  TX bytes:96315 (94.0 KiB)
+````
+
+Devices on the local area network will receive the advertisement and auto-configure their interfaces accordingly.  From my office computer (running windows), this is a snippet of the `ipconfig /all` command (sensitive results ommited):
+
+````
+Ethernet adapter Local Area Connection:
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Intel(R) Ethernet Connection I218-LM
+   Physical Address. . . . . . . . . : XX-XX-XX-XX-XX-XX
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   IPv6 Address. . . . . . . . . . . : baba::9d42:xxxx:xxxx:xxxx(Preferred)
+   Temporary IPv6 Address. . . . . . : baba::e803:xxxx:xxxx:xxxx(Preferred)
+   Link-local IPv6 Address . . . . . : fe80::9d42:xxxx:xxxx:xxxx%xx(Preferred)
+   IPv4 Address. . . . . . . . . . . : 192.168.1.83(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
 ````
 
 ### Running the Border Router on a different device (embedded or laptop)
