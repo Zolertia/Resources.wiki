@@ -66,8 +66,8 @@ If you miss any other document, please drop us an email at <support@zolertia.io>
 
 ### Zoul pin-out
 
-[![Zoul pin-out (front)](http://i.imgur.com/x0XnoI8.png)](http://i.imgur.com/x0XnoI8.png)
-[![Zoul pin-out (back)](http://i.imgur.com/VEyY3rw.png)](http://i.imgur.com/VEyY3rw.png)
+[![Zoul pin-out (front)](http://i.imgur.com/0hxBlsz.png)](http://i.imgur.com/0hxBlsz.png)
+[![Zoul pin-out (back)](http://i.imgur.com/RE44PnD.png)](http://i.imgur.com/RE44PnD.png)
 
 ### Design Reference and Libraries
 
