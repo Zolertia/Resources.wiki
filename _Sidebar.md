@@ -17,13 +17,13 @@
  - [[Program the Zolertia platforms]]
  - [[Configure Eclipse (IDE) | Eclipse]]
 
-## IoT applications, protocols and standards
+## IoT applications, platforms, protocols and standards
 
 - [[MQTT client (IBM Bluemix, Relayr.io, The Things.io, Ubidots) | MQTT-client]]
 - [[Test OpenThread | OpenThread]]
 - [[Sparrow Framework | Sparrow ]]
 
-## External applications
+## External resources
 
  - [6lbr Border Router](https://github.com/Zolertia/Resources/wiki/6lbr)
 
