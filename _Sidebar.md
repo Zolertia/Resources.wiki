@@ -1,6 +1,6 @@
 # [[Home]]
 
-## Platforms
+## Products
 
  - [[The Zoul module]]
    - [[RE-Mote]]
@@ -10,7 +10,7 @@
    - [[Antares Outdoor Gateway]]
  - [[The Z1 mote]]
 
-## Guides
+## Product guides
 
  - [[Get the Code]]
  - [[Toolchain and tools]]
