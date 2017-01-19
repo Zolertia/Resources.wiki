@@ -45,13 +45,15 @@ Pin-out switch:
 
 
 For quick view if the board is correct supplied have two status leds for both internal supply.
-Supplied by 12V on VDC input: (White +12V, Black GND)
+
+Supplied by 12V on VDC input: (White +12V, Black GND):
 
 [![](http://i.imgur.com/DpEhV2r.jpg)](http://i.imgur.com/DpEhV2r.jpg)
 
 ***
 ## Communication with Intel Edison
 
+Log over a console terminal or via SSH to Antares. To access over the Edison serial port, you will need a serial to USB converter, such as the CP210X USB 2.0 to TTL UART.
 For this proposal we use the [CP2104](http://www.digikey.es/product-detail/es/CP2104-MINIEK/336-2613-ND/4490531?WT.mc_id=IQ_9202_G_pla4490531&wt.srch=1&wt.medium=cpc&WT.srch=1&mkwid=s&pcrid=110703577517&pkw=&pmt=&pdv=c) USB to UART bridge. Connect directly on JP10.
 
 [![](http://i.imgur.com/Ne89PSC.jpg?1)](http://i.imgur.com/Ne89PSC.jpg?1)
@@ -75,7 +77,10 @@ To do.
 
 [Get Code](https://github.com/Zolertia/Resources/wiki/Get-the-Code)
 
+[Sparrow Application Layer and Tool](https://github.com/Zolertia/Resources/wiki/Sparrow)
+
 [Quickstart Guide](https://github.com/Zolertia/Resources/wiki/Quickstart-Guide)
+
 Diferents communication Protocols:
 * [Thread](http://threadgroup.org)
 * [6LoWPAN](https://en.wikipedia.org/wiki/6LoWPAN)
