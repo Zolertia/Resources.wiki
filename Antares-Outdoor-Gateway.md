@@ -29,7 +29,24 @@ The Antares Outdoor Gateway has a diferents inputs for a differents applications
 * PoE 802.3at for reduce wires
 * Include a battery charger, in case of blackout Edison detects and can provide this information to IoT cloud platform and umount correctly the devices if can be damage because of this problem.
 
+230VAC connection:
+
+[![](http://i.imgur.com/juQVyBS.jpg?1)](http://i.imgur.com/juQVyBS.jpg?1)
+Pin-out switch:
+
+| AC line| Switch | Antares |
+| :------- | :--------: | :--------: |
+| L | 1 | --- |
+| --- | 2 | JP11 |
+| N | 4 | JP13 | 
+| --- | 5 | --- |
+| Earth | --- | JP12 | 
+[![](http://i.imgur.com/UYxNSb3.jpg)](http://i.imgur.com/UYxNSb3.jpg)
+
+
 For quick view if the board is correct supplied have two status leds for both internal supply.
+Supplied by 12V on VDC input: (White +12V, Black GND)
+
 [![](http://i.imgur.com/DpEhV2r.jpg)](http://i.imgur.com/DpEhV2r.jpg)
 
 ***
