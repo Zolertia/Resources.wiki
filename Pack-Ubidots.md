@@ -4,7 +4,7 @@
 To build the application you will need:
 
 * At least one [Zolertia RE-Mote](https://github.com/Zolertia/Resources/wiki/RE-Mote)
-* An [Orion Router](https://github.com/Zolertia/Resources/wiki/Orion) or make [DIY 6lbr Firefly Ehternet Gateway](https://github.com/Zolertia/Resources/wiki/6lbr#zolertia-ethernet-iot-gateway)
+* An [Orion Router](https://github.com/Zolertia/Resources/wiki/Orion) 
 * DHT22, temperature and humidity sensor
 * Moisture soil sensor
 * Relay
@@ -12,9 +12,9 @@ To build the application you will need:
 
  Clone Zolertia pack repository if you don't have it already [Zolertia contiki](https://github.com/Zolertia/contiki/tree/Zolertia-packs)
 
-Now we need program the binary files on Orion Router for conectivity to internet over 6lbr and create a 6LoWPAN network.
+Now we need to program the binary files on Orion Router for connectivity to the internet over 6lbr and create a 6LoWPAN network.
 
-To program a device using any of this image(in this case we are using cetic_6lbr_router_eth_gw.bin):
+To program a device using any of this images (in this case we are using cetic_6lbr_router_eth_gw.bin):
  
 ````
 /contiki/examples/zolertia/tutorial/99-apps/mqtt-node$ python ../../../../../tools/cc2538-bsl/cc2538-bsl.py -e -w -v -a 0x200000 Binaries/router/cetic_6lbr_router_eth_gw.bin 
@@ -64,7 +64,7 @@ Only it's possible connect one digital sensor and application recognice one of t
 ****
 ## Ubidots application
 
-We have to get account and get the token, then we will need to set 'Default token' as show:
+We have to get an account and get the token, then we will need to set 'Default token' as shown:
 [![](http://i.imgur.com/80jJlFo.jpg)](http://i.imgur.com/80jJlFo.jpg)
 
 
@@ -139,7 +139,7 @@ When the RE-Mote is connected with Router on `Sensor` tab the device is listed:
 
 ## Ubidots Dashboard
 
-Once connected RE-Mote with Orion, Ubidots automaticatly create a variables and Dashboad 
+Once connected RE-Mote with Orion, Ubidots automaticatly create variables and Dashboad 
 
 [![](http://i.imgur.com/wsdOuTi.jpg)](http://i.imgur.com/wsdOuTi.jpg)
 
