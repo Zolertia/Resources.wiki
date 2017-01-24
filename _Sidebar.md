@@ -22,7 +22,7 @@
 - [[MQTT client (IBM Bluemix, Relayr.io, The Things.io, Ubidots) | MQTT-client]]
 - [[Test OpenThread | OpenThread]]
 - [[Sparrow Framework | Sparrow ]]
-
+- [[Pack Ubidots | Pack Ubidots ]]
 ## External resources
 
  - [6lbr Border Router](https://github.com/Zolertia/Resources/wiki/6lbr)
