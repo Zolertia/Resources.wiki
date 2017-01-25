@@ -44,3 +44,4 @@ This section contains the links to the Datasheets, Schematics and other online r
   * [Z1 datasheet](https://github.com/Zolertia/Resources/tree/master/Z1/Hardware/Revision%20C/Datasheets)
   * [Z1 components datasheet](https://github.com/Zolertia/Resources/tree/master/Z1/Hardware/Revision%20C/Datasheets/Components)
   * [Z1 schematics](https://github.com/Zolertia/Resources/tree/master/Z1/Hardware/Revision%20C/Schematics)
+  * [Z1 design files](https://github.com/Zolertia/Resources/tree/master/Z1/Hardware/Revision%20C/Design)
