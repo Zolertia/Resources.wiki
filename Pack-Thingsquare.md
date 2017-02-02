@@ -6,14 +6,14 @@ To build the application you will need:
 
 * At least one [Zolertia RE-Mote](https://github.com/Zolertia/Resources/wiki/RE-Mote)
 * An [Orion Router](https://github.com/Zolertia/Resources/wiki/Orion) 
-* IOS/Android device and download [Thingsquare app](http://www.thingsquare.com/docs/demo-mode/)
+* [IOS](https://itunes.apple.com/us/app/thingsquare/id988476415?ls=1&mt=8)/[Android](https://play.google.com/store/apps/details?id=com.thingsquare.demo&utm_source=global_co&utm_medium=prtnr&utm_content=Mar2515&utm_campaign=PartBadge&pcampaignid=MKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1) device and download [Thingsquare app](http://www.thingsquare.com/docs/demo-mode/)
 * [Contiki](https://github.com/contiki-os/contiki) repository or [cc2538-bsl](https://github.com/JelmerT/cc2538-bsl) 
 
 ## Downloads
 
 Select Zolertia RE-Mote device and Zolertia Orion Router.
 And select Frequency band.
-The frequency band depends for the application.
+The frequency band depends on the application.
 
 ### 2.4GHz
 
