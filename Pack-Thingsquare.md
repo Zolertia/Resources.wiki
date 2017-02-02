@@ -1,5 +1,5 @@
 # Thingsquare
-[![](http://i.imgur.com/vEW55Wh.png?1)](http://i.imgur.com/vEW55Wh.png?1)
+[![](http://i.imgur.com/vEW55Wh.png?1)](http://www.thingsquare.com/)
 
 ## What do I need?
 To build the application you will need:
