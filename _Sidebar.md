@@ -23,6 +23,7 @@
 - [[Test OpenThread | OpenThread]]
 - [[Sparrow Framework | Sparrow ]]
 - [[Pack Ubidots | Pack Ubidots ]]
+- [[Pack Thingsquare | Pack Thingsquare]]
 ## External resources
 
  - [6lbr Border Router](https://github.com/Zolertia/Resources/wiki/6lbr)
