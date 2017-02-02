@@ -13,15 +13,15 @@ To build the application you will need:
 
 Select Zolertia RE-Mote device and Zolertia Orion Router.
 And select Frequency band.
-The fequency band depends for the application.
+The frequency band depends for the application.
 
 ### 2.4GHz
 
-The 2.4Ghz tecnology for middle edge range designed to in-door. This band it's a worldwide band. 
+The 2.4Ghz technology for middle edge range designed to in-door. This band it's a worldwide band. 
 
 ### SubGHz
 
-The SubGHz tecnology is recommended for more long range than 2.4GHz.
+The SubGHz technology is recommended for more long range than 2.4GHz.
 If it's your choice, select 868MHz for Europe and 915MHz for EEUU.
 
 [![](http://i.imgur.com/i52xmC0.jpg)](http://www.thingsquare.com/download/)
@@ -54,7 +54,7 @@ Verifying by comparing CRC32 calculations.
 
 In case of RE-Mote is the same but only need change the name of binary
 ````
-contiki$ python tools/cc2538-bsl/cc2538-bsl.py -e -w -v -a 0x00200000 -b 460800 -p /dev/ttyUSB0 ../../../remote-868mhz.bin 
+../contiki$ python tools/cc2538-bsl/cc2538-bsl.py -e -w -v -a 0x00200000 -b 460800 -p /dev/ttyUSB0 ../../../remote-868mhz.bin 
 ````
  
 Plug Ethernet cable and supply by PoE or USB.
