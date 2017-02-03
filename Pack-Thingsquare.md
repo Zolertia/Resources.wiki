@@ -62,7 +62,7 @@ RE-Mote can by supplied by USB or internal Battery
 
 Now open App and connect device on the same network than Orion Router, go to Nearby Devices.
 Apears like that:
-[![](http://i.imgur.com/XXAypBV.jpg?1)](http://i.imgur.com/XXAypBV.jpg?1)
+[![](http://i.imgur.com/QWIOU6E.jpg?1)](http://i.imgur.com/QWIOU6E.jpg?1)
 
 We will invite nearby devices, given the RE-Mote is connected.
 
