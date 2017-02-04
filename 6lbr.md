@@ -100,3 +100,58 @@ INFO: DNS: DNS proxy started
 INFO: 6LBR: CETIC 6LBR Started
 INFO: 6LBR: Set IPv4 address : 192.168.1.4
 ````
+
+### Testing the communication and connecting more devices
+
+As shown in the log above, Orion router is now advertising itself on your local network with the address `bbbb::100`, this means all devices auto-configurable in your network (your laptop or computer included) are able to reach the router.  Depending on your host you have to enable this as follows:
+
+* Windows: this is set as default
+* Linux: assuming your LAN interface is `eth0`:
+````
+sysctl -w net.ipv6.conf.eth0.accept_ra=1
+sysctl -w net.ipv6.conf.eth0.accept_ra_rt_info_max_plen=64
+````
+* MacOS-X :
+````
+sysctl -w net.inet6.ip6.accept_rtadv=1
+route add -inet6 -prefixlen 64 fd00:: bbbb::100
+````
+
+The fastest way to check the Orion is advertising, and your interface is auto configuring properly is by running the `ifconfig` command, and checking if we have an address with the `bbbb::/64` prefix:
+
+````
+eth0      Link encap:Ethernet  HWaddr 48:d2:24:d3:08:7a
+          inet addr:192.168.1.5  Bcast:192.168.1.255  Mask:255.255.255.0
+          inet6 addr: bbbb::44ff:bb96:de3b:a565/64 Scope:Global
+          inet6 addr: bbbb::4ad2:24ff:fed3:87a/64 Scope:Global
+````
+
+Now ping the border router (Orion):
+
+````
+$ ping6 bbbb::100
+PING bbbb::100(bbbb::100) 56 data bytes
+64 bytes from bbbb::100: icmp_seq=1 ttl=64 time=71.4 ms
+64 bytes from bbbb::100: icmp_seq=2 ttl=64 time=69.2 ms
+64 bytes from bbbb::100: icmp_seq=3 ttl=64 time=69.7 ms
+^C
+--- bbbb::100 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2002ms
+rtt min/avg/max/mdev = 69.254/70.157/71.474/1.000 ms
+````
+
+If the interface is not accepting the routing advertisements, you can configure manually:
+
+* Linux:
+````
+sudo ip -6 addr add bbbb::101/64 dev eth0
+route -A inet6 add fd00::/64 gw bbbb::100
+````
+
+* MacOS-X:
+````
+ifconfig en0 inet6 bbbb::101/64 add
+route add -inet6 -prefixlen 64 fd00:: bbbb::100
+````
+
+And then, as the default IPv6 prefix for the wireless devices is `fd00::/64`, you should be able to ping and communicate with the devices.
