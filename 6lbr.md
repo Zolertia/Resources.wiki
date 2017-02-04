@@ -6,15 +6,13 @@ A 6LoWPAN Border Router connects your 6LoWPAN devices to the Internet and is res
 
 Support for [Zolertia Zoul module and based-platforms](https://github.com/Zolertia/Resources/wiki) in [6lbr](http://cetic.github.io/6lbr/) is now [mainstream](https://github.com/cetic/6lbr/pull/160).  In an upcoming 1.4.0 release it will be officially featured.
 
-![](http://i.imgur.com/oIq79S2.png)
-
 The [21/04/2016 Snapshot](https://github.com/cetic/6lbr/wiki/Snapshot-changelog#snapshot-21-04-2016) features full Zoul support, for the RE-Mote, Firefly and most importantly the Zolertia IoT Gateway.
 
 **Status: Currently support for the 2.4GHz radio interface is fully working.  Support for the 868/915MHz interface is currently under work.**
 
-## Zolertia Ethernet IoT gateway
+## Zolertia Orion ethernet router support
 
-The Zolertia Ethernet IoT (Internet of Things) gateway comes prepared to deploy 6loWPAN IPv4/IPv6 applications easily, featuring a [Zoul](https://github.com/Zolertia/Resources/wiki/The-Zoul-module), the widely used ENJ28J60 and support for [Active POE (Power over Ethernet)](https://en.wikipedia.org/wiki/Power_over_Ethernet), so just plug and play without extra power cabling.
+The [[Zolertia Orion ethernet router | Orion]] comes prepared to deploy 6loWPAN IPv4/IPv6 applications easily, featuring a [Zoul](https://github.com/Zolertia/Resources/wiki/The-Zoul-module), the widely used ENJ28J60 and support for [Active POE (Power over Ethernet)](https://en.wikipedia.org/wiki/Power_over_Ethernet), so just plug and play without extra power cabling.
 
 The Ethernet IoT Gateway has built-in USB support, allowing to use its micro-USB to flash and debug your applications without any external devices.  It is possible also to power the Ethernet IoT Gateway over this micro USB port.
 
