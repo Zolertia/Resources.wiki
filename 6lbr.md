@@ -21,6 +21,8 @@ Orion has built-in USB support, allowing to use its micro-USB to flash and debug
 
 ### Flashing the 6LBR router application
 
+The following instructions assume [PR #250](https://github.com/cetic/6lbr/pull/250) has already been merged, if not you can clone [this branch](https://github.com/alignan/6lbr/tree/pr/zolertia-update) instead.
+
 Clone 6lbr repository if you don't have it already
 
 ````
