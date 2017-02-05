@@ -1,4 +1,4 @@
-# 6lbr support for the Zoul Ethernet Gateway
+# 6lbr support for the Zolertia Orion ethernet router
 
 A 6LoWPAN Border Router connects your 6LoWPAN devices to the Internet and is responsible for handling traffic to and from the IPv6/IPv4 and 802.15.4 interfaces. [6LBR](http://cetic.github.io/6lbr/) is a deployment-ready solution for border routers, developed by [CETIC](https://github.com/cetic)
 
