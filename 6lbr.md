@@ -248,3 +248,60 @@ $ ping6 fd00::212:4b00:615:9ff8PING fd00::212:4b00:615:9ff8(fd00::212:4b00:615:9
 4 packets transmitted, 4 received, 0% packet loss, time 3003ms
 rtt min/avg/max/mdev = 90.063/90.393/90.681/0.434 ms
 ````
+
+## Enabling DTLS and CoAP in 6LBR's Orion ethernet router
+
+With this alternative configuration we can enable CoAP/UDP over DTLS, for extra security.  Notice instead of building the normal webserver shown above, we are using a lite version to save resources, as we just added the DTLS support, and a DTLS echo application to test this is working.
+
+````
+cd 6lbr/examples/6lbr
+make TARGET=zoul CETIC_6LBR_ROUTER=1 WITH_TINYDTLS=1 WITH_DTLSECHO=1 WITH_DTLS_COAP=1 WITH_WEBSERVER=0 WITH_WEBSERVER_LITE=1 WITH_UDPSERVER=0 WITH_UDPCLIENT=0 cetic-6lbr.upload
+````
+
+If you open a console terminal over putty or serialdump:
+
+````
+Zolertia Orion Ethernet Router
+CC2538: ID: 0xb964, rev.: PG2.0, Flash: 512 KiB, SRAM: 32 KiB, AES/SHA: 1, ECC/RSA: 1
+System clock: 16000000 Hz
+I/O clock: 16000000 Hz
+Reset cause: External reset
+Rime configured with address 00:12:4b:00:06:0d:67:ec
+ Net: sicslowpan
+ MAC: CSMA
+ RDC: nullrdc
+NOTICE: 6LBR: Starting 6LBR version 1.5.x (Contiki-contiki-base-develop-20170120-2247-g0adf51e)
+INFO: NVM: Reading 6LBR NVM
+INFO: NVM: NVM Magic : 2009
+INFO: NVM: NVM Version : 5
+NOTICE: 6LBR: Log level: 30 (services: ffffffff)
+INFO: ETH: ENC28J60 init
+INFO: ETH: Eth MAC address : 06:00:06:0d:67:ec
+INFO: ENC: resetting chip
+INFO: ETH: ENC-28J60 Process started
+INFO: LLSEC: Using 802.15.4 framer
+INFO: LLSEC: Using 'nullsec' llsec driver
+INFO: 6LBR: Tentative local IPv6 address fe80::212:4b00:60d:67ec
+INFO: 6LBR: Tentative global IPv6 address (WSN) fd00::212:4b00:60d:67ec
+INFO: 6LBR: Tentative global IPv6 address (ETH) bbbb::100
+INFO: 6LBR: RA Daemon enabled
+INFO: 6LBR: Checking addresses duplication
+INFO: NVM: Flashing 6LBR NVM
+INFO: 6LBR: Configured as DODAG Root fd00::212:4b00:60d:67ec
+INFO: 6LBR: Starting IP64
+Starting DHCPv4
+INFO: 6LBR: Starting as RPL ROUTER
+INFO: NODECFG: Node Config init
+Started DTLS retransmit process
+DTLS server started
+INFO: DNS: DNS proxy started
+INFO: 6LBR: CETIC 6LBR Started
+INFO: 6LBR: Set IPv4 address : 192.168.1.4
+````
+
+And the webserver lite version looks as below:
+
+[![](http://i.imgur.com/OVOAIQ5.png)](http://i.imgur.com/OVOAIQ5.png)
+
+Notice the lite version doesn't allow to change parameters and just shows a brief list of configured options.
+
