@@ -249,6 +249,7 @@ $ ping6 fd00::212:4b00:615:9ff8PING fd00::212:4b00:615:9ff8(fd00::212:4b00:615:9
 rtt min/avg/max/mdev = 90.063/90.393/90.681/0.434 ms
 ````
 
+
 ## Enabling DTLS and CoAP in 6LBR's Orion ethernet router
 
 With this alternative configuration we can enable CoAP/UDP over DTLS, for extra security.  Notice instead of building the normal webserver shown above, we are using a lite version to save resources, as we just added the DTLS support, and a DTLS echo application to test this is working.
@@ -304,4 +305,31 @@ And the webserver lite version looks as below:
 [![](http://i.imgur.com/OVOAIQ5.png)](http://i.imgur.com/OVOAIQ5.png)
 
 Notice the lite version doesn't allow to change parameters and just shows a brief list of configured options.
+
+To compile and program another device with the `6lbr-demo` with DTLS:
+
+````
+cd 6lbr/examples/6lbr-demo
+make TARGET=zoul WITH_UDPCLIENT=0 WITH_COAPSERVER=1 WITH_TINYDTLS=1 WITH_DTLS_COAP=1 RF_CHANNEL=26 6lbr-demo.upload
+````
+
+It will show something as below:
+
+````
+Contiki-contiki-base-develop-20170120-2247-g0adf51e
+Zolertia RE-Mote revision B platform
+CC2538: ID: 0xb964, rev.: PG2.0, Flash: 512 KiB, SRAM: 32 KiB, AES/SHA: 1, ECC/RSA: 1
+System clock: 16000000 Hz
+I/O clock: 16000000 Hz
+Reset cause: External reset
+Rime configured with address 00:12:4b:00:06:15:9f:f8
+ Net: sicslowpan
+ MAC: CSMA
+ RDC: nullrdc
+Started DTLS retransmit process
+COAP-DTLS listening on port 5683
+CoAP push started
+CoAP server started
+RD client started
+````
 
