@@ -191,3 +191,60 @@ mqtt.relayr.io has address 52.30.12.63
 The `52.30.47.157` is translated to: `::FFFF:341E:2F9D`.
 
 [![](http://i.imgur.com/OG9sPuh.png)](http://i.imgur.com/OG9sPuh.png)
+
+
+### Connecting the 6lbr-demo
+
+The `6lbr-demo` has the following built-in features:
+
+* CoAP server
+* LLSEC
+* UDP client
+* DTLS support
+
+To compile and program another Zolertia device (like a [[RE-Mote]] or a [[Firefly]]), do the following:
+
+````
+cd 6lbr/examples/6lbr-demo
+make TARGET=zoul BOARD=remote-revb WITH_COAPSERVER=1 WITH_LLSEC=1 RF_CHANNEL=26 6lbr-demo.upload
+````
+
+This will program a device with the `6lbr-demo`, if you connect via putty or serialdump, this is the output:
+
+````
+Contiki-contiki-base-develop-20170120-2247-g0adf51e
+Zolertia RE-Mote revision B platform
+CC2538: ID: 0xb964, rev.: PG2.0, Flash: 512 KiB, SRAM: 32 KiB, AES/SHA: 1, ECC/RSA: 1
+System clock: 16000000 Hz
+I/O clock: 16000000 Hz
+Reset cause: External reset
+Rime configured with address 00:12:4b:00:06:15:9f:f8
+ Net: sicslowpan
+ MAC: CSMA
+ RDC: nullrdc
+CoAP push started
+CoAP server started
+RD client started
+````
+
+Now check in 6LBR the device is in the PAN.  Remember the `LLSEC` mode has to be set to 6 as described in the previous section, as we compiled with the `WITH_LLSEC=1` flag.  Go to 6LBR's `sensors` tab:
+
+[![](http://i.imgur.com/XE9QeX4.png)](http://i.imgur.com/XE9QeX4.png)
+
+Click on the `coap` link next to the `6lbr-demo` device, it will open the `Copper` CoAP client, in which you can discover and browse the resources of the built-in CoAP server running on the `6lbr-demo` device:
+
+[![](http://i.imgur.com/dkKzGvS.png)](http://i.imgur.com/dkKzGvS.png)
+
+And of course you can ping the device:
+
+````
+$ ping6 fd00::212:4b00:615:9ff8PING fd00::212:4b00:615:9ff8(fd00::212:4b00:615:9ff8) 56 data bytes
+64 bytes from fd00::212:4b00:615:9ff8: icmp_seq=1 ttl=63 time=90.5 ms
+64 bytes from fd00::212:4b00:615:9ff8: icmp_seq=2 ttl=63 time=90.0 ms
+64 bytes from fd00::212:4b00:615:9ff8: icmp_seq=3 ttl=63 time=90.3 ms
+64 bytes from fd00::212:4b00:615:9ff8: icmp_seq=4 ttl=63 time=90.6 ms
+^C
+--- fd00::212:4b00:615:9ff8 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3003ms
+rtt min/avg/max/mdev = 90.063/90.393/90.681/0.434 ms
+````
