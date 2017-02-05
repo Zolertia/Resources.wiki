@@ -310,7 +310,7 @@ To compile and program another device with the `6lbr-demo` with DTLS:
 
 ````
 cd 6lbr/examples/6lbr-demo
-make TARGET=zoul WITH_UDPCLIENT=0 WITH_COAPSERVER=1 WITH_TINYDTLS=1 WITH_DTLS_COAP=1 RF_CHANNEL=26 6lbr-demo.upload
+make TARGET=zoul WITH_UDPCLIENT=0 WITH_COAPSERVER=1 WITH_TINYDTLS=1 WITH_DTLS_COAP=1 WITH_DTLSECHO=1 RF_CHANNEL=26 6lbr-demo.upload
 ````
 
 It will show something as below:
