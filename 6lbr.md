@@ -157,3 +157,37 @@ route add -inet6 -prefixlen 64 fd00:: bbbb::100
 ````
 
 And then, as the default IPv6 prefix for the wireless devices is `fd00::/64`, you should be able to ping and communicate with the devices.
+
+Open your browser (Firefox is recommended as it has support for [Copper](https://addons.mozilla.org/en-US/firefox/addon/copper-270430/), and write down Orion's 6LBR address: `[bbbb::100]`
+
+[![](http://i.imgur.com/oYHf14K.png)](http://i.imgur.com/oYHf14K.png)
+
+This is the 6LBR `status` page.
+
+
+### Configuring 6LBR on Orion
+
+To configure options like `IP64`, prefixes, `LLSEC` (link-layer security options), and other settings, navigate to the `Configuration` tab.
+
+#### Configure link-layer security on 6LBR and Orion router
+
+Configure the 6LBR border router as shown in the image below, this will enable `NONCORESEC_CONF_SEC_LVL` to 6, which is the default security level used in the `6lbr-demo`.
+
+[![](http://i.imgur.com/KZsZYbO.png)](http://i.imgur.com/KZsZYbO.png)
+
+
+#### Configure the Ethernet interface
+
+The 6LBR address (default is `bbbb::100`) and IP64 settings (IPv6 to IPv4) are configured as shown in the image below.  IP64 allows the 6LoWPAN/IPv6 network to communicate with IPv4 devices and services, using the prefix `::FFFF`, followed by the IPv4 octects.
+
+An example is the Relayr MQTT broker, which has the following addresses:
+
+````
+$ host mqtt.relayr.io
+mqtt.relayr.io has address 52.30.47.157
+mqtt.relayr.io has address 52.30.12.63
+````
+
+The `52.30.47.157` is translated to: `::FFFF:341E:2F9D`.
+
+[![](http://i.imgur.com/OG9sPuh.png)](http://i.imgur.com/OG9sPuh.png)
