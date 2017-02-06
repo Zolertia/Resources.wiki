@@ -1,5 +1,5 @@
 # Zolertia Ubidots over MQTT
-
+[![](http://i.imgur.com/hjij2xm.jpg)](https://ubidots.com/)
 ## What do I need?
 To build the application you will need:
 
