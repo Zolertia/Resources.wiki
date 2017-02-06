@@ -5,8 +5,8 @@ To build the application you will need:
 
 * At least one [Zolertia RE-Mote](https://github.com/Zolertia/Resources/wiki/RE-Mote)
 * An [Orion Router](https://github.com/Zolertia/Resources/wiki/Orion) or make [DIY 6lbr Firefly Ehternet Gateway](https://github.com/Zolertia/Resources/wiki/6lbr#zolertia-ethernet-iot-gateway)
-* DHT22, temperature and humidity sensor
-* TSL256x Light sensor
+* [DHT22](http://zolertia.io/product/temperature-sensor), temperature and humidity sensor
+* [TSL256x](http://zolertia.io/product/light-sensor) Light sensor
 
  Clone Zolertia pack repository if you don't have it already [Zolertia contiki](https://github.com/Zolertia/contiki/tree/Zolertia-packs)
 
