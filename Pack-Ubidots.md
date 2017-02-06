@@ -6,8 +6,8 @@ To build the application you will need:
 * At least one [Zolertia RE-Mote](https://github.com/Zolertia/Resources/wiki/RE-Mote)
 * An [Orion Router](https://github.com/Zolertia/Resources/wiki/Orion) 
 * [DHT22](http://zolertia.io/product/temperature-sensor), temperature and humidity sensor
-* Moisture soil sensor
-* Relay
+* [Moisture](http://zolertia.io/product/mp3-shield) soil sensor
+* [Relay](http://zolertia.io/product/accelerometer)
 * [TSL256x](http://zolertia.io/product/light-sensor) Light sensor
 
  Clone Zolertia pack repository if you don't have it already [Zolertia contiki](https://github.com/Zolertia/contiki/tree/Zolertia-packs)
