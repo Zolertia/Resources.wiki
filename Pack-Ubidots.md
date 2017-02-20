@@ -10,7 +10,9 @@ To build the application you will need:
 * [Relay](http://zolertia.io/product/accelerometer)
 * [TSL256x](http://zolertia.io/product/light-sensor) Light sensor
 
- Clone Zolertia pack repository if you don't have it already [Zolertia contiki](https://github.com/Zolertia/contiki/tree/Zolertia-packs)
+Install the [Zolertia toolchains](https://github.com/Zolertia/Resources/wiki/Toolchain-and-tools) and tools if you don't have it.
+ 
+Clone Zolertia pack repository if you don't have it already [Zolertia contiki](https://github.com/Zolertia/contiki.git), now update the repository using that: ````git submodule update --init```` and finally change to branch Zolertia-Packs:````git checkout Zolertia-packs````
 
 Now we need to program the binary files on Orion Router for connectivity to the internet over 6lbr and create a 6LoWPAN network.
 
@@ -38,7 +40,7 @@ Plug Ethernet cable and supply by PoE or USB.
 
 Notice the Border Router also advertise a local IPv6 address (bbbb::/64 as default), being the default Border Router address the bbbb:100. We can use this address to also talk to the Border Router using IPv6.
 
-Now open a browser and using [bbbb:100](http://[bbbb::100]) 
+Now open a browser and using http://[bbbb::100]
 [![](http://i.imgur.com/ElS9Qv9.jpg?1)](http://i.imgur.com/ElS9Qv9.jpg?1)
 
 This is the 6lbr webservice showing the Border Router status and configuration options. We can manage and configure both the IPv4/IPv6 and 6LoWPAN networks, and also manage the wireless nodes in our 6LoWPAN network.
@@ -49,7 +51,11 @@ In `Configuration` tab we have all network parameters, both 802.15.4 and Eth net
 
 For this example the security is enabled on 6LoWPAN network and is necessary ennable it on router.
 Such that:
-[![](http://i.imgur.com/E3p0SMb.jpg)](http://i.imgur.com/E3p0SMb.jpg)
+* Link-layer security : Pre-shared Key
+* Link-layer security level: AES-CCM-128
+* Enable anti-replay workround: on
+
+[![](http://i.imgur.com/V9wK70K.jpg)](http://i.imgur.com/V9wK70K.jpg)
 
 Submit and reset [Orion Router](https://github.com/Zolertia/Resources/wiki/Orion)
 
@@ -95,9 +101,9 @@ Compile and program RE-Mote:
 contiki/examples/zolertia/tutorial/99-apps/mqtt-node$ make clean && make TARGET=zoul BOARD=remote-revb mqtt-client.upload
 using saved target 'zoul'
 rm -f *~ *core core *.srec \
-	*.lst *.map \
-	*.cprg *.bin *.data contiki*.a *.firmware core-labels.S *.ihex *.ini \
-	*.ce *.co
+  *.lst *.map \
+  *.cprg *.bin *.data contiki*.a *.firmware core-labels.S *.ihex *.ini \
+  *.ce *.co
 rm -rf *.zoul symbols.c symbols.h *.d *.elf *.hex
 rm -rf obj_zoul
 mkdir obj_zoul
