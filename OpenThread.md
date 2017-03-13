@@ -129,9 +129,10 @@ The result is `228.0 mV` as the reading has one-digit precision.
 #### Moisture Sensor
 
 Also using the ADC channel the moisture sensor have to connected on ADC 5
-First need enable the channel 
+
+First need enable the channel:
 ````
-> moisture enable
+> moisture enable 
 moisture enable
 Done
 ````
@@ -143,7 +144,8 @@ moisture: 0
 Done
 ````
 
-The sensor send '0' when the soil is completly dry or is on the air 
+The sensor send '0' when the soil is completely dry or is on the air.
+
 And when the soil is wet the values is similar than: 
 
 ````
