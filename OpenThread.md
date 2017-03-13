@@ -126,6 +126,32 @@ Done
 
 The result is `228.0 mV` as the reading has one-digit precision.
 
+#### Moisture Sensor
+
+Also using the ADC channel the moisture sensor have to connected on ADC 5
+First need enable the channel 
+````
+> moisture enable
+moisture enable
+Done
+````
+Now can be read the value
+
+````
+> moisture value
+moisture: 0
+Done
+````
+
+The sensor send '0' when the soil is completly dry or is on the air 
+And when the soil is wet the values is similar than: 
+
+````
+> moisture value
+moisture: 15792
+Done
+````
+
 #### LEDS
 
 The [[Firefly]] has RGB leds (red, blue and green), you can turn the leds on and off using the CLI.
@@ -156,6 +182,31 @@ The command to request a light reading is shown below:
 ````
 > light
 214
+Done
+````
+
+#### Relay
+For actuate on high currents or voltages is possible use a [relay](http://zolertia.io/product/accelerometer) this actuator have to connect on [Firefly ADC pin](https://github.com/Zolertia/Resources/wiki/Firefly#firefly-on-board-connectors-pin-out) 
+
+First it's need configure a pin as an output
+
+````
+> relay enable
+relay enable
+done
+````
+
+And now we can play using the following syntax:
+
+````
+relay <state>
+````
+Where ````state```` can be ````on```` or ````off````
+
+````
+> relay off
+relay off
+
 Done
 ````
 
