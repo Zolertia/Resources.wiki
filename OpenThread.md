@@ -154,6 +154,22 @@ moisture: 15792
 Done
 ````
 
+#### TEMPERATURE AND HUMIDITY
+
+To measure the temperature and humidity, you can use the DHT22 sensor to give the temperature and/or humidity data writing in CLI dht22 <data>:
+
+````
+> dht22 enable
+Done
+
+> dht22 readall
+Temp: 25.0
+Humidity 43.2
+Done
+````
+Temperature range of -40 and 80ºC, and Humidity between 0-100% RH.
+
+
 #### LEDS
 
 The [[Firefly]] has RGB leds (red, blue and green), you can turn the leds on and off using the CLI.
