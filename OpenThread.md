@@ -52,6 +52,10 @@ The `pull/zolertia-firefly` branch will add support for the following peripheral
 * [I2C](https://github.com/Zolertia/openthread/blob/pull/zolertia-firefly/examples/platforms/cc2538/i2c.c)
 * [GPIO](https://github.com/Zolertia/openthread/blob/pull/zolertia-firefly/examples/platforms/cc2538/gpio.c)
 * [LEDS](https://github.com/Zolertia/openthread/blob/pull/zolertia-firefly/examples/platforms/cc2538/firefly/leds.h)
+* [RELAY](https://github.com/Zolertia/openthread/blob/pull/zolertia-firefly/examples/platforms/cc2538/firefly/relay.h)
+* [MOISTURE](https://github.com/Zolertia/openthread/blob/pull/zolertia-firefly/examples/platforms/cc2538/firefly/moisture.c)
+* [TEMPERATURE](https://github.com/Zolertia/openthread/blob/pull/zolertia-firefly/examples/platforms/cc2538/firefly/dht22.c)
+
 
 And the following sensors:
 
