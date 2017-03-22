@@ -14,7 +14,7 @@ Below are the required steps:
 
 * [X] [In case you want to mount an U.Fl connector](http://www.digikey.es/product-detail/en/U.FL-R-SMT(10)/H9161DKR-ND/2135275)
 * [X] [The ceramic chip antenna reference in case you need one](http://ie.farnell.com/johanson-technology/2450at18a100e/antenna-ceramic-2-45ghz/dp/1885496)
-* [X] A soldering iron and solder lead.  Depending on your skill with the iron solder a tweezer will come handy.
+* [X] A soldering iron and solder tin.  Depending on your skill with the iron solder a tweezer will come handy.
 
 ## Image reference
 
