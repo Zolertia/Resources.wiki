@@ -13,6 +13,7 @@
 ## Product guides
 
  - [[Get the Code]]
+ - [[Getting Started with Zolertia products]]
  - [[Toolchain and tools]]
  - [[Program the Zolertia platforms]]
  - [[Configure Eclipse (IDE) | Eclipse]]
