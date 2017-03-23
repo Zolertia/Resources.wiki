@@ -79,7 +79,7 @@ To do.
 
 [Sparrow Application Layer and Tool](https://github.com/Zolertia/Resources/wiki/Sparrow)
 
-[Quickstart Guide](https://github.com/Zolertia/Resources/wiki/Quickstart-Guide)
+[Getting started](https://github.com/Zolertia/Resources/wiki/Getting-Started-with-Zolertia-products)
 
 Diferents communication Protocols:
 * [Thread](http://threadgroup.org)
