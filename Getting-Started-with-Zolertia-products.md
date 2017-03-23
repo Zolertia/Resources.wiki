@@ -21,27 +21,28 @@ zolertia@vm:~$ sudo apt-get install gcc-arm-none-eabi gdb-arm-none-eabi
 #### Clone Contiki repository
 ![http://i.imgur.com/KEybBBs.jpg](http://i.imgur.com/KEybBBs.jpg)
 
-* Frist Step:
+* First Step:
 Clone the repository.
 ````
 zolertia@vm:~/Desktop$ git clone https://github.com/contiki-os/contiki.git ContikiOS
 ````
 * Second Step:
-Update the repository with dependecies
+Update the repository with dependencies
 ````
 zolertia@vm:~/Desktop$ cd ContikiOS
 zolertia@vm:~/Desktop/ContikiOS$ git submodule --init
 ````
 * Third Step:
-Program device, change BOARD=XXXX
- - [Firelfy](https://github.com/Zolertia/Resources/wiki/Firefly): BOARD=firefly
- - [RE-Mote RevA](https://github.com/Zolertia/Resources/wiki/RE-Mote): BOARD=remote-reva
- - [RE-Mote RevB](https://github.com/Zolertia/Resources/wiki/RE-Mote) : BOARD=remote-revb
- - [Orion Router](https://github.com/Zolertia/Resources/wiki/Orion) : BOARD=orion
+Program device, changing BOARD=XXXX
+  - [Firelfy](https://github.com/Zolertia/Resources/wiki/Firefly): BOARD=firefly
+  - [RE-Mote RevA](https://github.com/Zolertia/Resources/wiki/RE-Mote): BOARD=remote-reva
+  - [RE-Mote RevB](https://github.com/Zolertia/Resources/wiki/RE-Mote) : BOARD=remote-revb
+  - [Orion Router](https://github.com/Zolertia/Resources/wiki/Orion) : BOARD=orion
+
 ````
 zolertia@vm:~/Desktop/ContikiOS$ cd examples/zolertia/zoul/
 
-zolertia@vm:~/Desktop/ContikiOS/examples/zolertia/zoul$ make TARGET=zoul BOARD=remote-revb zoul-demo.upload && seriañdump0
+zolertia@vm:~/Desktop/ContikiOS/examples/zolertia/zoul$ make TARGET=zoul BOARD=remote-revb zoul-demo.upload && serialdump0
   CC        ../../../cpu/cc2538/./ieee-addr.c
   CC        ../../../cpu/cc2538/cc2538.lds
   CC        ../../../cpu/cc2538/./startup-gcc.c
@@ -92,7 +93,37 @@ Button pressed
 ...and released!
 
 ````
+## Change between interfaces
 
+Now we want to change the communication interface in the same program, automatically the predefined interface is 2.4GHz and now to reach a greater distance we need change to SUB-GHz.
+For do this only we just have to add the next lines in [project-conf.h](https://github.com/contiki-os/contiki/blob/master/examples/zolertia/zoul/project-conf.h) located in project's folder.
+
+````
+#undef  NETSTACK_CONF_RADIO
+#define NETSTACK_CONF_RADIO         cc1200_driver
+#define CC1200_CONF_USE_GPIO2       0
+#define CC1200_CONF_USE_RX_WATCHDOG 0
+#define ANTENNA_SW_SELECT_DEF_CONF  ANTENNA_SW_SELECT_SUBGHZ
+````
+
+And make sure that in [Makefile](https://github.com/contiki-os/contiki/blob/master/examples/zolertia/zoul/Makefile) is defined. ```` DEFINES+=PROJECT_CONF_H=\"project-conf.h\" ```` 
+
+[![](http://i.imgur.com/XjAp0Sb.jpg)](http://i.imgur.com/XjAp0Sb.jpg)
+
+The next step is clean the last compilation like this:
+````
+zolertia@vm:~/Desktop/ContikiOS/examples/zolertia/zoul$ make clean
+using saved target 'zoul'
+rm -f *~ *core core *.srec \
+	*.lst *.map \
+	*.cprg *.bin *.data contiki*.a *.firmware core-labels.S *.ihex *.ini \
+	*.ce *.co
+rm -rf *.zoul symbols.c symbols.h *.d *.elf *.hex
+rm -rf obj_zoul
+
+````
+
+And going to Third step for burning the new binary.
 
 ## Looking for more projects and examples?
 
