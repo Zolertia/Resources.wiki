@@ -18,6 +18,15 @@
  - [Change to SubGHZ interface](https://github.com/Zolertia/Resources/wiki/Getting-Started-with-Zolertia-products#change-between-interfaces)
  - [[Program the Zolertia platforms]]
  - [[Configure Eclipse (IDE) | Eclipse]]
+ - [[Firefly as a Sniffer]]
+ - [[Sensors]]
+   - [[BMP085_BMP180]]
+   - [[GP2Y1010AU0F]]
+   - [[Grove_RGB]]
+   - [[HP206C]]
+   - [[Motion_sensor]]
+   - [[SHT21 SHT25]]
+   - [[TSL2563]]
 
 ## IoT applications, platforms, protocols and standards
 
