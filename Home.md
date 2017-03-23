@@ -40,6 +40,8 @@ The Z1 mote was Zolertia's first commercially available platform, it has been ar
 
 For more information visit [[ the Z1 wiki page | The-Z1-mote ]]
 
+[Z1 is no longer available](http://zolertia.io/blog/z1-end-life-6) for purchases but there is access to it’s full [design documentation](https://github.com/Zolertia/Resources/tree/master/Z1/Hardware/Revision%20C/Design)
+
 ## How does networking works?
 
 ![](http://www.ti.com/lsds/media/images/wireless_connectivity/20979_6LowPan_mesh.jpg)
@@ -57,6 +59,8 @@ Zolertia platforms have been ported to the following Open Source Operating Syste
 * **Contiki OS** is an open source operating system for networked, memory-constrained systems with a particular focus on low-power wireless Internet of Things devices.  It supports a full IP network stack IPv4 and IPv6), with standard IP protocols such as UDP, TCP, and HTTP, in addition to the new low-power standards like 6lowpan, RPL, and CoAP.
 
 * **RIOT** is an operating system designed for a low memory footprint, high energy efficiency, real-time capabilities, a modular and configurable communication stack, and support for a wide range of low-power devices. RIOT provides a microkernel, utilities like cryptographic libraries, data structures (bloom filters, hash tables, priority queues), or a shell, different network stacks.
+
+* **Openthread** is an open-source implementation of the Thread networking protocol. Nest has released OpenThread to make the technology used in Nest products more broadly available to developers to accelerate the development of products for the connected home.
 
 Alternatively you can use the stacks and source code available from Texas Instruments to build your own application, it has an extensive support for wireless communication and driver libraries.
 
