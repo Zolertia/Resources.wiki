@@ -64,7 +64,7 @@ Dali demostration:
 
 [Get Code](https://github.com/Zolertia/Resources/wiki/Get-the-Code)
 
-[Quickstart Guide](https://github.com/Zolertia/Resources/wiki/Quickstart-Guide)
+[Quickstart Guide](https://github.com/Zolertia/Resources/wiki/Getting-Started-with-Zolertia-products)
 Diferents communication Protocols:
 * [Thread](http://threadgroup.org)
 * [6LoWPAN](https://en.wikipedia.org/wiki/6LoWPAN)
