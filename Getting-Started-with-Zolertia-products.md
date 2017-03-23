@@ -34,10 +34,10 @@ zolertia@vm:~/Desktop/ContikiOS$ git submodule --init
 ````
 * Third Step:
 Program device, change BOARD=XXXX
- ** [Firelfy](https://github.com/Zolertia/Resources/wiki/Firefly): BOARD=firefly
- ** [RE-Mote RevA](https://github.com/Zolertia/Resources/wiki/RE-Mote): BOARD=remote-reva
- ** [RE-Mote RevB](https://github.com/Zolertia/Resources/wiki/RE-Mote) : BOARD=remote-revb
- ** [Orion Router](https://github.com/Zolertia/Resources/wiki/Orion) : BOARD=orion
+ - [Firelfy](https://github.com/Zolertia/Resources/wiki/Firefly): BOARD=firefly
+ - [RE-Mote RevA](https://github.com/Zolertia/Resources/wiki/RE-Mote): BOARD=remote-reva
+ - [RE-Mote RevB](https://github.com/Zolertia/Resources/wiki/RE-Mote) : BOARD=remote-revb
+ - [Orion Router](https://github.com/Zolertia/Resources/wiki/Orion) : BOARD=orion
 ````
 zolertia@vm:~/Desktop/ContikiOS$ cd examples/zolertia/zoul/
 
