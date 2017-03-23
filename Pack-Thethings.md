@@ -151,7 +151,8 @@ Once connected RE-Mote with Orion, Thethings.io automaticatly create a variables
 
 [Get Code](https://github.com/Zolertia/Resources/wiki/Get-the-Code)
 
-[Quickstart Guide](https://github.com/Zolertia/Resources/wiki/Quickstart-Guide)
+[Quickstart Guide](https://github.com/Zolertia/Resources/wiki/Getting-Started-with-Zolertia-products)
+
 [MQTT client](https://github.com/Zolertia/Resources/wiki/MQTT-client)
 
 Diferents communication Protocols:
