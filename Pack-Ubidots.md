@@ -153,7 +153,7 @@ Once connected RE-Mote with Orion, Ubidots automaticatly create variables and Da
 
 [Get Code](https://github.com/Zolertia/Resources/wiki/Get-the-Code)
 
-[Quickstart Guide](https://github.com/Zolertia/Resources/wiki/Quickstart-Guide)
+[Quickstart Guide](https://github.com/Zolertia/Resources/wiki/Getting-Started-with-Zolertia-products)
 
 [MQTT client](https://github.com/Zolertia/Resources/wiki/MQTT-client)
 
