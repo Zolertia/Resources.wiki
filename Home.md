@@ -8,7 +8,7 @@ This resource page will show you how to setup and use the Zolertia platforms to 
 
 Too long to read? feel free to take a shortcut!
 
-* Jump into the [[Quickstart guide]]
+* Jump into the [[Getting Started with Zolertia products]]
 
 * Just show me a quick example, I'm at a hackathon!
 
