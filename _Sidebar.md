@@ -13,8 +13,9 @@
 ## Product guides
 
  - [[Get the Code]]
- - [[Getting Started with Zolertia products]]
  - [[Toolchain and tools]]
+ - [[Getting Started with Zolertia products]]
+ - [Change to SubGHZ interface](https://github.com/Zolertia/Resources/wiki/Getting-Started-with-Zolertia-products#change-between-interfaces)
  - [[Program the Zolertia platforms]]
  - [[Configure Eclipse (IDE) | Eclipse]]
 
