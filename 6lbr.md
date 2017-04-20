@@ -29,7 +29,6 @@ Clone 6lbr repository if you don't have it already
 git clone --recursive https://github.com/cetic/6lbr.git
 cd 6lbr
 git submodule update --init
-git checkout master
 ````
 
 And compile/flash the 6LBR application to the Orion.
