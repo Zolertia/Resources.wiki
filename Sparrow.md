@@ -519,7 +519,7 @@ This assumes you have already running the Border Router with the Slip Radio devi
 The `wsdemoserver` identifies the Border Router and running instances, exposing the configuration and features over a web server.
 
 ````
-# cd opt/6lowpan/sbin/examples/sparrow
+# cd /opt/6lowpan/sbin/examples/sparrow
 # python wsdemoserver.py 
 Product label: border router
 instance: 1  type: 0090da0303010010   Primary firmware
