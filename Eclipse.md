@@ -126,7 +126,7 @@ Now open the `C/C++ Build` menu and click on `Build Variables`.  We are going to
 
 | Variable | Type  | Value  | Description  |
 |---|---|---|---|
-| `BOARD`              | String  | BOARD=remote    | Zoul-based platform  |
+| `BOARD`              | String  | BOARD=remote-revb    | Zoul-based platform  |
 | `TARGET`             | String  | BOARD=zoul      | Zolertia Zoul module                  |
 | `CONTIKI_BUILD_LOC`  | String  | path_to_example | The location of the application |
 | `CONTIKI_APP`        | String  | app_name.ext    | Application name and binary extension (.bin/.elf)
