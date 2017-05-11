@@ -1,6 +1,5 @@
 # Zolertia Sirius IDK platform
 
-[![](http://i.imgur.com/i5LPJjy.jpg)](http://i.imgur.com/i5LPJjy.jpg)
 
 The Sirius IDK (Industrial Development Kit) has been designed for a wide range of industrial applications, targeting the following verticals:
 
@@ -29,7 +28,6 @@ The Sirius can be programmed and debugged over JTAG and USB. The board has a CP2
 
 ## Sirius pin-out
 
-[![](http://i.imgur.com/b6LQag4.jpg)](http://i.imgur.com/b6LQag4.jpg)
 
 ## Sirius on board connectors
 
