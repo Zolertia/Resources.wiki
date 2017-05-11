@@ -6,7 +6,6 @@
    - [[RE-Mote]]
    - [[Firefly]]
    - [[Orion Ethernet Router | Orion]]
-   - [[Sirius IDK]]
    - [[Antares Outdoor Gateway]]
  - [[The Z1 mote]]
 
