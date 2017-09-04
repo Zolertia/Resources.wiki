@@ -39,6 +39,7 @@
 ## External resources
 
  - [6LBR running in Orion](https://github.com/Zolertia/Resources/wiki/6lbr)
+ - [PAT protocol in RE-Mote](https://github.com/Zolertia/Resources/wiki/PAT_Resource_Server-Contiki)
 
 ## Online resources
 
