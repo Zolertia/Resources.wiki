@@ -1,5 +1,5 @@
 # Introduction
-ATOS Research & Innovation has implemented the PAT protocol [Privacy-Enhanced-Tokens] (https://tools.ietf.org/html/draft-cuellar-ace-pat-priv-enhanced-authz-tokens-05) in RE-Mote platform. The main objective of this document (taken from [ATOS Wiki] (https://gitlab.atosresearch.eu/ari/PAT-ResourceServer-Contiki/wikis/pat-poc-deployment-guide) is to provide a deploy and configuration with RE-Mote devices Privacy-Enhanced Tokens for Authorization in Constrained Environments (ACE) that proposes a procedure to build tokens in constrained environments and a protocol to use them that allow:
+ATOS Research & Innovation has implemented the PAT protocol [Privacy-Enhanced-Tokens](https://tools.ietf.org/html/draft-cuellar-ace-pat-priv-enhanced-authz-tokens-05) in RE-Mote platform. The main objective of this document taken from [ATOS Wiki](https://gitlab.atosresearch.eu/ari/PAT-ResourceServer-Contiki/wikis/pat-poc-deployment-guide) is to provide a deploy and configuration with RE-Mote devices Privacy-Enhanced Tokens for Authorization in Constrained Environments (ACE) that proposes a procedure to build tokens in constrained environments and a protocol to use them that allow:
 * Authorizing clients that try to get access to the resources of a constrained server
 * Establishing secure channels to enforce privacy, confidentiality and integrity of exchanged information
 
@@ -9,8 +9,8 @@ The typical architecture for constrained IoT domains is the following:
 
 In this demo, the following components are needed:
 1. One server connected to the Internet. It will be used to execute the Authorization Server.
-2. One Raspberry-Pi connected to the Internet. It will be one of the elements of the IoT Gateway. It will execute also the Client.
-3. 2x Re-Motes
+2. One [Raspberry-Pi](https://www.raspberrypi.org/) connected to the Internet. It will be one of the elements of the IoT Gateway. It will execute also the Client.
+3. 2x [RE-Mote](https://zolertia.io/product/re-mote-suite/)
     * One executing the Resource Server itself.
     * The other performs the function of a border router. The border router will be connected to the IoT Gateway and will ensure connectivity between the 2.4Ghz IEEE 802.15.4 and the Internet
 4. 2 x 2.4Ghz external antennas for each Re-Mote.
@@ -34,8 +34,8 @@ $ make tunslip6
 $ sudo cp tunslip6 /usr/local/bin
 ````
 
-* Connect one of the RE-Motes to the Raspberry. Assuming no other ttyUSB devices are connected to your PC then it will be enumerated as /dev/ttyUSB0You have to use the micro-USB connector that is on the same side than the 5-pin connector.
-  ** You can see which ports have been used in /dev/ or using lsusb. dmesg could be useful to get further information.
+* Connect one of the RE-Motes to the Raspberry. Assuming no other ttyUSB devices are connected to your PC then it will be enumerated as /dev/ttyUSB0. You have to use the micro-USB connector that is on the same side than the 5-pin connector.
+* You can see which ports have been used in /dev/ or using lsusb. dmesg could be useful to get further information.
 * Border Router and Network creation. From the root folder of the project:
 ````
 $ cd contiki
@@ -148,19 +148,19 @@ $ sudo apt-get install mvn
 ### Deployment process
 * Clone the following projects:
 * [PAT-Common](https://gitlab.atosresearch.eu/ari/ACE-PAT-Common.git)
-* [PAT-Authorization Server] (https://gitlab.atosresearch.eu/ari/ACE-PAT-AuthServer.git)
-* [PAT-ResourceServer-Java] (https://gitlab.atosresearch.eu/ari/ACE-PAT-Server.git)
-* [PAT-Client Java] (https://gitlab.atosresearch.eu/ari/ACE-PAT-Client.git)
+* [PAT-Authorization Server](https://gitlab.atosresearch.eu/ari/ACE-PAT-AuthServer.git)
+* [PAT-ResourceServer-Java](https://gitlab.atosresearch.eu/ari/ACE-PAT-Server.git)
+* [PAT-Client Java](https://gitlab.atosresearch.eu/ari/ACE-PAT-Client.git)
 * For each one of them:
 ````
 $ mvn install
 ````
-* From the root folder of [PAT-ResourceServer-Contiki] (https://gitlab.atosresearch.eu/ari/PAT-ResourceServer-Contiki)
+* From the root folder of [PAT-ResourceServer-Contiki](https://gitlab.atosresearch.eu/ari/PAT-ResourceServer-Contiki)
 ````
 $ cd freeboard_client
 $ mvn package
 ````
-* Modify [config.properties] (https://gitlab.atosresearch.eu/ari/PAT-ResourceServer-Contiki/blob/master/freeboard_client/config.properties) file according to your configuration.
+* Modify [config.properties](https://gitlab.atosresearch.eu/ari/PAT-ResourceServer-Contiki/blob/master/freeboard_client/config.properties) file according to your configuration.
 * Execute:
 ````
 java -jar target/pat.client-freeboard-0.0.1-SNAPSHOT-jar-with-dependencies.jar
@@ -168,9 +168,9 @@ java -jar target/pat.client-freeboard-0.0.1-SNAPSHOT-jar-with-dependencies.jar
 
 ## Authorization server
 ### Requirements
-* [Docker] (https://www.docker.com/)
+* [Docker](https://www.docker.com/)
 ### Deployment process
-* Clone project [PAT-AuthServer] (https://gitlab.atosresearch.eu/ari/ACE-PAT-AuthServer)
+* Clone project [PAT-AuthServer](https://gitlab.atosresearch.eu/ari/ACE-PAT-AuthServer)
 ````
 $ git clone https://gitlab.atosresearch.eu/ari/ACE-PAT-AuthServer.git
 ````
@@ -205,9 +205,9 @@ $ sudo docker build -t {developer_name}/pat-auth-server .
 docker run --net host -t {developer_name}/pat-auth-server
 ````
 ## Web dashboard
-* In [dashboard.json] (https://gitlab.atosresearch.eu/ari/PAT-ResourceServer-Contiki/blob/master/freeboard_client/freeboard_dashboard/dashboard.json), replace [fd00::212:4b00:60d:5fb1] with the IP address of your resource server.
+* In [dashboard.json](https://gitlab.atosresearch.eu/ari/PAT-ResourceServer-Contiki/blob/master/freeboard_client/freeboard_dashboard/dashboard.json), replace [fd00::212:4b00:60d:5fb1] with the IP address of your resource server.
 * Create an account in http://freeboard.io/
 * Create a new dashboard
-* Import [dashboard.json] (https://gitlab.atosresearch.eu/ari/PAT-ResourceServer-Contiki/blob/master/freeboard_client/freeboard_dashboard/dashboard.json)
+* Import [dashboard.json](https://gitlab.atosresearch.eu/ari/PAT-ResourceServer-Contiki/blob/master/freeboard_client/freeboard_dashboard/dashboard.json)
  
 
