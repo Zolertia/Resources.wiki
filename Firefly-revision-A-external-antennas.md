@@ -18,4 +18,4 @@ Below are the required steps:
 
 ## Image reference
 
-[![](http://i.imgur.com/jM3RL6P.png)](http://i.imgur.com/jM3RL6P.png)
+[![](https://i.imgur.com/V47AcRq.jpg)](https://i.imgur.com/V47AcRq.jpg)
