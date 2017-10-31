@@ -30,7 +30,7 @@ zolertia@vm:~/Desktop$ git clone https://github.com/contiki-os/contiki.git Conti
 Update the repository with dependencies
 ````
 zolertia@vm:~/Desktop$ cd ContikiOS
-zolertia@vm:~/Desktop/ContikiOS$ git submodule --init
+zolertia@vm:~/Desktop/ContikiOS$ git submodule update --init
 ````
 * Third Step:
 Program device, changing BOARD=XXXX
