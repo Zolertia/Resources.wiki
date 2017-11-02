@@ -18,7 +18,7 @@ If you made it to this point, let's get started!
 
 ### [[The Zoul module | The-Zoul-module]]
 
-![](http://i.imgur.com/T4fITqs.png)
+![](https://imgur.com/a/LU9IX.png)
 
 The Zoul module is the new **heart and soul** of the new line of Zolertia platforms.  It comprises the powerful [CC2538](http://www.ti.com/product/cc2538) with 32-bit ARM Cortex-M3 (32MHz, 32KB RAM and 512KB flash) System on Chip (SoC), with hardware security acceleration, USB 2.0 and dual band support: a built-in 2.4 GHz and 863-950 MHz radio interfaces ([CC1200](http://www.ti.com/product/cc1200)) compatible with the IEEE 802.15.4 standard.
 
