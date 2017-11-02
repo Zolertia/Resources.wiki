@@ -1,6 +1,6 @@
 # Zolertia Online Resources and documentation
 
-![]https://imgur.com/a/LU9IX
+![](http://i.imgur.com/IbjCpd7l.jpg)
 
 Hello! welcome to Zolertia!
 
