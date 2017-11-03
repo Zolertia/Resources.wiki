@@ -37,6 +37,7 @@ For more information about the RE-Mote [[Click Here | RE-Mote]]
 The **[[Firefly]]** is an out-of-the-box Zoul implementation, packing only the essentials (RGB LEDs, buttons, programming over USB) to allow a down-to-core development, providing more available pins and peripherals for your application.
 
 ![Firefly breakout](http://i.imgur.com/VbcZXRX.png)
+![Firefly breakout](https://i.imgur.com/Ka6YY2K.jpg?1)
 
 The Firefly form factor allows to be used with breadboards, and fit most PCB designs.  The 831-928MHz printed PCB antenna allows operation without an external antenna, but the Firefly also provides 2 U.Fl connectors for cases external 2.4GHz and Sub-1GHz antennas are required.
 
