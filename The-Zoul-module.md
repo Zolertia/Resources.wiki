@@ -18,7 +18,7 @@ The Zoul is based on TI's CC2538 system on chip (SoC), featuring an ARM Cortex-M
 
 ## Platforms based on the Zoul
 
-![Zoul based platforms](http://i.imgur.com/1Z1iHS4.png)
+![Zoul based platforms](https://i.imgur.com/4uV1aQg.png?1)
 
 The Zoul module is actively used in Industrial and consumer projects, ranging from lighting control systems to monitoring applications in Agriculture, Smart Cities and Health Care.  To ease the research, developing and prototyping of your own applications, we have developed the following hardware platforms depending on your scope:
 
