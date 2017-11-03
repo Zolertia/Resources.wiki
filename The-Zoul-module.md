@@ -2,8 +2,7 @@
 
 The Zoul is a core module developed by Zolertia to target most Internet of Things (IoT) applications and products, providing a flexible and affordable module solution to integrate to most existing products and solutions, or ease the prototyping and production of new products in a short time.
 
-![The Zoul module](http://i.imgur.com/AREp6KX.png)
-
+![The Zoul module](https://i.imgur.com/QZUPJU4.png?1)
 ## Zoul Features
 
 The Zoul is based on TI's CC2538 system on chip (SoC), featuring an ARM Cortex-M3 with 512KB flash, 32Kb RAM, double RF interface, and the following goodies:
