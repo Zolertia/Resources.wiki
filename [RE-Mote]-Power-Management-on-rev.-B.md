@@ -75,7 +75,7 @@ Register bits (address 0x24):
 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
 |---|---|---|---|---|---|---|---|---|---|
 |N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A|N/A| Enable bit |
-  One special option on power management is to stop the option to charge the battery. When this register is enabled, automatically stops the charge mode. This can be useful to get more control in battery charge, and it can be disabled if no battery is present on system.
+  One special option on power management is to stop the option to charge the battery. When this register is disabled (by 0), automatically stops the charge mode. This can be useful to get more control in battery charge, and it can be disabled if no battery is present on system.
 
 ***
 ### System Enable Input
