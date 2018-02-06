@@ -66,7 +66,7 @@ Note that some sensors and devices (like the ones from Grove) have a different p
 
 ### Datasheet
 
-The datasheet is available for download [Here](https://github.com/Zolertia/Resources/raw/master/Firefly/Hardware/Revision%20A/Datasheets/ZOL-BO001-A%20-%20Firefly%20revision%20A%20Datasheet%20v.1.0.0.pdf)
+The datasheet is available for download [Here](https://github.com/Zolertia/Resources/tree/master/Firefly/Hardware/Revision%20A/Datasheets)
 
 ### Specific guides
 
