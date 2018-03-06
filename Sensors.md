@@ -4,7 +4,7 @@ Below is a list of sensors and actuators known to be working with Zolertia platf
 
 ![](http://i.imgur.com/nqpmBat.jpg?1)
 
-## [Sensors and actuadors in our webshop](http://zolertia.io/store)
+## [Sensors and actuadors in our webshop](https://zolertia.io/product-category/packs/)
 * [Grove Temperature and Humidity Sensor Pro](http://wiki.seeed.cc/Grove-Temperature_and_Humidity_Sensor_Pro/)
 * [Grove Light Analog Sensor](http://wiki.seeed.cc/Grove-Light_Sensor/)
 * [Grove Light Digital Sensor](http://wiki.seeed.cc/Grove-Digital_Light_Sensor/)
