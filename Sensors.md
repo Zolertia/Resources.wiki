@@ -23,6 +23,12 @@ Below is a list of sensors and actuators known to be working with Zolertia platf
 * [[Grove Seeedstudio PIR motion sensor module | Motion_sensor]]
 * [[Grove Barometer (High-Accurancy) | HP206C ]]
 
+## Phidget sensors
+
+* [Rotation sensor (1109)](https://www.phidgets.com/?tier=3&catid=12&pcid=10&prodid=79)
+* [AC Voltage Sensor 0-250V (3507)](https://www.phidgets.com/?tier=3&catid=16&pcid=14&prodid=380)
+* [i-Snail-VC-50 AC Current Sensor 50Amp (3502)](https://www.phidgets.com/?tier=3&catid=16&pcid=14&prodid=377)
+
 ## Sparkfun sensors
 
 * [Weather Meter](https://www.sparkfun.com/products/8942)
@@ -33,9 +39,3 @@ Below is a list of sensors and actuators known to be working with Zolertia platf
 * [[Ziglet TSL2561 ambient light sensor | TSL2563]]
 * [[Ziglet SHT25 Temperature and Humidity sensor | SHT21-SHT25]]
 * [[Ziglet TSL2561 sensor | TSL2563 ]]
-
-## Phidget sensors
-
-* [Rotation sensor (1109)](https://www.phidgets.com/?tier=3&catid=12&pcid=10&prodid=79)
-* [AC Voltage Sensor 0-250V (3507)](https://www.phidgets.com/?tier=3&catid=16&pcid=14&prodid=380)
-* [i-Snail-VC-50 AC Current Sensor 50Amp (3502)](https://www.phidgets.com/?tier=3&catid=16&pcid=14&prodid=377)
