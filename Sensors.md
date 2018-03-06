@@ -4,16 +4,7 @@ Below is a list of sensors and actuators known to be working with Zolertia platf
 
 ![](http://i.imgur.com/nqpmBat.jpg?1)
 
-## [Sensors and actuators from Zolertia](http://zolertia.io/store)
-
-* [[SHT21/SHT25 Temperature and Humidity sensor | SHT21-SHT25]]
-* [[BMP180 Atmospheric pressure and temperature sensor | BMP085_BMP180]]
-* [[HP206C Barometric pressure and temperature sensor | HP206C]]
-* [[TSL2563 Ambient light sensor | TSL2563]]
-* [[LCD display with RGB backlight | Grove_RGB ]]
-
-## Grove sensors and devices
-
+## [Sensors and actuadors in our webshop](http://zolertia.io/store)
 * [Grove Temperature and Humidity Sensor Pro](http://wiki.seeed.cc/Grove-Temperature_and_Humidity_Sensor_Pro/)
 * [Grove Light Analog Sensor](http://wiki.seeed.cc/Grove-Light_Sensor/)
 * [Grove Light Digital Sensor](http://wiki.seeed.cc/Grove-Digital_Light_Sensor/)
@@ -24,6 +15,9 @@ Below is a list of sensors and actuators known to be working with Zolertia platf
 * [Grove Loudness Sensor](http://wiki.seeed.cc/Grove-Loudness_Sensor/)
 * [Grove Rotary Angle Sensor](http://wiki.seeed.cc/Grove-Rotary_Angle_Sensor/)
 * [Grove Gas MQ2 Sensor](http://wiki.seeed.cc/Grove-Gas_Sensor-MQ2/)
+
+## Grove sensors and devices
+
 * [Grove 6-Axis Accelerometer & Gyroscope](https://www.seeedstudio.com/Grove-6-Axis-Accelerometer%26Gyroscope-p-2606.html)
 * [[Grove LCD display with RGB backlight | Grove_RGB ]]
 * [[Grove Seeedstudio PIR motion sensor module | Motion_sensor]]
@@ -45,3 +39,10 @@ Below is a list of sensors and actuators known to be working with Zolertia platf
 * [Rotation sensor (1109)](https://www.phidgets.com/?tier=3&catid=12&pcid=10&prodid=79)
 * [AC Voltage Sensor 0-250V (3507)](https://www.phidgets.com/?tier=3&catid=16&pcid=14&prodid=380)
 * [i-Snail-VC-50 AC Current Sensor 50Amp (3502)](https://www.phidgets.com/?tier=3&catid=16&pcid=14&prodid=377)
+
+## Others Sensors
+* [[SHT21/SHT25 Temperature and Humidity sensor | SHT21-SHT25]]
+* [[BMP180 Atmospheric pressure and temperature sensor | BMP085_BMP180]]
+* [[HP206C Barometric pressure and temperature sensor | HP206C]]
+* [[TSL2563 Ambient light sensor | TSL2563]]
+* [[LCD display with RGB backlight | Grove_RGB ]]
