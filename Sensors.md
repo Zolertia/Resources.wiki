@@ -15,7 +15,17 @@ Below is a list of sensors and actuators known to be working with Zolertia platf
 
 ## Grove sensors and devices
 
-* [[Grove Light sensor | Grove_light_sensor ]]
+* [Grove Temperature and Humidity Sensor Pro](http://wiki.seeed.cc/Grove-Temperature_and_Humidity_Sensor_Pro/)
+* [Grove Light Analog Sensor](http://wiki.seeed.cc/Grove-Light_Sensor/)
+* [Grove Light Digital Sensor](http://wiki.seeed.cc/Grove-Digital_Light_Sensor/)
+* [Grove Barometer Sensor](http://wiki.seeed.cc/Grove-Barometer_Sensor-BMP280/)
+* [Grove PIR Motion Sensor](http://wiki.seeed.cc/PIR_Motion_Sensor_Large_Lens_version/)
+* [Grove Relay Sensor](http://wiki.seeed.cc/Grove-Relay/)
+* [Grove Moisture Sensor](http://wiki.seeed.cc/Grove-Moisture_Sensor/)
+* [Grove Loudness Sensor](http://wiki.seeed.cc/Grove-Loudness_Sensor/)
+* [Grove Rotary Angle Sensor](http://wiki.seeed.cc/Grove-Rotary_Angle_Sensor/)
+* [Grove Gas MQ2 Sensor](http://wiki.seeed.cc/Grove-Gas_Sensor-MQ2/)
+
 * [[Grove LCD display with RGB backlight | Grove_RGB ]]
 * [[Grove 3-axis gyroscope | Grove_gyro ]]
 * [[Grove Loudness sensor | Loudness_sensor ]]
