@@ -39,10 +39,3 @@ Below is a list of sensors and actuators known to be working with Zolertia platf
 * [Rotation sensor (1109)](https://www.phidgets.com/?tier=3&catid=12&pcid=10&prodid=79)
 * [AC Voltage Sensor 0-250V (3507)](https://www.phidgets.com/?tier=3&catid=16&pcid=14&prodid=380)
 * [i-Snail-VC-50 AC Current Sensor 50Amp (3502)](https://www.phidgets.com/?tier=3&catid=16&pcid=14&prodid=377)
-
-## Others Sensors
-* [[SHT21/SHT25 Temperature and Humidity sensor | SHT21-SHT25]]
-* [[BMP180 Atmospheric pressure and temperature sensor | BMP085_BMP180]]
-* [[HP206C Barometric pressure and temperature sensor | HP206C]]
-* [[TSL2563 Ambient light sensor | TSL2563]]
-* [[LCD display with RGB backlight | Grove_RGB ]]
