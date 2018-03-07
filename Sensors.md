@@ -32,7 +32,7 @@ Below is a list of sensors and actuators known to be working with Zolertia platf
 ## Sparkfun sensors
 
 * [Weather Meter](https://www.sparkfun.com/products/8942)
-* [Optical Dust Sensor GP2Y1010AU0F | GP2Y1010AU0F]]
+* [[Optical Dust Sensor GP2Y1010AU0F | GP2Y1010AU0F]]
 
 ## Old sensors and devices
 
