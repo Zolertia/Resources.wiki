@@ -38,4 +38,3 @@ Below is a list of sensors and actuators known to be working with Zolertia platf
 
 * [[Ziglet TSL2561 ambient light sensor | TSL2563]]
 * [[Ziglet SHT25 Temperature and Humidity sensor | SHT21-SHT25]]
-* [[Ziglet TSL2561 sensor | TSL2563 ]]
