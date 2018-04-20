@@ -58,7 +58,7 @@ The Zoul documentation is available in this [GitHub repository](https://github.c
 
 ### Datasheet
 
-The datasheet is available for download [Here](https://github.com/Zolertia/Resources/raw/master/Zoul/Hardware/Revision%20A/Datasheet/ZOL-ZOUL-A%20-%20Zoul%20revision%20A%20Datasheet%20v.1.0.0.pdf)
+The datasheet is available for download [Here](https://github.com/Zolertia/Resources/blob/master/Zoul/Hardware/Revision%20A/Datasheet/ZOL-ZOUL-A%20-%20Zoul%20revision%20A%20Datasheet%20v.1.0.1.pdf)
 
 If you miss any other document, please drop us an email at <support@zolertia.io>
 
