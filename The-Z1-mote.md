@@ -23,6 +23,9 @@ The **Z1 mote** has been extensively ported to several operating systems:
 * [TinyOS](https://github.com/tinyos/tinyos-main/tree/master/tos/platforms/z1)
 * [MansOS](http://mansos.edi.lv/)
 
+Please note that: 
+Z1 is obsolete because MSP430F2617 was obsolete, our new platform is [RE-Mote](https://github.com/Zolertia/Resources/wiki/RE-Mote)
+
 ## Online documentation
 
 Please find below more relevant information about your Z1 platform, such as the datasheet and pin-out, but also useful resources like specific how-to's and guides.
