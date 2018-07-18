@@ -13,6 +13,9 @@ Z1 is equipped with a second generation MSP430F2617 low power microcontroller, w
 * USB Programming Ready
 * Flexible Powering: Battery Pack (2xAA or 2xAAA), Coin Cell (up to 3.6V), USB Powered, Directly Connected through two wires comming from a power source. USB VCC and GND pins are available on the digital buses expansion port. You can connect to this pins any power of source from 4V to 5.25V and it will be regulated to 5V and 3V.
 
+Please note that: 
+Z1 is obsolete because MSP430F2617 was obsolete, our new platform is [RE-Mote](https://github.com/Zolertia/Resources/wiki/RE-Mote)
+
 ## Supported Operative systems
 
 The **Z1 mote** has been extensively ported to several operating systems:
@@ -22,9 +25,6 @@ The **Z1 mote** has been extensively ported to several operating systems:
 * [OpenWSN](https://github.com/openwsn-berkeley/openwsn-fw/tree/develop/bsp/boards/z1)
 * [TinyOS](https://github.com/tinyos/tinyos-main/tree/master/tos/platforms/z1)
 * [MansOS](http://mansos.edi.lv/)
-
-Please note that: 
-Z1 is obsolete because MSP430F2617 was obsolete, our new platform is [RE-Mote](https://github.com/Zolertia/Resources/wiki/RE-Mote)
 
 ## Online documentation
 
