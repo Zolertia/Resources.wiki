@@ -18,6 +18,8 @@ Here it is what you need to get started:
 zolertia@vm:~$ sudo apt-get update
 zolertia@vm:~$ sudo apt-get install gcc-arm-none-eabi gdb-arm-none-eabi
 ````
+Note: In Ubuntu 18.x gdb-arm-none-eabi could not be avaliable. Instead of this, install gdb-multiarch. But we do not recommend this distribution for our products (at moment last stable version was 16.04).
+
 #### Clone Contiki repository
 ![http://i.imgur.com/KEybBBs.jpg](http://i.imgur.com/KEybBBs.jpg)
 
