@@ -41,10 +41,12 @@ Program device, changing BOARD=XXXX
   - [RE-Mote RevB](https://github.com/Zolertia/Resources/wiki/RE-Mote) : BOARD=remote-revb
   - [Orion Router](https://github.com/Zolertia/Resources/wiki/Orion) : BOARD=orion
 
+Note: 
+
 ````
 zolertia@vm:~/Desktop/ContikiOS$ cd examples/zolertia/zoul/
 
-zolertia@vm:~/Desktop/ContikiOS/examples/zolertia/zoul$ make TARGET=zoul BOARD=remote-revb zoul-demo.upload && serialdump0
+zolertia@vm:~/Desktop/ContikiOS/examples/zolertia/zoul$ make TARGET=zoul BOARD=remote-revb zoul-demo.upload && ../../../tools/sky/serialdump-linux -b115200 /dev/ttyUSB0
   CC        ../../../cpu/cc2538/./ieee-addr.c
   CC        ../../../cpu/cc2538/cc2538.lds
   CC        ../../../cpu/cc2538/./startup-gcc.c
@@ -95,6 +97,7 @@ Button pressed
 ...and released!
 
 ````
+
 ## Change between interfaces
 
 Now we want to change the communication interface in the same program, automatically the predefined interface is 2.4GHz and now to reach a greater distance we need change to SUB-GHz.
