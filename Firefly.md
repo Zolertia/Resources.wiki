@@ -53,8 +53,6 @@ The new Firefly in this current version A1 has the following pin-out
 ## 3D Enclosure
 We introduce a 3D design for the Firefly board.
 
-![](https://imgur.com/6xe8U5R)
-
 You can download the files [here](https://github.com/Zolertia/Resources/tree/master/Firefly/Hardware/Revision%20A/3D)
 
 ## Firefly on-board connectors pin-out
