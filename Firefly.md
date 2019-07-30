@@ -51,12 +51,7 @@ The new Firefly in this current version A1 has the following pin-out
 [![](http://i.imgur.com/m2acovV.png?1)](http://i.imgur.com/m2acovV.png?1)
 
 ## 3D Enclosure
-We introduce a 3D design for the Firefly board.
-
-![](https://imgur.com/a/Wb72SV7)(https://imgur.com/a/Wb72SV7)
-
-[![](https://imgur.com/a/Wb72SV7.jpg)](https://imgur.com/a/Wb72SV7.jpg)
-
+We introduce a [3D design](https://imgur.com/a/Wb72SV7) for the Firefly board.
 
 You can download the files [here](https://github.com/Zolertia/Resources/tree/master/Firefly/Hardware/Revision%20A/3D)
 
